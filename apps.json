@@ -441,6 +441,46 @@
       "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/SKT-music-player/main/Screenshot_2026-07-11-09-13-53-59_f5db120ad8037f3fa6a63131d2a4b5cf.jpg",
       "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/SKT-music-player/main/Screenshot_2026-07-11-09-14-12-33_f5db120ad8037f3fa6a63131d2a4b5cf.jpg",
       "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/SKT-music-player/main/Screenshot_2026-07-11-09-14-20-17_f5db120ad8037f3fa6a63131d2a4b5cf.jpg"]
+  },
+  
+  
+
+  {
+    "name": "Nokshi Keyboard",
+    "id": "nokshikeyboard",
+    "description": "A free Bangla keyboard for Android with phonetic and fixed layouts, Banglish suggestions, emoji, GIFs and themes. No ads.",
+
+    "icon": "https://raw.githubusercontent.com/saha-likhon/Nokshi-Keyboard/main/assets/icon.png",
+    "repoUrl": "https://github.com/saha-likhon/Nokshi-Keyboard",
+    "githubRepo": "saha-likhon/Nokshi-Keyboard",
+    "category": "Tools",
+    "author": "Rakesh Saha Likhon",
+    "packageName": "com.likhon.nokshikeyboard",
+    "screenshots": []
+  },
+  {
+    "name": "Nabbo",
+    "id": "nabbo",
+    "description": "A free open-source video and audio downloader for Android with a built-in browser, queue and scheduling. No ads, no account.",
+    "icon": "https://raw.githubusercontent.com/saha-likhon/Nabbo/main/assets/nabbo-icon.png",
+    "repoUrl": "https://github.com/saha-likhon/Nabbo",
+    "githubRepo": "saha-likhon/Nabbo",
+    "category": "Media",
+    "author": "Rakesh Saha Likhon",
+    "packageName": "com.sahalikhon.yoink",
+    "screenshots": ["https://raw.githubusercontent.com/saha-likhon/Nabbo/main/assets/screenshots/home.png", "https://raw.githubusercontent.com/saha-likhon/Nabbo/main/assets/screenshots/browser.png", "https://raw.githubusercontent.com/saha-likhon/Nabbo/main/assets/screenshots/downloads.png"]
+  },
+  {
+    "name": "VEXON MUSIC",
+    "id": "vexonmusic",
+    "description": "A free offline music player for Android that plays the songs already on your phone. No ads, no account.",
+    "icon": "https://raw.githubusercontent.com/saha-likhon/VEXON-MUSIC/main/assets/icon.png",
+    "repoUrl": "https://github.com/saha-likhon/VEXON-MUSIC",
+    "githubRepo": "saha-likhon/VEXON-MUSIC",
+    "category": "Media",
+    "author": "Rakesh Saha Likhon",
+    "packageName": "com.likhon.totomusic",
+    "screenshots": []
   }
 
 ]
