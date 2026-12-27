@@ -1,6 +1,9 @@
 name: Build mirror.json
 
 on:
+  push:
+    paths:
+      - 'apps.json'
   schedule:
     - cron: '0 */6 * * *'
   workflow_dispatch:
@@ -16,17 +19,14 @@ jobs:
 
       - name: Generate mirror.json
         env:
-          GH_TOKEN: ${{ secrets.GH_PAT }}
+          GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
         run: |
           python3 - <<'PYEOF'
-          import json, urllib.request, os, re
+          import json, urllib.request, os
 
           token = os.environ.get('GH_TOKEN', '').strip()
-          print(f"token present: {bool(token)}")
-
           with open('apps.json', encoding='utf-8') as f:
               apps = json.load(f)
-          print(f"apps count: {len(apps)}")
 
           def detect_arch(filename):
               n = filename.lower()
@@ -34,64 +34,55 @@ jobs:
               if 'armeabi-v7a' in n or 'armv7' in n: return 'armeabi-v7a'
               if 'x86_64' in n: return 'x86_64'
               if 'x86' in n: return 'x86'
-              if 'universal' in n: return 'universal'
               return 'universal'
+
+          def is_apk(name):
+              n = name.lower()
+              return n.endswith(('.apk', '.apks', '.xapk', '.apkm'))
 
           out = {}
           for app in apps:
               repo = app.get('githubRepo', '').strip()
               if '/' not in repo:
-                  print(f"skip (no githubRepo): {app.get('name')}")
                   continue
 
               headers = {'User-Agent': 'LumoMirror'}
               if token:
                   headers['Authorization'] = f'Bearer {token}'
 
-              req = urllib.request.Request(
-                  f'https://api.github.com/repos/{repo}/releases/latest',
-                  headers=headers)
-
               try:
+                  req = urllib.request.Request(f'https://api.github.com/repos/{repo}/releases/latest', headers=headers)
                   with urllib.request.urlopen(req, timeout=15) as r:
                       data = json.load(r)
 
-                  apk_assets = [a for a in data.get('assets', [])
-                                if a['name'].endswith('.apk')]
-
+                  apk_assets = [a for a in data.get('assets', []) if is_apk(a['name'])]
                   if not apk_assets:
-                      print(f"skip {repo}: no APK assets")
                       continue
 
-                  variants = []
-                  for a in apk_assets:
-                      variants.append({
-                          'filename': a['name'],
-                          'arch': detect_arch(a['name']),
-                          'size': a['size'],
-                          'downloadUrl': a['browser_download_url'],
-                          'downloadCount': a.get('download_count', 0)
-                      })
+                  variants = [{
+                      'filename': a['name'],
+                      'arch': detect_arch(a['name']),
+                      'size': a['size'],
+                      'downloadUrl': a['browser_download_url'],
+                      'downloadCount': a.get('download_count', 0)
+                  } for a in apk_assets]
 
-                  total_downloads = sum(v['downloadCount'] for v in variants)
-
-                  # Pick main asset (arm64 preferred)
                   main = next((v for v in variants if v['arch'] == 'arm64-v8a'), variants[0])
-
                   out[repo] = {
                       'version': data.get('tag_name', ''),
                       'releaseNotes': data.get('body', ''),
                       'size': main['size'],
                       'downloadUrl': main['downloadUrl'],
-                      'downloadCount': total_downloads,
+                      'downloadCount': sum(v['downloadCount'] for v in variants),
+                      'updatedAt': data.get('published_at', ''),
                       'variants': variants
                   }
-                  print(f"ok {repo} -> {data.get('tag_name','')} ({len(variants)} apks, {total_downloads} downloads)")
               except Exception as e:
                   print(f"skip {repo}: {e}")
 
           with open('mirror.json', 'w', encoding='utf-8') as f:
               json.dump(out, f, ensure_ascii=False, indent=2)
+              f.write('\n')
           print(f"done, {len(out)} apps written")
           PYEOF
 

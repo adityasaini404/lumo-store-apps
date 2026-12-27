@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Submit via Lumo Store App (Recommended)
+    url: https://adityasaini404.github.io/LumoStore/
+    about: Use "Publish" inside Lumo Store to auto-fetch metadata, icons & screenshots and open an auto-filled issue.

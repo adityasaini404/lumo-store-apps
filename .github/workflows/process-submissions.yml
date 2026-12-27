@@ -1,0 +1,149 @@
+name: Process Approved App Submissions
+
+on:
+  issues:
+    types: [labeled]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  approve-and-merge:
+    if: github.event_name == 'workflow_dispatch' || github.event.label.name == 'approved'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout lumo-store-apps
+        uses: actions/checkout@v4
+
+      - name: Merge approved submission JSON into apps.json
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+
+            const normalizeRepo = (raw) => {
+              if (!raw) return '';
+              return String(raw)
+                .trim()
+                .replace(/^https?:\/\/(www\.)?github\.com\//i, '')
+                .replace(/\/(blob|tree|releases|raw)\/.*$/i, '')
+                .replace(/\.git$/i, '')
+                .replace(/\/+$/, '');
+            };
+
+            const extractFromIssueBody = (body, title) => {
+              if (!body) return [];
+              const fenced = [...body.matchAll(/```(?:json)?\s*([\s\S]*?)```/gi)];
+              for (const m of fenced) {
+                const candidate = m[1].trim();
+                try {
+                  const parsed = JSON.parse(candidate);
+                  return Array.isArray(parsed) ? parsed : [parsed];
+                } catch (_) {}
+              }
+              // Fallback: parse GitHub Issue Form sections if developer submitted on web
+              const pick = (heading) => {
+                const re = new RegExp(`###\\s*${heading}\\s*\\n+([^#]+)`, 'i');
+                const found = body.match(re);
+                return found ? found[1].trim() : '';
+              };
+              const name = pick('App Name') || (title || '').replace(/^App Submission.*?:\s*/i, '').trim();
+              const repo = pick('GitHub / GitLab / Codeberg Repository.*?') || pick('Repository / URL');
+              if (!name || !repo || name === '_No response_') return [];
+              const cleanGh = repo.includes('github.com') ? normalizeRepo(repo) : '';
+              return [{
+                name,
+                id: name.toLowerCase().replace(/[^a-z0-9]/g, ''),
+                description: pick('Short Description') || `${name} open-source Android app`,
+                icon: pick('App Logo / Icon PNG URL').replace(/^_No response_$/, ''),
+                repoUrl: repo,
+                githubRepo: cleanGh,
+                category: pick('Category') || 'Utility',
+                author: cleanGh ? cleanGh.split('/')[0] : '',
+                screenshots: []
+              }];
+            };
+
+            let targetIssues = [];
+            if (context.eventName === 'issues' && context.payload.issue) {
+              targetIssues = [context.payload.issue];
+            } else {
+              const { data } = await github.rest.issues.listForRepo({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                state: 'open',
+                labels: 'approved',
+                per_page: 50
+              });
+              targetIssues = data;
+            }
+
+            let catalog = [];
+            try {
+              catalog = JSON.parse(fs.readFileSync('apps.json', 'utf8'));
+            } catch (e) {
+              core.setFailed(`Could not read apps.json: ${e.message}`);
+              return;
+            }
+
+            const added = [];
+            for (const issue of targetIssues) {
+              const entries = extractFromIssueBody(issue.body || '', issue.title || '');
+              if (entries.length === 0) {
+                core.info(`Issue #${issue.number}: no valid catalog JSON found.`);
+                continue;
+              }
+
+              const issueAdded = [];
+              for (const rawApp of entries) {
+                if (!rawApp || !rawApp.name) continue;
+                const entry = { ...rawApp };
+                entry.name = String(entry.name).trim();
+                entry.id = (entry.id ? String(entry.id) : entry.name.toLowerCase().replace(/[^a-z0-9]/g, '')).trim();
+                if (entry.githubRepo) entry.githubRepo = normalizeRepo(entry.githubRepo);
+
+                const duplicate = catalog.some(existing =>
+                  (existing.id && existing.id.toLowerCase() === entry.id.toLowerCase()) ||
+                  (entry.githubRepo && existing.githubRepo && existing.githubRepo.toLowerCase() === entry.githubRepo.toLowerCase()) ||
+                  (entry.repoUrl && existing.repoUrl && existing.repoUrl.toLowerCase() === entry.repoUrl.toLowerCase())
+                );
+                if (duplicate) {
+                  core.info(`Duplicate skipped: ${entry.name}`);
+                  continue;
+                }
+
+                catalog.push(entry);
+                issueAdded.push(entry.name);
+                added.push(entry.name);
+              }
+
+              if (issueAdded.length > 0) {
+                await github.rest.issues.createComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: issue.number,
+                  body: `Added **${issueAdded.join(', ')}** to \`apps.json\`! Mirror metadata will refresh shortly.`
+                });
+                await github.rest.issues.update({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: issue.number,
+                  state: 'closed'
+                });
+              }
+            }
+
+            if (added.length > 0) {
+              fs.writeFileSync('apps.json', JSON.stringify(catalog, null, 2) + '\n', 'utf8');
+            }
+
+      - name: Commit updated apps.json
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "Lumo Catalog Bot"
+          git add apps.json
+          git diff --staged --quiet && echo "No new catalog changes" && exit 0
+          git commit -m "Catalog: add approved app submissions"
+          git push
