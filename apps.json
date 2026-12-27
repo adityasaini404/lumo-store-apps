@@ -9,29 +9,31 @@
     "category": "Developer",
     "author": "ImranR98",
     "packageName": "",
-    "screenshots": ["https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/screenshots/1.apps.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/screenshots/1.apps.png",
       "https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/screenshots/2.dark_theme.png",
       "https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/screenshots/3.material_you.png",
       "https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/screenshots/4.app.png",
       "https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/screenshots/5.app_opts.png",
-      "https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/screenshots/6.app_webview.png"]
+      "https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/screenshots/6.app_webview.png"
+    ]
   },
   {
-  "name": "Padhteraho",
-  "id": "padhteraho",
-  "description": "it is an unique and open source app for Student to access the it cources in free which available on YouTube.",
-  "icon": "https://raw.githubusercontent.com/adityasaini404/PadhteRaho-Apk/main/Icon.png",
-  "repoUrl": "https://github.com/adityasaini404/PadhteRaho-Apk",
-  "githubRepo": "adityasaini404/PadhteRaho-Apk",
-  "category": "Educational",
-  "author": "Aditya Saini",
-  "packageName": "com.example.padhteraho",
-  "screenshots": [
-    "https://raw.githubusercontent.com/adityasaini404/PadhteRaho-Apk/main/screenshots/Home.png",
-    "https://raw.githubusercontent.com/adityasaini404/PadhteRaho-Apk/main/screenshots/Courses.png",
-    "https://raw.githubusercontent.com/adityasaini404/PadhteRaho-Apk/main/screenshots/Notes.png"
-  ]
-},
+    "name": "Padhteraho",
+    "id": "padhteraho",
+    "description": "it is an unique and open source app for Student to access the it cources in free which available on YouTube.",
+    "icon": "https://raw.githubusercontent.com/adityasaini404/PadhteRaho-Apk/main/Icon.png",
+    "repoUrl": "https://github.com/adityasaini404/PadhteRaho-Apk",
+    "githubRepo": "adityasaini404/PadhteRaho-Apk",
+    "category": "Educational",
+    "author": "Aditya Saini",
+    "packageName": "com.example.padhteraho",
+    "screenshots": [
+      "https://raw.githubusercontent.com/adityasaini404/PadhteRaho-Apk/main/screenshots/Home.png",
+      "https://raw.githubusercontent.com/adityasaini404/PadhteRaho-Apk/main/screenshots/Courses.png",
+      "https://raw.githubusercontent.com/adityasaini404/PadhteRaho-Apk/main/screenshots/Notes.png"
+    ]
+  },
   {
     "name": "Netly ",
     "id": "netly",
@@ -50,24 +52,24 @@
     ]
   },
   {
-   "name": "SWAR Music ",
-   "id": "swarmusic",
-   "description": "🎶 SWAR Music SWAR Music — Your music, your vibe.SWAR Music is a modern, smooth, and feature-rich Android music player built with Kotlin, designed to provide a clean and enjoyable music experience while keeping your music library easily accessible.",
-   "icon": "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/Harmonic-Player-/main/SWAR%20Music_icon.png",
-   "repoUrl": "https://github.com/sumitkumartiwari19-sudo/SWAR-Music",
-   "githubRepo": "sumitkumartiwari19-sudo/SWAR-Music",
-   "category": "Media",
-   "author": "Sumit Kumar Tiwari ",
-   "packageName": "com.skt.swaemusicplayer",
-   "screenshots": [
-     "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/Harmonic-Player-/main/Screenshot_2026-10-24-16-22-34-89_4cb8d6df0c724449f2aafcd88ddfda5a.jpg",
-     "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/Harmonic-Player-/main/Screenshot_2026-10-24-16-22-50-56_4cb8d6df0c724449f2aafcd88ddfda5a.jpg",
-     "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/Harmonic-Player-/main/Screenshot_2026-10-24-16-22-57-76_4cb8d6df0c724449f2aafcd88ddfda5a.jpg",
-     "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/Harmonic-Player-/main/Screenshot_2026-10-24-16-23-32-19_4cb8d6df0c724449f2aafcd88ddfda5a.jpg",
-     "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/Harmonic-Player-/main/Screenshot_2026-10-24-16-24-25-79_4cb8d6df0c724449f2aafcd88ddfda5a.jpg",
-     "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/Harmonic-Player-/main/Screenshot_2026-10-24-16-24-45-30_4cb8d6df0c724449f2aafcd88ddfda5a.jpg"
-   ]
-   },
+    "name": "SWAR Music ",
+    "id": "swarmusic",
+    "description": "🎶 SWAR Music SWAR Music — Your music, your vibe.SWAR Music is a modern, smooth, and feature-rich Android music player built with Kotlin, designed to provide a clean and enjoyable music experience while keeping your music library easily accessible.",
+    "icon": "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/Harmonic-Player-/main/SWAR%20Music_icon.png",
+    "repoUrl": "https://github.com/sumitkumartiwari19-sudo/SWAR-Music",
+    "githubRepo": "sumitkumartiwari19-sudo/SWAR-Music",
+    "category": "Media",
+    "author": "Sumit Kumar Tiwari ",
+    "packageName": "com.skt.swaemusicplayer",
+    "screenshots": [
+      "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/Harmonic-Player-/main/Screenshot_2026-10-24-16-22-34-89_4cb8d6df0c724449f2aafcd88ddfda5a.jpg",
+      "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/Harmonic-Player-/main/Screenshot_2026-10-24-16-22-50-56_4cb8d6df0c724449f2aafcd88ddfda5a.jpg",
+      "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/Harmonic-Player-/main/Screenshot_2026-10-24-16-22-57-76_4cb8d6df0c724449f2aafcd88ddfda5a.jpg",
+      "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/Harmonic-Player-/main/Screenshot_2026-10-24-16-23-32-19_4cb8d6df0c724449f2aafcd88ddfda5a.jpg",
+      "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/Harmonic-Player-/main/Screenshot_2026-10-24-16-24-25-79_4cb8d6df0c724449f2aafcd88ddfda5a.jpg",
+      "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/Harmonic-Player-/main/Screenshot_2026-10-24-16-24-45-30_4cb8d6df0c724449f2aafcd88ddfda5a.jpg"
+    ]
+  },
   {
     "name": "Echo-Music",
     "id": "echo-music",
@@ -78,7 +80,14 @@
     "category": "Media",
     "author": "EchoMusicApp",
     "packageName": "echo.music.iad1tya",
-    "screenshots": ["https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/main/Screenshots/Home.png","https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/main/Screenshots/Material%20you%20music%20page.png","https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/main/Screenshots/Apple%20inspired%20music%20page.png","https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/main/Screenshots/lyrics.png","https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/main/Screenshots/search%20page.png","https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/main/Screenshots/library.png"]
+    "screenshots": [
+      "https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/main/Screenshots/Home.png",
+      "https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/main/Screenshots/Material%20you%20music%20page.png",
+      "https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/main/Screenshots/Apple%20inspired%20music%20page.png",
+      "https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/main/Screenshots/lyrics.png",
+      "https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/main/Screenshots/search%20page.png",
+      "https://raw.githubusercontent.com/EchoMusicApp/Echo-Music/main/Screenshots/library.png"
+    ]
   },
   {
     "id": "youtube-revanced",
@@ -408,7 +417,15 @@
     "category": "Tools",
     "author": "T8RIN",
     "packageName": "ru.tech.imageresizershrinker",
-    "screenshots": ["https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/phoneScreenshots/01.png","https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/phoneScreenshots/02.png","https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/phoneScreenshots/03.png","https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/phoneScreenshots/04.png","https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/phoneScreenshots/05.png","https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/phoneScreenshots/06.png","https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/phoneScreenshots/07.png"]
+    "screenshots": [
+      "https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/phoneScreenshots/01.png",
+      "https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/phoneScreenshots/02.png",
+      "https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/phoneScreenshots/03.png",
+      "https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/phoneScreenshots/04.png",
+      "https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/phoneScreenshots/05.png",
+      "https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/phoneScreenshots/06.png",
+      "https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/phoneScreenshots/07.png"
+    ]
   },
   {
     "name": "CircleToSearch",
@@ -420,12 +437,14 @@
     "category": "Utility",
     "author": "AKS-Labs",
     "packageName": "com.akslabs.circletosearch",
-    "screenshots": ["https://raw.githubusercontent.com/AKS-Labs/CircleToSearch/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/AKS-Labs/CircleToSearch/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/AKS-Labs/CircleToSearch/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
       "https://raw.githubusercontent.com/AKS-Labs/CircleToSearch/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
       "https://raw.githubusercontent.com/AKS-Labs/CircleToSearch/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
       "https://raw.githubusercontent.com/AKS-Labs/CircleToSearch/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png",
-      "https://raw.githubusercontent.com/AKS-Labs/CircleToSearch/main/fastlane/metadata/android/en-US/images/phoneScreenshots/6.png"]
+      "https://raw.githubusercontent.com/AKS-Labs/CircleToSearch/main/fastlane/metadata/android/en-US/images/phoneScreenshots/6.png"
+    ]
   },
   {
     "name": "SKT Music Player ",
@@ -437,10 +456,37 @@
     "category": "Media",
     "author": "Sumit Kumar Tiwari ",
     "packageName": "com.aistudio.sktmusicplayer.offlinesync",
-    "screenshots": ["https://raw.githubusercontent.com/sumitkumartiwari19-sudo/SKT-music-player/main/Screenshot_2026-07-11-09-13-43-00_f5db120ad8037f3fa6a63131d2a4b5cf.jpg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/SKT-music-player/main/Screenshot_2026-07-11-09-13-43-00_f5db120ad8037f3fa6a63131d2a4b5cf.jpg",
       "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/SKT-music-player/main/Screenshot_2026-07-11-09-13-53-59_f5db120ad8037f3fa6a63131d2a4b5cf.jpg",
       "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/SKT-music-player/main/Screenshot_2026-07-11-09-14-12-33_f5db120ad8037f3fa6a63131d2a4b5cf.jpg",
-      "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/SKT-music-player/main/Screenshot_2026-07-11-09-14-20-17_f5db120ad8037f3fa6a63131d2a4b5cf.jpg"]
+      "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/SKT-music-player/main/Screenshot_2026-07-11-09-14-20-17_f5db120ad8037f3fa6a63131d2a4b5cf.jpg"
+    ]
+  },
+  {
+    "name": "DotMelo",
+    "id": "dotmelo",
+    "tagline": "Open-source, ad-free Android music & HD music video player with Nothing…",
+    "description": "Open-source, ad-free Android music & HD music video player with Nothing OS dot-matrix UI, 8D Audio Lab, Artist Profiles & Song DNA.",
+    "icon": "https://raw.githubusercontent.com/adityasaini404/DotMelo/main/assets/icon.png",
+    "repoUrl": "https://github.com/adityasaini404/DotMelo",
+    "githubRepo": "adityasaini404/DotMelo",
+    "category": "Media",
+    "author": "adityasaini404",
+    "packageName": "com.dotmelo.music",
+    "screenshots": [
+      "https://raw.githubusercontent.com/adityasaini404/DotMelo/main/assets/social-preview.png",
+      "https://raw.githubusercontent.com/adityasaini404/DotMelo/main/assets/screenshots/home.png",
+      "https://raw.githubusercontent.com/adityasaini404/DotMelo/main/assets/screenshots/player.png",
+      "https://raw.githubusercontent.com/adityasaini404/DotMelo/main/assets/screenshots/reels.png",
+      "https://raw.githubusercontent.com/adityasaini404/DotMelo/main/assets/screenshots/lyrics.png",
+      "https://raw.githubusercontent.com/adityasaini404/DotMelo/main/assets/screenshots/artist.png",
+      "https://raw.githubusercontent.com/adityasaini404/DotMelo/main/assets/screenshots/player-backdrop.png",
+      "https://raw.githubusercontent.com/adityasaini404/DotMelo/main/assets/screenshots/library.png"
+    ],
+    "developerAvatarUrl": "https://github.com/adityasaini404.png",
+    "downloadUrl": "https://github.com/adityasaini404/DotMelo/releases/download/v1.0.0/DotMelo-v1.0.0-arm64-v8a.apk",
+    "websiteUrl": "https://adityasaini404.github.io/DotMelo/",
+    "version": "v1.0.0"
   }
-
 ]
