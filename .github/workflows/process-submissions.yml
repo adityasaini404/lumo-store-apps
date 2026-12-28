@@ -130,13 +130,17 @@ jobs:
             if (addedCount > 0) {
               fs.writeFileSync('apps.json', JSON.stringify(catalog, null, 2) + '\n', 'utf8');
             }
+            const addedKeys = processedIssues.flatMap(p => p.apps.map(a => a.key)).filter(Boolean);
             core.setOutput('processed_issues', JSON.stringify(processedIssues));
+            core.setOutput('added_keys', addedKeys.join(','));
 
-      - name: Rebuild mirror.json immediately with sizes and total downloads
+      - name: Sync mirror.json for newly approved app(s) only
+        if: steps.merge.outputs.added_keys != ''
         env:
           GH_PAT: ${{ secrets.GH_PAT }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 .github/scripts/build_mirror.py
+          ADDED_KEYS: ${{ steps.merge.outputs.added_keys }}
+        run: python3 .github/scripts/build_mirror.py --only-keys "$ADDED_KEYS"
 
       - name: Commit updated apps.json and mirror.json
         run: |

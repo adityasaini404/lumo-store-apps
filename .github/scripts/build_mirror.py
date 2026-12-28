@@ -339,6 +339,13 @@ def fetch_gitlab_mirror(app: dict[str, Any]) -> dict[str, Any] | None:
 
 
 def main() -> int:
+    only_keys: set[str] = set()
+    args = sys.argv[1:]
+    if "--only-keys" in args:
+        idx = args.index("--only-keys")
+        if idx + 1 < len(args):
+            only_keys = {k.strip().lower() for k in args[idx + 1].split(",") if k.strip()}
+
     apps_path = Path("apps.json")
     mirror_path = Path("mirror.json")
     if not apps_path.exists():
@@ -356,7 +363,7 @@ def main() -> int:
             prev = {}
 
     token = pick_valid_github_token()
-    out: dict[str, Any] = {}
+    out: dict[str, Any] = dict(prev) if only_keys else {}
     summary_rows: list[tuple[str, str, str, int, int, str]] = []
     grand_total_downloads = 0
     failed_count = 0
@@ -370,25 +377,34 @@ def main() -> int:
         direct_dl = (app.get("downloadUrl") or "").strip()
 
         key = ""
-        entry: dict[str, Any] | None = None
         source_label = "Direct"
+        if "/" in gh_repo:
+            key = gh_repo
+            source_label = "GitHub"
+        elif "/" in cb_repo:
+            key = f"cb:{cb_repo.lower()}"
+            source_label = "Codeberg"
+        elif "/" in gl_repo:
+            key = f"gl:{gl_repo.lower()}#{app_id}" if app_id else f"gl:{gl_repo.lower()}"
+            source_label = "GitLab"
+        elif direct_dl.startswith(("http://", "https://")) and app_id:
+            key = app_id
 
+        if not key:
+            continue
+
+        if only_keys and key.lower() not in only_keys and app_id.lower() not in only_keys:
+            continue
+
+        entry: dict[str, Any] | None = None
         try:
-            if "/" in gh_repo:
-                key = gh_repo
-                source_label = "GitHub"
+            if source_label == "GitHub":
                 entry = fetch_github_mirror(gh_repo, token)
-            elif "/" in cb_repo:
-                key = f"cb:{cb_repo.lower()}"
-                source_label = "Codeberg"
+            elif source_label == "Codeberg":
                 entry = fetch_codeberg_mirror(cb_repo)
-            elif "/" in gl_repo:
-                key = f"gl:{gl_repo.lower()}#{app_id}" if app_id else f"gl:{gl_repo.lower()}"
-                source_label = "GitLab"
+            elif source_label == "GitLab":
                 entry = fetch_gitlab_mirror(app)
-            elif direct_dl.startswith(("http://", "https://")) and app_id:
-                key = app_id
-                source_label = "Direct"
+            else:
                 sz = probe_content_length(direct_dl)
                 if sz > 0 or app.get("version"):
                     entry = {
@@ -406,7 +422,7 @@ def main() -> int:
         except Exception as exc:
             failed_count += 1
             print(f"[warn] {app_name} ({key or app_id}) failed: {exc}")
-            if key and key in prev:
+            if key in prev:
                 entry = prev[key]
                 print(f"[keep] Preserved previous mirror entry for {key}")
 
@@ -435,6 +451,7 @@ def main() -> int:
         print("[error] Fetched 0 entries; preserving existing mirror.json instead of wiping it.", file=sys.stderr)
         return 1
 
+    grand_total_downloads = sum(int((v or {}).get("downloadCount", 0) or 0) for v in out.values())
     mirror_path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"\n=== Catalog Mirror Complete: {len(out)}/{len(apps)} mirrored | Grand Total Downloads: {grand_total_downloads:,} ===")
 

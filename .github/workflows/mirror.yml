@@ -1,13 +1,8 @@
 name: Build mirror.json
 
 on:
-  push:
-    paths:
-      - 'apps.json'
-      - '.github/scripts/build_mirror.py'
-      - '.github/workflows/mirror.yml'
   schedule:
-    - cron: '0 */4 * * *'
+    - cron: '0 */6 * * *'
   workflow_dispatch:
 
 permissions:
