@@ -18,6 +18,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Merge approved submission JSON into apps.json
+        id: merge
         uses: actions/github-script@v7
         with:
           script: |
@@ -43,7 +44,6 @@ jobs:
                   return Array.isArray(parsed) ? parsed : [parsed];
                 } catch (_) {}
               }
-              // Fallback: parse GitHub Issue Form sections if developer submitted on web
               const pick = (heading) => {
                 const re = new RegExp(`###\\s*${heading}\\s*\\n+([^#]+)`, 'i');
                 const found = body.match(re);
@@ -88,7 +88,9 @@ jobs:
               return;
             }
 
-            const added = [];
+            const processedIssues = [];
+            let addedCount = 0;
+
             for (const issue of targetIssues) {
               const entries = extractFromIssueBody(issue.body || '', issue.title || '');
               if (entries.length === 0) {
@@ -101,6 +103,7 @@ jobs:
                 if (!rawApp || !rawApp.name) continue;
                 const entry = { ...rawApp };
                 entry.name = String(entry.name).trim();
+                if (entry.author) entry.author = String(entry.author).trim();
                 entry.id = (entry.id ? String(entry.id) : entry.name.toLowerCase().replace(/[^a-z0-9]/g, '')).trim();
                 if (entry.githubRepo) entry.githubRepo = normalizeRepo(entry.githubRepo);
 
@@ -115,35 +118,74 @@ jobs:
                 }
 
                 catalog.push(entry);
-                issueAdded.push(entry.name);
-                added.push(entry.name);
+                issueAdded.push({ name: entry.name, key: entry.githubRepo || entry.id });
+                addedCount++;
               }
 
               if (issueAdded.length > 0) {
-                await github.rest.issues.createComment({
-                  owner: context.repo.owner,
-                  repo: context.repo.repo,
-                  issue_number: issue.number,
-                  body: `Added **${issueAdded.join(', ')}** to \`apps.json\`! Mirror metadata will refresh shortly.`
-                });
-                await github.rest.issues.update({
-                  owner: context.repo.owner,
-                  repo: context.repo.repo,
-                  issue_number: issue.number,
-                  state: 'closed'
-                });
+                processedIssues.push({ number: issue.number, apps: issueAdded });
               }
             }
 
-            if (added.length > 0) {
+            if (addedCount > 0) {
               fs.writeFileSync('apps.json', JSON.stringify(catalog, null, 2) + '\n', 'utf8');
             }
+            core.setOutput('processed_issues', JSON.stringify(processedIssues));
 
-      - name: Commit updated apps.json
+      - name: Rebuild mirror.json immediately with sizes and total downloads
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/build_mirror.py
+
+      - name: Commit updated apps.json and mirror.json
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "Lumo Catalog Bot"
-          git add apps.json
-          git diff --staged --quiet && echo "No new catalog changes" && exit 0
-          git commit -m "Catalog: add approved app submissions"
+          git add apps.json mirror.json
+          git diff --staged --quiet && echo "No catalog or mirror changes" && exit 0
+          git commit -m "Catalog & mirror: sync approved submission stats"
           git push
+
+      - name: Comment resolved size & downloads and close approved issues
+        if: steps.merge.outputs.processed_issues != '[]' && steps.merge.outputs.processed_issues != ''
+        env:
+          PROCESSED_ISSUES: ${{ steps.merge.outputs.processed_issues }}
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const processed = JSON.parse(process.env.PROCESSED_ISSUES || '[]');
+            let mirror = {};
+            try {
+              mirror = JSON.parse(fs.readFileSync('mirror.json', 'utf8'));
+            } catch (_) {}
+
+            const fmtSize = (bytes) => {
+              if (!bytes || bytes <= 0) return 'Dynamic';
+              const mb = bytes / (1024 * 1024);
+              return mb >= 1 ? `${mb.toFixed(1)} MB` : `${Math.round(bytes / 1024)} KB`;
+            };
+
+            for (const item of processed) {
+              const lines = item.apps.map(a => {
+                const m = mirror[a.key];
+                if (m) {
+                  return `- **${a.name}** (\`${m.version || 'latest'}\`) · Size: **${fmtSize(m.size)}** · Total Downloads: **${Number(m.downloadCount || 0).toLocaleString()}**`;
+                }
+                return `- **${a.name}** added to \`apps.json\``;
+              });
+
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: item.number,
+                body: `Added to \`apps.json\` and synced \`mirror.json\`!\n\n${lines.join('\n')}`
+              });
+              await github.rest.issues.update({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: item.number,
+                state: 'closed'
+              });
+            }

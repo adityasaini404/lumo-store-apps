@@ -4,8 +4,10 @@ on:
   push:
     paths:
       - 'apps.json'
+      - '.github/scripts/build_mirror.py'
+      - '.github/workflows/mirror.yml'
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '0 */4 * * *'
   workflow_dispatch:
 
 permissions:
@@ -19,78 +21,15 @@ jobs:
 
       - name: Generate mirror.json
         env:
-          GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
-        run: |
-          python3 - <<'PYEOF'
-          import json, urllib.request, os
-
-          token = os.environ.get('GH_TOKEN', '').strip()
-          with open('apps.json', encoding='utf-8') as f:
-              apps = json.load(f)
-
-          def detect_arch(filename):
-              n = filename.lower()
-              if 'arm64' in n or 'aarch64' in n: return 'arm64-v8a'
-              if 'armeabi-v7a' in n or 'armv7' in n: return 'armeabi-v7a'
-              if 'x86_64' in n: return 'x86_64'
-              if 'x86' in n: return 'x86'
-              return 'universal'
-
-          def is_apk(name):
-              n = name.lower()
-              return n.endswith(('.apk', '.apks', '.xapk', '.apkm'))
-
-          out = {}
-          for app in apps:
-              repo = app.get('githubRepo', '').strip()
-              if '/' not in repo:
-                  continue
-
-              headers = {'User-Agent': 'LumoMirror'}
-              if token:
-                  headers['Authorization'] = f'Bearer {token}'
-
-              try:
-                  req = urllib.request.Request(f'https://api.github.com/repos/{repo}/releases/latest', headers=headers)
-                  with urllib.request.urlopen(req, timeout=15) as r:
-                      data = json.load(r)
-
-                  apk_assets = [a for a in data.get('assets', []) if is_apk(a['name'])]
-                  if not apk_assets:
-                      continue
-
-                  variants = [{
-                      'filename': a['name'],
-                      'arch': detect_arch(a['name']),
-                      'size': a['size'],
-                      'downloadUrl': a['browser_download_url'],
-                      'downloadCount': a.get('download_count', 0)
-                  } for a in apk_assets]
-
-                  main = next((v for v in variants if v['arch'] == 'arm64-v8a'), variants[0])
-                  out[repo] = {
-                      'version': data.get('tag_name', ''),
-                      'releaseNotes': data.get('body', ''),
-                      'size': main['size'],
-                      'downloadUrl': main['downloadUrl'],
-                      'downloadCount': sum(v['downloadCount'] for v in variants),
-                      'updatedAt': data.get('published_at', ''),
-                      'variants': variants
-                  }
-              except Exception as e:
-                  print(f"skip {repo}: {e}")
-
-          with open('mirror.json', 'w', encoding='utf-8') as f:
-              json.dump(out, f, ensure_ascii=False, indent=2)
-              f.write('\n')
-          print(f"done, {len(out)} apps written")
-          PYEOF
+          GH_PAT: ${{ secrets.GH_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/build_mirror.py
 
       - name: Commit mirror.json
         run: |
           git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
+          git config --local user.name "Lumo Mirror Bot"
           git add mirror.json
-          git diff --staged --quiet && echo "No changes" && exit 0
+          git diff --staged --quiet && echo "No mirror changes" && exit 0
           git commit -m "Update mirror.json"
           git push
