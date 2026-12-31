@@ -4,67 +4,67 @@
     "releaseNotes": "## What's Changed\r\n* Rework version settings and read real APK versions (#2348) by @ImranR98 in https://github.com/ImranR98/Obtainium/pull/3620\r\n* Translate remaining English strings in fr.json by @Mickael81 in https://github.com/ImranR98/Obtainium/pull/3546\r\n* Update Russian translation by @solokot in https://github.com/ImranR98/Obtainium/pull/3549\r\n* Update ja.json by @bluefly000 in https://github.com/ImranR98/Obtainium/pull/3558\r\n* Add TV installation note by @dav-hofmann in https://github.com/ImranR98/Obtainium/pull/3591\r\n* Apply the minimum update age to apps that have no release yet by @uveshm003 in https://github.com/ImranR98/Obtainium/pull/3555\r\n* Fix architecture filter treating every APK as universal when the app name contains \"universal\" (#3556) by @mohamedmajid91 in https://github.com/ImranR98/Obtainium/pull/3565\r\n* Normalize official F-Droid package URLs (#3584) by @ArtemChikolaev in https://github.com/ImranR98/Obtainium/pull/3600\r\n* Prefer the device's primary ABI in F-Droid repo selection (#3246) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3603\r\n* Collapse groups on startup only after the apps have loaded by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3608\r\n* Clear the selection after moving selected apps to another category by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3609\r\n* Match release tags that carry a channel label before the version by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3610\r\n* Make the app detail header card an open-app control (#3562) by @sharifmdathar in https://github.com/ImranR98/Obtainium/pull/3563\r\n* Add an option to hide non-installed apps in Update health (#3581) by @DevShoaib78 in https://github.com/ImranR98/Obtainium/pull/3599\r\n* Add an update health check for apps without an expected certificate hash (#3592) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3605\r\n* Add an update health check for apps left with several APKs (#3579) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3606\r\n* Add a monochrome colour scheme by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3612\r\n* Reuse GitHub requests across apps in an update batch by @Obegg in https://github.com/ImranR98/Obtainium/pull/3576\r\n* Share apps directly with Verified Apps without share sheet by @alicemarquez in https://github.com/ImranR98/Obtainium/pull/3574\r\n* Share a signing certificate hash by tapping it (#3572) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3604\r\n* Add settings for the remove dialog's default choices by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3611\r\n* Add \"Skip this version\" to the app page (#3587) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3607\r\n* Update renamed and removed names in the developer guide by @rawsun007 in https://github.com/ImranR98/Obtainium/pull/3588\r\n* Make the in-app source webpage follow the app theme (#3590) by @shaurya-8055 in https://github.com/ImranR98/Obtainium/pull/3618\r\n* i18n(zh-Hant-TW): complete and refine Traditional Chinese translations by @NeKoOuO in https://github.com/ImranR98/Obtainium/pull/3557\r\n* Update uk.json by @PavloPogonets in https://github.com/ImranR98/Obtainium/pull/3560\r\n* Translation: Complete Arabic localization (ar.json) by @NaderEmad9 in https://github.com/ImranR98/Obtainium/pull/3595\r\n* Hold background updates while the app is in use by @poodle64 in https://github.com/ImranR98/Obtainium/pull/3568\r\n* By @ImranR98 in https://github.com/ImranR98/Obtainium/pull/3627:\r\n    * Fix install session leaks in android_package_installer (#3538)\r\n    * Make Android version codes deterministic and monotonic (#3550)\r\n    * Pin HCPP manifest metadata for reproducible builds (#3554)\r\n    * Use the Aptoide API instead of scraping Cloudflare-protected app pages (#3561)\r\n    * Refresh installed package info before verification and install decisions (#3571)\r\n    * Allow manual update checks for disabled apps on the detail page (#3585)\r\n    * Replace the system-font toggle with a three-option font setting (#3570)\r\n    * Hash a fixed byte prefix for partial APK versions (#3624)\r\n* Show install errors when updating from the apps list (#3569) by @shaurya-8055 in https://github.com/ImranR98/Obtainium/pull/3622\r\n* Translation: Update hu.json by @summoner001 in https://github.com/ImranR98/Obtainium/pull/3623\r\n* Update Russian translation by @solokot in https://github.com/ImranR98/Obtainium/pull/3625\r\n* Translate remaining English strings in fr.json by @Mickael81 in https://github.com/ImranR98/Obtainium/pull/3626\r\n\r\n## New Contributors\r\n* @dav-hofmann made their first contribution in https://github.com/ImranR98/Obtainium/pull/3591\r\n* @uveshm003 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3555\r\n* @mohamedmajid91 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3565\r\n* @ArtemChikolaev made their first contribution in https://github.com/ImranR98/Obtainium/pull/3600\r\n* @Sharique-Hassan-Malik made their first contribution in https://github.com/ImranR98/Obtainium/pull/3603\r\n* @sharifmdathar made their first contribution in https://github.com/ImranR98/Obtainium/pull/3563\r\n* @Obegg made their first contribution in https://github.com/ImranR98/Obtainium/pull/3576\r\n* @alicemarquez made their first contribution in https://github.com/ImranR98/Obtainium/pull/3574\r\n* @rawsun007 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3588\r\n* @shaurya-8055 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3618\r\n* @NeKoOuO made their first contribution in https://github.com/ImranR98/Obtainium/pull/3557\r\n* @NaderEmad9 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3595\r\n* @poodle64 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3568\r\n\r\n**Full Changelog**: https://github.com/ImranR98/Obtainium/compare/v1.7.5...v1.7.6",
     "size": 34351790,
     "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-fdroid-release.apk",
-    "downloadCount": 4036770,
-    "latestDownloadCount": 325233,
+    "downloadCount": 4040868,
+    "latestDownloadCount": 328844,
     "releaseCount": 30,
     "updatedAt": "2026-12-18T05:01:20Z",
-    "stars": 23307,
+    "stars": 23317,
     "variants": [
       {
         "filename": "app-arm64-v8a-fdroid-release.apk",
         "arch": "arm64-v8a",
         "size": 34351790,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-fdroid-release.apk",
-        "downloadCount": 30622
+        "downloadCount": 31022
       },
       {
         "filename": "app-arm64-v8a-release.apk",
         "arch": "arm64-v8a",
         "size": 34351790,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-release.apk",
-        "downloadCount": 229451
+        "downloadCount": 231542
       },
       {
         "filename": "app-armeabi-v7a-fdroid-release.apk",
         "arch": "armeabi-v7a",
         "size": 30710456,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-armeabi-v7a-fdroid-release.apk",
-        "downloadCount": 2513
+        "downloadCount": 2564
       },
       {
         "filename": "app-armeabi-v7a-release.apk",
         "arch": "armeabi-v7a",
         "size": 30710456,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-armeabi-v7a-release.apk",
-        "downloadCount": 6577
+        "downloadCount": 6646
       },
       {
         "filename": "app-fdroid-release.apk",
         "arch": "universal",
         "size": 93769141,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-fdroid-release.apk",
-        "downloadCount": 1281
+        "downloadCount": 1305
       },
       {
         "filename": "app-release.apk",
         "arch": "universal",
         "size": 93769141,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-release.apk",
-        "downloadCount": 51844
+        "downloadCount": 52775
       },
       {
         "filename": "app-x86_64-fdroid-release.apk",
         "arch": "x86_64",
         "size": 36555423,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-x86_64-fdroid-release.apk",
-        "downloadCount": 384
+        "downloadCount": 395
       },
       {
         "filename": "app-x86_64-release.apk",
         "arch": "x86_64",
         "size": 36555423,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-x86_64-release.apk",
-        "downloadCount": 2561
+        "downloadCount": 2595
       }
     ]
   },
@@ -73,8 +73,8 @@
     "releaseNotes": "## What's New in PadhteRaho v3.0.0\r\n\r\n### Student Studio & Career Workspace\r\n- **Tech Interview Arena (NEW):** Offline MCQ practice quizzes across Java & OOPs, DSA, Android, and DBMS & SQL with instant explanations, high-score tracking, and Oral Interview Q&A revision mode.\r\n- **ATS Resume Studio Upgrade:** Live 0–100% ATS Resume Strength meter, 5 A4 templates (including Minimal Executive and 2-column Creative Sidebar PDF), Certifications & Achievements section, and one-tap PDF export/share.\r\n- **Redesigned Studio Hub:** Clean workspace command banner with live daily focus stats, Code Studio IDE, Focus Pomodoro, Flashcards, CGPA & 75% Attendance Planner, Dry-Run Whiteboard, and Offline PDFs.\r\n\r\n### Themes, Personalization & UI Overhaul\r\n- **Revamped Appearance Studio:** System, Light, Dark, and redesigned **Apple Glass** theme with **6 Material color palettes** (Ocean, Dynamic, Emerald, Violet, Sunset, Crimson).\r\n- **Custom Icons:** 3 UI/navigation icon styles (Classic, Minimal Line, Material Bold) + **5 switchable Home Screen App Launcher Icons**.\r\n- **Consistent Theme Styling:** All sheets, dialogs, cards, and lists redesigned to adapt cleanly across Material palettes and Apple Glass.\r\n\r\n### Video Player & Home Experience\r\n- **Full Course Playlist Restoration:** Opening a lecture from Home **Continue Watching**, **Recent Lectures**, or **See All** now restores the entire course playlist at your exact lecture.\r\n- **Smooth Replay on Completion:** Fixed playback restart after a lecture finishes (`STATE_ENDED`) and auto-resets completed timestamps so re-watching starts cleanly from `00:00`.\r\n- **Home Learning Dashboard:** Profile customization, 7-day study bar chart, daily focus ring, and interactive daily study checklist.\r\n\r\n### Settings & Sharing\r\n- **Official Website & APK Link:** Quick Copy & Share actions in Settings for `https://adityasaini404.github.io/PadhteRaho-Apk/`.",
     "size": 21189833,
     "downloadUrl": "https://github.com/adityasaini404/PadhteRaho-Apk/releases/download/v3.0.0/PadhteRaho-v3.0.0.apk",
-    "downloadCount": 1393,
-    "latestDownloadCount": 314,
+    "downloadCount": 1400,
+    "latestDownloadCount": 321,
     "releaseCount": 5,
     "updatedAt": "2026-12-12T17:53:42Z",
     "stars": 5,
@@ -84,7 +84,7 @@
         "arch": "universal",
         "size": 21189833,
         "downloadUrl": "https://github.com/adityasaini404/PadhteRaho-Apk/releases/download/v3.0.0/PadhteRaho-v3.0.0.apk",
-        "downloadCount": 314
+        "downloadCount": 321
       }
     ]
   },
@@ -93,8 +93,8 @@
     "releaseNotes": "Netly v1.4\r\nNew\r\nAuto-update: new versions download quietly in the background. You get a notification, and a one-tap install prompt when the download is ready.\r\nMetadata in downloads: title, artist, album and cover art are now saved inside your audio and video files.\r\nMusic app support: audio downloads are saved to Music/Netly, so they show up properly in your music player and gallery.\r\nPlayIt-style queue: the player now has a queue/playlist panel. You can drag to reorder, remove items, switch repeat modes, and see each item's quality and size.\r\nImproved\r\nFaster downloads: merging audio and video, and saving to storage, is now many times faster, especially for long lectures and big files.\r\nSmoother app: transitions, the navigation bar and the mini ↔ full player animation are faster and smoother.\r\nPlayer layout: fixed overlapping controls, and Play stays centered even when there is no Previous or Next.\r\nFixed\r\nInstagram reels and images that failed to download.\r\nAudio files not showing artist name or album art.",
     "size": 94943945,
     "downloadUrl": "https://github.com/sumitkumartiwari19-sudo/Netly/releases/download/1.4/Netly.apk",
-    "downloadCount": 4450,
-    "latestDownloadCount": 797,
+    "downloadCount": 4452,
+    "latestDownloadCount": 799,
     "releaseCount": 5,
     "updatedAt": "2026-11-03T10:27:24Z",
     "stars": 20,
@@ -104,7 +104,7 @@
         "arch": "universal",
         "size": 94943945,
         "downloadUrl": "https://github.com/sumitkumartiwari19-sudo/Netly/releases/download/1.4/Netly.apk",
-        "downloadCount": 797
+        "downloadCount": 799
       }
     ]
   },
@@ -133,18 +133,18 @@
     "releaseNotes": "\r\n<img width=\"1920\" height=\"1440\" alt=\"shot 1x\" src=\"https://github.com/user-attachments/assets/cc03fedf-6607-49e3-bd53-0eab210c7631\" />\r\n\r\nEvery update aims to make Echo Music a little better from every corner, and while not every change will be for everyone, there is something here for most people. This one brings song share cards, more Mix in the car and smoother hand-overs between songs. Here's what's new.\r\n\r\n## Highlights\r\n\r\n- **Share cards:** Share a song as a clean still image or an animated GIF.\r\n- **Android Auto:** New Mix controls, with smarter next-song picks.\r\n- **Cyberpunk theme:** A new neon look with scanlines and HUD styling.\r\n- **Better Mix:** Hand-overs between songs with vocals are placed more carefully.\r\n- **Troubleshoot screen:** A one-tap fix for music that is stuck or not playing.\r\n\r\n## New Features\r\n\r\n### Sharing\r\n- **Share cards:** A card with artwork, title and artist over a soft gradient, shared as a PNG or looping GIF. (#1152)\r\n- **Share dialog:** Choose between sharing a card or a link from one place.\r\n\r\n### Android Auto\r\n- **Mix controls:** A Mix switch is now available in the car, and the Mix button also picks the best next song.\r\n\r\n### Appearance\r\n- **Cyberpunk theme:** A new theme mode with its own design system. (#1211)\r\n- **Launch intro:** An optional logo animation with sound when you open the app. It is off by default. (#1189)\r\n\r\n### App\r\n- **Troubleshoot screen:** Found in Settings, it can reset a stale sign-in and restart the app while keeping your library and downloads.\r\n- **Christmas greeting:** A seasonal notification on 25 December.\r\n\r\n## Improvements\r\n\r\n### Interface\r\n- **What's New dialog:** Redesigned to match the rest of the app.\r\n- **Android Auto layout:** Lossless and Mix now appear after the artist, and radio sits next to like.\r\n- **Settings:** Account settings now come first. (#1120)\r\n- **Icons:** New icons for Best Part and Echo Connect.\r\n\r\n### Playback and Mix\r\n- **Sung hand-overs:** Mix now aims to switch at pauses or section endings, and can add stunts when special effects are on. (#1173)\r\n- **Faster playback start:** Removed redundant slow fallbacks when loading a stream. (#1176)\r\n- **Mix preparation:** Look-ahead analysis now pauses closer to the blend. (#1175)\r\n\r\n### Search\r\n- **Ranking:** Better exact matches for decorated titles and filtered tabs. (#1195)\r\n- **Top results:** Updates to top results in search. (#1111)\r\n\r\n### Defaults\r\n- **Screen-off volume keys:** This control is now off by default.\r\n\r\n### Languages\r\n- **French and Turkish:** New and updated translations. (#1109, #1114, #1180, #1181, #1201)\r\n\r\n## Bug Fixes\r\n\r\n- Fixed a crash and volume drop at the end of a mix. (#1110)\r\n- Fixed high memory use in Mix. (#1146)\r\n- Fixed songs with only absolute loudness data being raised and clipped instead of lowered.\r\n- Fixed playback failing without trying fallback options. (#1168)\r\n- Fixed sign-in authentication when the usual cookie is unavailable. (#1169)\r\n- Fixed system and slider volume not syncing to USB DACs. (#1170)\r\n- Fixed a possible freeze during playback token generation. (#1164)\r\n- Fixed network connections not being closed properly. (#1162)\r\n- Fixed a possible crash in the lyrics metadata cleaner. (#1147)\r\n- Fixed playlist order when syncing or merging. (#1148)\r\n- Fixed an issue with reopening the mini player. (#1118)\r\n- Fixed chart loading, retry and artist radio issues. (#1112)\r\n- Fixed Spotify matching songs by the wrong artist. (#1210)\r\n- Fixed the app staying in portrait after leaving a video. (#1215)\r\n- Fixed custom display density being lost after configuration changes. (#1196)\r\n- Fixed missing cover art in the car after a song change.\r\n- Fixed What's New loading problems and images showing as raw code.\r\n\r\n## Internal\r\n\r\n- Bumped version to 1.4.13 (build 174).\r\n- Replaced live-network tests and expanded CI test coverage. (#1163, #1165)\r\n- Updated coroutines, Hilt and Firebase. (#1182, #1184, #1185)\r\n- Improved issue templates, code review, contributor updates and Discord release announcements. (#1216, #1218, #1219)\r\n\r\n## Contributors\r\n\r\nThank you to everyone who contributed to this release.\r\n\r\n- @iad1tya: Maintainer; share redesign, troubleshooting, interface and project upkeep.\r\n- @gerry02: Mix, Android Auto, search, charts and mini player.\r\n- @Sabari-Vasan-SM: Cyberpunk theme, playback, audio, search and fixes.\r\n- @kqtff: Share cards, launch intro and settings.\r\n- @sivaprasanth2221: Stability fixes and testing.\r\n- @Mickael81: French translations.\r\n- @paarthjawalkar: Playlist order and metadata cleaner fixes.\r\n- @pranav6004: Mix memory fix.\r\n- @sayandeep0212: Video orientation fix.\r\n- @aktastarik: Turkish translations.",
     "size": 176027461,
     "downloadUrl": "https://github.com/EchoMusicApp/Echo-Music/releases/download/v1.4.13/Echo.Music.apk",
-    "downloadCount": 2582294,
-    "latestDownloadCount": 106586,
+    "downloadCount": 2584807,
+    "latestDownloadCount": 108852,
     "releaseCount": 24,
     "updatedAt": "2026-12-24T11:17:18Z",
-    "stars": 3525,
+    "stars": 3527,
     "variants": [
       {
         "filename": "Echo.Music.apk",
         "arch": "universal",
         "size": 176027461,
         "downloadUrl": "https://github.com/EchoMusicApp/Echo-Music/releases/download/v1.4.13/Echo.Music.apk",
-        "downloadCount": 106586
+        "downloadCount": 108852
       }
     ]
   },
@@ -165,25 +165,25 @@
     "releaseNotes": "- Added support for Shizuku.\r\n- Added Danish and Galician translation.\r\n- Changed encryption when creating ZIP archive from ZipCrypto to AES-256.\r\n- Material Design 2 theme may be removed in the upcoming version 1.8.0.\r\n- Other bug fixes and improvements.",
     "size": 10944578,
     "downloadUrl": "https://github.com/zhanghai/MaterialFiles/releases/download/v1.7.5/app-release-fdroid.apk",
-    "downloadCount": 425123,
-    "latestDownloadCount": 126640,
+    "downloadCount": 425537,
+    "latestDownloadCount": 127001,
     "releaseCount": 30,
     "updatedAt": "2026-09-20T06:28:21Z",
-    "stars": 9932,
+    "stars": 9936,
     "variants": [
       {
         "filename": "app-release-fdroid.apk",
         "arch": "universal",
         "size": 10944578,
         "downloadUrl": "https://github.com/zhanghai/MaterialFiles/releases/download/v1.7.5/app-release-fdroid.apk",
-        "downloadCount": 22932
+        "downloadCount": 23004
       },
       {
         "filename": "app-release-universal.apk",
         "arch": "universal",
         "size": 13747821,
         "downloadUrl": "https://github.com/zhanghai/MaterialFiles/releases/download/v1.7.5/app-release-universal.apk",
-        "downloadCount": 103708
+        "downloadCount": 103997
       }
     ]
   },
@@ -192,25 +192,25 @@
     "releaseNotes": "App Manager v4.1.1 improves permissions, installation, ADB connectivity, and several other parts of the application. Visit Settings > About > Version/Changelog for details.\r\n\r\n**Revoke Internet Permission**\r\nApp Manager can now block internet for individual applications utilizing the eBPF rules in root or ADB mode. To block internet for an application, go to the \"Uses permissions\" tab and click on the toggle button next to `android.permission.INTERNET` to revoke the permission.\r\n  \r\n_Known Limitation._ The eBPF rules are lost after a reboot. App Manager attempts to restore the rules right after a reboot. However, in ADB mode, it might take a while to connect to wireless debugging depending on the availability of a Wi-Fi connection. This might allow applications that start after a reboot to use internet.  \r\n\r\n**Others**\r\n- Added support for editing `.bat` files  \r\n- Improved installation reliability and performance  \r\n- Improved permission management  \r\n- Improved ADB pairing, connections, and mode handling  \r\n- Improved settings transitions and startup messages  \r\n- Fixed displaying profiles after creating a profile for the first time  \r\n- Fixed intercepting browser URLs  \r\n- Fixed listing applications on Android 17  \r\n- Fixed title ordering in What's New dialog.  \r\n\r\n**Full Changelog**: https://github.com/MuntashirAkon/AppManager/compare/v4.1.0...v4.1.1",
     "size": 28270163,
     "downloadUrl": "https://github.com/MuntashirAkon/AppManager/releases/download/v4.1.1/AppManager_v4.1.1.apk",
-    "downloadCount": 943975,
-    "latestDownloadCount": 152080,
+    "downloadCount": 944275,
+    "latestDownloadCount": 152365,
     "releaseCount": 30,
     "updatedAt": "2026-09-04T11:52:33Z",
-    "stars": 10115,
+    "stars": 10120,
     "variants": [
       {
         "filename": "AppManager_v4.1.1.apk",
         "arch": "universal",
         "size": 28270163,
         "downloadUrl": "https://github.com/MuntashirAkon/AppManager/releases/download/v4.1.1/AppManager_v4.1.1.apk",
-        "downloadCount": 142390
+        "downloadCount": 142652
       },
       {
         "filename": "AppManager_v4.1.1.apks",
         "arch": "universal",
         "size": 24500001,
         "downloadUrl": "https://github.com/MuntashirAkon/AppManager/releases/download/v4.1.1/AppManager_v4.1.1.apks",
-        "downloadCount": 9690
+        "downloadCount": 9713
       }
     ]
   },
@@ -219,8 +219,8 @@
     "releaseNotes": "- Renew web server TLS certificate\r\n- Update Android gradle plugin\r\n\r\nSpecial thanks to masudscloud for its bug report.",
     "size": 13955875,
     "downloadUrl": "https://github.com/AdAway/AdAway/releases/download/v6.1.4/AdAway-6.1.4-20241027.apk",
-    "downloadCount": 2672829,
-    "latestDownloadCount": 556283,
+    "downloadCount": 2673047,
+    "latestDownloadCount": 556443,
     "releaseCount": 30,
     "updatedAt": "2024-10-27T14:19:54Z",
     "stars": 9800,
@@ -230,7 +230,7 @@
         "arch": "universal",
         "size": 13955875,
         "downloadUrl": "https://github.com/AdAway/AdAway/releases/download/v6.1.4/AdAway-6.1.4-20241027.apk",
-        "downloadCount": 556283
+        "downloadCount": 556443
       }
     ]
   },
@@ -239,46 +239,46 @@
     "releaseNotes": "### Fixes\r\n- Update python to 3.11\r\n\r\n\r\n**Full Changelog**: https://github.com/JunkFood02/Seal/compare/v1.13.0...v1.13.1",
     "size": 43069442,
     "downloadUrl": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-arm64-v8a-release.apk",
-    "downloadCount": 10272931,
-    "latestDownloadCount": 3311786,
+    "downloadCount": 10274233,
+    "latestDownloadCount": 3312819,
     "releaseCount": 30,
     "updatedAt": "2024-10-16T17:00:00Z",
-    "stars": 32164,
+    "stars": 32171,
     "variants": [
       {
         "filename": "Seal-1.13.1-arm64-v8a-release.apk",
         "arch": "arm64-v8a",
         "size": 43069442,
         "downloadUrl": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-arm64-v8a-release.apk",
-        "downloadCount": 2707729
+        "downloadCount": 2708508
       },
       {
         "filename": "Seal-1.13.1-armeabi-v7a-release.apk",
         "arch": "armeabi-v7a",
         "size": 40611853,
         "downloadUrl": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-armeabi-v7a-release.apk",
-        "downloadCount": 133194
+        "downloadCount": 133248
       },
       {
         "filename": "Seal-1.13.1-universal-release.apk",
         "arch": "universal",
         "size": 144991600,
         "downloadUrl": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-universal-release.apk",
-        "downloadCount": 377846
+        "downloadCount": 377986
       },
       {
         "filename": "Seal-1.13.1-x86-release.apk",
         "arch": "x86",
         "size": 44364789,
         "downloadUrl": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-x86-release.apk",
-        "downloadCount": 35202
+        "downloadCount": 35222
       },
       {
         "filename": "Seal-1.13.1-x86_64-release.apk",
         "arch": "x86_64",
         "size": 45218592,
         "downloadUrl": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-x86_64-release.apk",
-        "downloadCount": 57815
+        "downloadCount": 57855
       }
     ]
   },
@@ -307,67 +307,67 @@
     "releaseNotes": "## What's Changed\r\n* Added ability to enable floating navigation bar instead of default rectangle\r\n* Added text spacing to default values for Markup Layers by #3488\r\n* Fixed regressions after 4.3.0 by #3489\r\n\r\n**Full Changelog**: https://github.com/T8RIN/ImageToolbox/compare/4.3.0...4.3.1",
     "size": 126820058,
     "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-arm64-v8a.apk",
-    "downloadCount": 205978,
-    "latestDownloadCount": 19352,
+    "downloadCount": 204956,
+    "latestDownloadCount": 19712,
     "releaseCount": 30,
     "updatedAt": "2026-12-25T07:36:52Z",
-    "stars": 16372,
+    "stars": 16378,
     "variants": [
       {
         "filename": "image-toolbox-4.3.1-arm64-v8a.apk",
         "arch": "arm64-v8a",
         "size": 126820058,
         "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-arm64-v8a.apk",
-        "downloadCount": 9498
+        "downloadCount": 9652
       },
       {
         "filename": "image-toolbox-4.3.1-armeabi-v7a.apk",
         "arch": "armeabi-v7a",
         "size": 112713300,
         "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-armeabi-v7a.apk",
-        "downloadCount": 188
+        "downloadCount": 192
       },
       {
         "filename": "image-toolbox-4.3.1-foss-arm64-v8a.apk",
         "arch": "arm64-v8a",
         "size": 117071611,
         "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-foss-arm64-v8a.apk",
-        "downloadCount": 4978
+        "downloadCount": 5074
       },
       {
         "filename": "image-toolbox-4.3.1-foss-armeabi-v7a.apk",
         "arch": "armeabi-v7a",
         "size": 104021617,
         "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-foss-armeabi-v7a.apk",
-        "downloadCount": 103
+        "downloadCount": 105
       },
       {
         "filename": "image-toolbox-4.3.1-foss-universal.apk",
         "arch": "universal",
         "size": 242589035,
         "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-foss-universal.apk",
-        "downloadCount": 1598
+        "downloadCount": 1630
       },
       {
         "filename": "image-toolbox-4.3.1-foss-x86_64.apk",
         "arch": "x86_64",
         "size": 131788377,
         "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-foss-x86_64.apk",
-        "downloadCount": 93
+        "downloadCount": 95
       },
       {
         "filename": "image-toolbox-4.3.1-universal.apk",
         "arch": "universal",
         "size": 266366734,
         "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-universal.apk",
-        "downloadCount": 2819
+        "downloadCount": 2888
       },
       {
         "filename": "image-toolbox-4.3.1-x86_64.apk",
         "arch": "x86_64",
         "size": 141643314,
         "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-x86_64.apk",
-        "downloadCount": 75
+        "downloadCount": 76
       }
     ]
   },
@@ -376,8 +376,8 @@
     "releaseNotes": "### Changelog\r\n\r\n- **Direct image submission:** Removed third-party image-hosting services. Images are now sent directly to search engines without passing through an intermediate image-hosting server, thanks to a new workaround.\r\n- **Privacy-friendly web search:** Added DuckDuckGo, Brave Search, Startpage and Mojeek for searching text selected from OCR results. These are web search options, separate from visual search.\r\n- **Search tab controls:** Added options to enable or disable search engine tab preloading and rearrange the order of search engine tabs.\r\n- **Offline-only mode:** Added an option to disable visual search when drawing a circle, allowing you to use offline features such as OCR and translation without triggering an online search.\r\n- **Search confirmation:** Added an option to ask for confirmation before sending a visual search request.\r\n- **AI assistants:** Added support for Duck.ai and Brave Leo, including custom prompts.\r\n- **Quick Settings tile:** Added a tile for quicker access to CircleToSearch.\r\n- **Improved text selection:** Added long-press and line-drawing gestures to select OCR text, along with Select All.\r\n- **Offline translation improvements:** Added mixed-language detection and expanded OCR language support.\r\n\r\nAnd many more changes... \r\n\r\nI'm too tired and sick 🤧 to list all the changelogs. \r\n\r\nEnjoy the update! ☺️   — now I can finally get some sleep. 😴💤\r\n\r\nYou can contribute by **reporting bugs**, **sharing feature ideas**, \r\nand **suggesting improvements** — or maybe **donate, if you can** ❤️  \r\n\r\n-  PayPal: https://paypal.me/AKSLabsOfficial  \r\n-  UPI: AKSLabs@upi  \r\n-  GitHub Sponsors: https://github.com/sponsors/AKS-Labs",
     "size": 72565587,
     "downloadUrl": "https://github.com/AKS-Labs/CircleToSearch/releases/download/v0.6/app-arm64-v8a-release.apk",
-    "downloadCount": 34052,
-    "latestDownloadCount": 3956,
+    "downloadCount": 34067,
+    "latestDownloadCount": 3970,
     "releaseCount": 6,
     "updatedAt": "2026-12-03T11:32:26Z",
     "stars": 838,
@@ -387,7 +387,7 @@
         "arch": "arm64-v8a",
         "size": 72565587,
         "downloadUrl": "https://github.com/AKS-Labs/CircleToSearch/releases/download/v0.6/app-arm64-v8a-release.apk",
-        "downloadCount": 3956
+        "downloadCount": 3970
       }
     ]
   },
@@ -416,8 +416,8 @@
     "releaseNotes": "### What's New in v1.1.0 (Android + Advanced Web Player & Showcase Site)\r\n- **Dedicated `PartyActivity` Studio + Instant Join Sync + Voice Chat**: Moved Party into a dedicated full-screen studio (`PartyActivity`) with reliable join playback resolution (`resolvingTrackSignature` fix), 1-tap `↻ Sync Song`, **Built-in Song Search & Suggest Picker** (clear song names & Suggest/Play buttons), **Mandatory Host Song Approval Filter**, and **Host-Gated Live Voice Chat** (ducks background song volume to 24% instead of pausing + Enhanced Rich Chat).\r\n- **Isolated Showcase Website & Installable Web Music App**: Brand-new open-source Showcase Site (`index.html` stays strictly in browser) linked seamlessly to the dedicated installable/pinnable **`player.html`** Music App (auto-loads feeds, continuous **Auto-Radio**, **Shuffle Mix**, **Repeat Off/All/One**, Library `Liked/History/Queue`, **Vibe Presets**, Synced Lyrics, HD Video, working Back navigation & Cross-Platform Voice Party).\r\n- **Home Top Bar & Track Header Shuffle Button + Fixed Back Press**: Restored prominent visible Shuffle Mix (`btnRandomMix` + `⇄ Shuffle` track header pill) and fixed Android 13–16+ predictive back navigation (`OnBackPressedDispatcher`) across Home, Library, Search, Player, and Party.\r\n- **Brand-New Floating Control Deck Player & Flagship Lyrics**: Redesigned player stage (`mpControlDeckCard`), fluid typographic lyrics glow, and live **`1.5x / 1.25x / 0.75x`** speed chip updates.\r\n- **Fullscreen Auto-Cam Video Reels + Faster Swiping**: Uniform full-screen Reels with **Auto-Cam horizontal subject tracking**, baked letterbox removal, and adjacent-track pre-warming.\r\n- **HD YouTube Artwork + Clean Home Header**: Upgraded thumbnails to crisp `maxresdefault.jpg` (`=w800-h800-l90-rj`) with automatic fallback, compact rotating Home Hero, and clean `Trending` / `For You` header.\r\n- **17 Indian + Global Languages & Hindi-Strict Sync**: Added Hindi, Punjabi, Bhojpuri, Haryanvi, Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Odia, Assamese, Rajasthani, Urdu/Sufi & English with automatic Hindi-to-Hindi radio queue sync.\r\n- **3 Theme Families (Dark & Light Each) + Updater**: **DotMatrix OS**, **Material UI** (Cookie Play/Pause buttons), and **Liquid Glass**, region/network-adaptive streaming, built-in GitHub Release update checker, and Multi-Platform Share (`Android`, `Laptop PWA / HTML`, `Web`).\r\n\r\n---\r\n\r\n### Download Assets (Upload All 7 Files Below)\r\n- **`DotMelo-v1.1.0-arm64-v8a.apk`** *(Recommended for modern Android phones)*\r\n- **`DotMelo-v1.1.0-universal.apk`** *(All Android devices)*\r\n- **`DotMelo-v1.1.0-armeabi-v7a.apk`** *(Older 32-bit Android phones)*\r\n- **`DotMelo-v1.1.0-x86_64.apk`** / **`DotMelo-v1.1.0-x86.apk`** *(Emulators & ChromeOS)*\r\n- **`DotMelo-Laptop-App.html`** *(Portable Laptop Launcher — double-click on Windows 11 / Mac / Linux to open & pin DotMelo Studio cleanly with zero Smart App Control blocks)*\r\n- **`DotMelo-v1.1.0-SHA256SUMS.txt`** *(Verify file integrity)*\r\n",
     "size": 5831432,
     "downloadUrl": "https://github.com/adityasaini404/DotMelo/releases/download/v1.1.0/DotMelo-v1.1.0-arm64-v8a-release.apk",
-    "downloadCount": 2016,
-    "latestDownloadCount": 234,
+    "downloadCount": 2046,
+    "latestDownloadCount": 262,
     "releaseCount": 2,
     "updatedAt": "2026-12-28T19:48:29Z",
     "stars": 2,
@@ -427,7 +427,7 @@
         "arch": "arm64-v8a",
         "size": 5831432,
         "downloadUrl": "https://github.com/adityasaini404/DotMelo/releases/download/v1.1.0/DotMelo-v1.1.0-arm64-v8a-release.apk",
-        "downloadCount": 197
+        "downloadCount": 215
       },
       {
         "filename": "DotMelo-v1.1.0-armeabi-v7a-release.apk",
@@ -441,14 +441,14 @@
         "arch": "universal",
         "size": 5831432,
         "downloadUrl": "https://github.com/adityasaini404/DotMelo/releases/download/v1.1.0/DotMelo-v1.1.0-universal-release.apk",
-        "downloadCount": 32
+        "downloadCount": 41
       },
       {
         "filename": "DotMelo-v1.1.0-x86-release.apk",
         "arch": "x86",
         "size": 5831432,
         "downloadUrl": "https://github.com/adityasaini404/DotMelo/releases/download/v1.1.0/DotMelo-v1.1.0-x86-release.apk",
-        "downloadCount": 1
+        "downloadCount": 2
       },
       {
         "filename": "DotMelo-v1.1.0-x86_64-release.apk",
