@@ -4,67 +4,67 @@
     "releaseNotes": "## What's Changed\r\n* Rework version settings and read real APK versions (#2348) by @ImranR98 in https://github.com/ImranR98/Obtainium/pull/3620\r\n* Translate remaining English strings in fr.json by @Mickael81 in https://github.com/ImranR98/Obtainium/pull/3546\r\n* Update Russian translation by @solokot in https://github.com/ImranR98/Obtainium/pull/3549\r\n* Update ja.json by @bluefly000 in https://github.com/ImranR98/Obtainium/pull/3558\r\n* Add TV installation note by @dav-hofmann in https://github.com/ImranR98/Obtainium/pull/3591\r\n* Apply the minimum update age to apps that have no release yet by @uveshm003 in https://github.com/ImranR98/Obtainium/pull/3555\r\n* Fix architecture filter treating every APK as universal when the app name contains \"universal\" (#3556) by @mohamedmajid91 in https://github.com/ImranR98/Obtainium/pull/3565\r\n* Normalize official F-Droid package URLs (#3584) by @ArtemChikolaev in https://github.com/ImranR98/Obtainium/pull/3600\r\n* Prefer the device's primary ABI in F-Droid repo selection (#3246) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3603\r\n* Collapse groups on startup only after the apps have loaded by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3608\r\n* Clear the selection after moving selected apps to another category by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3609\r\n* Match release tags that carry a channel label before the version by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3610\r\n* Make the app detail header card an open-app control (#3562) by @sharifmdathar in https://github.com/ImranR98/Obtainium/pull/3563\r\n* Add an option to hide non-installed apps in Update health (#3581) by @DevShoaib78 in https://github.com/ImranR98/Obtainium/pull/3599\r\n* Add an update health check for apps without an expected certificate hash (#3592) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3605\r\n* Add an update health check for apps left with several APKs (#3579) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3606\r\n* Add a monochrome colour scheme by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3612\r\n* Reuse GitHub requests across apps in an update batch by @Obegg in https://github.com/ImranR98/Obtainium/pull/3576\r\n* Share apps directly with Verified Apps without share sheet by @alicemarquez in https://github.com/ImranR98/Obtainium/pull/3574\r\n* Share a signing certificate hash by tapping it (#3572) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3604\r\n* Add settings for the remove dialog's default choices by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3611\r\n* Add \"Skip this version\" to the app page (#3587) by @Sharique-Hassan-Malik in https://github.com/ImranR98/Obtainium/pull/3607\r\n* Update renamed and removed names in the developer guide by @rawsun007 in https://github.com/ImranR98/Obtainium/pull/3588\r\n* Make the in-app source webpage follow the app theme (#3590) by @shaurya-8055 in https://github.com/ImranR98/Obtainium/pull/3618\r\n* i18n(zh-Hant-TW): complete and refine Traditional Chinese translations by @NeKoOuO in https://github.com/ImranR98/Obtainium/pull/3557\r\n* Update uk.json by @PavloPogonets in https://github.com/ImranR98/Obtainium/pull/3560\r\n* Translation: Complete Arabic localization (ar.json) by @NaderEmad9 in https://github.com/ImranR98/Obtainium/pull/3595\r\n* Hold background updates while the app is in use by @poodle64 in https://github.com/ImranR98/Obtainium/pull/3568\r\n* By @ImranR98 in https://github.com/ImranR98/Obtainium/pull/3627:\r\n    * Fix install session leaks in android_package_installer (#3538)\r\n    * Make Android version codes deterministic and monotonic (#3550)\r\n    * Pin HCPP manifest metadata for reproducible builds (#3554)\r\n    * Use the Aptoide API instead of scraping Cloudflare-protected app pages (#3561)\r\n    * Refresh installed package info before verification and install decisions (#3571)\r\n    * Allow manual update checks for disabled apps on the detail page (#3585)\r\n    * Replace the system-font toggle with a three-option font setting (#3570)\r\n    * Hash a fixed byte prefix for partial APK versions (#3624)\r\n* Show install errors when updating from the apps list (#3569) by @shaurya-8055 in https://github.com/ImranR98/Obtainium/pull/3622\r\n* Translation: Update hu.json by @summoner001 in https://github.com/ImranR98/Obtainium/pull/3623\r\n* Update Russian translation by @solokot in https://github.com/ImranR98/Obtainium/pull/3625\r\n* Translate remaining English strings in fr.json by @Mickael81 in https://github.com/ImranR98/Obtainium/pull/3626\r\n\r\n## New Contributors\r\n* @dav-hofmann made their first contribution in https://github.com/ImranR98/Obtainium/pull/3591\r\n* @uveshm003 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3555\r\n* @mohamedmajid91 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3565\r\n* @ArtemChikolaev made their first contribution in https://github.com/ImranR98/Obtainium/pull/3600\r\n* @Sharique-Hassan-Malik made their first contribution in https://github.com/ImranR98/Obtainium/pull/3603\r\n* @sharifmdathar made their first contribution in https://github.com/ImranR98/Obtainium/pull/3563\r\n* @Obegg made their first contribution in https://github.com/ImranR98/Obtainium/pull/3576\r\n* @alicemarquez made their first contribution in https://github.com/ImranR98/Obtainium/pull/3574\r\n* @rawsun007 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3588\r\n* @shaurya-8055 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3618\r\n* @NeKoOuO made their first contribution in https://github.com/ImranR98/Obtainium/pull/3557\r\n* @NaderEmad9 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3595\r\n* @poodle64 made their first contribution in https://github.com/ImranR98/Obtainium/pull/3568\r\n\r\n**Full Changelog**: https://github.com/ImranR98/Obtainium/compare/v1.7.5...v1.7.6",
     "size": 34351790,
     "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-fdroid-release.apk",
-    "downloadCount": 4075229,
-    "latestDownloadCount": 359560,
+    "downloadCount": 4079934,
+    "latestDownloadCount": 364093,
     "releaseCount": 30,
     "updatedAt": "2026-12-18T05:01:20Z",
-    "stars": 23409,
+    "stars": 23423,
     "variants": [
       {
         "filename": "app-arm64-v8a-fdroid-release.apk",
         "arch": "arm64-v8a",
         "size": 34351790,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-fdroid-release.apk",
-        "downloadCount": 34858
+        "downloadCount": 35527
       },
       {
         "filename": "app-arm64-v8a-release.apk",
         "arch": "arm64-v8a",
         "size": 34351790,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-arm64-v8a-release.apk",
-        "downloadCount": 249896
+        "downloadCount": 252628
       },
       {
         "filename": "app-armeabi-v7a-fdroid-release.apk",
         "arch": "armeabi-v7a",
         "size": 30710456,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-armeabi-v7a-fdroid-release.apk",
-        "downloadCount": 3067
+        "downloadCount": 3169
       },
       {
         "filename": "app-armeabi-v7a-release.apk",
         "arch": "armeabi-v7a",
         "size": 30710456,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-armeabi-v7a-release.apk",
-        "downloadCount": 7394
+        "downloadCount": 7515
       },
       {
         "filename": "app-fdroid-release.apk",
         "arch": "universal",
         "size": 93769141,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-fdroid-release.apk",
-        "downloadCount": 1508
+        "downloadCount": 1540
       },
       {
         "filename": "app-release.apk",
         "arch": "universal",
         "size": 93769141,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-release.apk",
-        "downloadCount": 59435
+        "downloadCount": 60277
       },
       {
         "filename": "app-x86_64-fdroid-release.apk",
         "arch": "x86_64",
         "size": 36555423,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-x86_64-fdroid-release.apk",
-        "downloadCount": 485
+        "downloadCount": 488
       },
       {
         "filename": "app-x86_64-release.apk",
         "arch": "x86_64",
         "size": 36555423,
         "downloadUrl": "https://github.com/ImranR98/Obtainium/releases/download/v1.7.6/app-x86_64-release.apk",
-        "downloadCount": 2917
+        "downloadCount": 2949
       }
     ]
   },
@@ -73,8 +73,8 @@
     "releaseNotes": "## What's New in PadhteRaho v3.0.0\r\n\r\n### Student Studio & Career Workspace\r\n- **Tech Interview Arena (NEW):** Offline MCQ practice quizzes across Java & OOPs, DSA, Android, and DBMS & SQL with instant explanations, high-score tracking, and Oral Interview Q&A revision mode.\r\n- **ATS Resume Studio Upgrade:** Live 0–100% ATS Resume Strength meter, 5 A4 templates (including Minimal Executive and 2-column Creative Sidebar PDF), Certifications & Achievements section, and one-tap PDF export/share.\r\n- **Redesigned Studio Hub:** Clean workspace command banner with live daily focus stats, Code Studio IDE, Focus Pomodoro, Flashcards, CGPA & 75% Attendance Planner, Dry-Run Whiteboard, and Offline PDFs.\r\n\r\n### Themes, Personalization & UI Overhaul\r\n- **Revamped Appearance Studio:** System, Light, Dark, and redesigned **Apple Glass** theme with **6 Material color palettes** (Ocean, Dynamic, Emerald, Violet, Sunset, Crimson).\r\n- **Custom Icons:** 3 UI/navigation icon styles (Classic, Minimal Line, Material Bold) + **5 switchable Home Screen App Launcher Icons**.\r\n- **Consistent Theme Styling:** All sheets, dialogs, cards, and lists redesigned to adapt cleanly across Material palettes and Apple Glass.\r\n\r\n### Video Player & Home Experience\r\n- **Full Course Playlist Restoration:** Opening a lecture from Home **Continue Watching**, **Recent Lectures**, or **See All** now restores the entire course playlist at your exact lecture.\r\n- **Smooth Replay on Completion:** Fixed playback restart after a lecture finishes (`STATE_ENDED`) and auto-resets completed timestamps so re-watching starts cleanly from `00:00`.\r\n- **Home Learning Dashboard:** Profile customization, 7-day study bar chart, daily focus ring, and interactive daily study checklist.\r\n\r\n### Settings & Sharing\r\n- **Official Website & APK Link:** Quick Copy & Share actions in Settings for `https://adityasaini404.github.io/PadhteRaho-Apk/`.",
     "size": 21189833,
     "downloadUrl": "https://github.com/adityasaini404/PadhteRaho-Apk/releases/download/v3.0.0/PadhteRaho-v3.0.0.apk",
-    "downloadCount": 1435,
-    "latestDownloadCount": 353,
+    "downloadCount": 1439,
+    "latestDownloadCount": 355,
     "releaseCount": 5,
     "updatedAt": "2026-12-12T17:53:42Z",
     "stars": 5,
@@ -84,7 +84,7 @@
         "arch": "universal",
         "size": 21189833,
         "downloadUrl": "https://github.com/adityasaini404/PadhteRaho-Apk/releases/download/v3.0.0/PadhteRaho-v3.0.0.apk",
-        "downloadCount": 353
+        "downloadCount": 355
       }
     ]
   },
@@ -93,8 +93,8 @@
     "releaseNotes": "Netly v1.4\r\nNew\r\nAuto-update: new versions download quietly in the background. You get a notification, and a one-tap install prompt when the download is ready.\r\nMetadata in downloads: title, artist, album and cover art are now saved inside your audio and video files.\r\nMusic app support: audio downloads are saved to Music/Netly, so they show up properly in your music player and gallery.\r\nPlayIt-style queue: the player now has a queue/playlist panel. You can drag to reorder, remove items, switch repeat modes, and see each item's quality and size.\r\nImproved\r\nFaster downloads: merging audio and video, and saving to storage, is now many times faster, especially for long lectures and big files.\r\nSmoother app: transitions, the navigation bar and the mini ↔ full player animation are faster and smoother.\r\nPlayer layout: fixed overlapping controls, and Play stays centered even when there is no Previous or Next.\r\nFixed\r\nInstagram reels and images that failed to download.\r\nAudio files not showing artist name or album art.",
     "size": 94943945,
     "downloadUrl": "https://github.com/sumitkumartiwari19-sudo/Netly/releases/download/1.4/Netly.apk",
-    "downloadCount": 4464,
-    "latestDownloadCount": 809,
+    "downloadCount": 4466,
+    "latestDownloadCount": 811,
     "releaseCount": 5,
     "updatedAt": "2026-11-03T10:27:24Z",
     "stars": 20,
@@ -104,7 +104,7 @@
         "arch": "universal",
         "size": 94943945,
         "downloadUrl": "https://github.com/sumitkumartiwari19-sudo/Netly/releases/download/1.4/Netly.apk",
-        "downloadCount": 809
+        "downloadCount": 811
       }
     ]
   },
@@ -113,8 +113,8 @@
     "releaseNotes": "# SWAR Music v1.1\r\n\r\n## ✨ New Features\r\n\r\n**Now Playing & Playback**\r\n- Redesigned Now Playing screen with a Song/Video toggle, and a Like / Lyrics / Save / Download action row\r\n- Album art now rotates (vinyl-style) during playback, with a rotational drag gesture on the art to seek forward/backward (audio mode only)\r\n- Smooth, symmetric shared-element animation between the mini player and the Now Playing screen, in both directions\r\n- Mini player now continues playing actual video (not just a static thumbnail) when collapsing from Video mode\r\n- Picture-in-Picture (PiP) support for video playback, including auto-enter on Home button press\r\n- Video quality selector (Auto / 1080p / 720p / 480p), shown only in Video mode\r\n- Audio now streams at the highest available quality\r\n\r\n**Search & Discovery**\r\n- Search-as-you-type suggestions\r\n- A highlighted \"Top Result\" card above regular search results for the best-matching track\r\n- Songs played from Search now continue with related-song recommendations (instead of just the next search result), using both YouTube's related data and keyword matching, refined over time based on which songs get skipped quickly\r\n- India-focused Home recommendations (Bollywood, regional, trending charts) with filtering to exclude movies, trailers, and other non-song content from search and suggestions\r\n- Additional swipeable rows on Home: Trending, Made For You, and Based on Your History\r\n\r\n**Library & Playlists**\r\n- Full custom + YouTube-imported playlist support, including sharing and individually deleting any playlist\r\n- A 3-dot menu on every song (Home, Search, and inside playlists) with Like, Save/Remove from playlist, Download/Delete, Share, and Add to Queue\r\n- Confirmation prompts before any delete/remove action app-wide\r\n- Swipeable Library categories (Playlists / Downloads / Liked / History)\r\n- Offline message with a direct shortcut to your downloaded music when there's no internet connection\r\n\r\n**Settings & Updates**\r\n- Full Settings screen: Account, Appearance (including Light/Dark/Follow System), Playback, Downloads, Data Usage, Notifications, Library & History, Privacy, Backup, and About\r\n- In-app update checker connected to GitHub Releases — notifies you on every launch until you update\r\n- \"Share SWAR Music\" option to invite others to the app\r\n\r\n**Downloads**\r\n- Offline downloads now reliably save to your device and play back with no internet connection, and are preferred automatically even when you're online\r\n\r\n## 🐛 Bug Fixes\r\n\r\n- Fixed a launch crash and added built-in crash diagnostics for easier troubleshooting\r\n- Fixed search and playback failures caused by an outdated extractor and missing initialization\r\n- Fixed the wrong song playing when tapping a search result\r\n- Fixed severely throttled download speeds and inaccurate/jumpy download progress\r\n- Fixed downloads disappearing after reaching 100%, and downloads not saving an actual file to the device\r\n- Fixed the Like button not saving your liked songs\r\n- Fixed overlapping/broken layout on the Search screen and Now Playing screen (status bar overlap, misaligned header, broken result rows)\r\n- Fixed album art rendering upside-down, and a brief wrong-shape flash during player collapse\r\n- Fixed the mini player being taller than intended\r\n- Fixed theme colors not updating immediately when switching between Light and Dark\r\n- Fixed Library screen layout issues (count label, header not scrolling, visual corner glitches on cards)\r\n- Fixed inconsistent/duplicate entries on the Downloads screen\r\n- Fixed ads not displaying correctly (wrong sizing, a non-functional ad unit, one ad slot not loading) and an ad overlapping the mini player\r\n- Fixed a crash related to the search engine in release builds\r\n- Fixed all user data being lost on every app update\r\n- Removed playlists that shipped built into the app — your Library now only shows playlists you've created or saved\r\n- \"Download only on Wi-Fi\" is now off by default, so downloads work on mobile data out of the box\r\n- ",
     "size": 33652226,
     "downloadUrl": "https://github.com/sumitkumartiwari19-sudo/SWAR-Music/releases/download/v1.1/SWAR.Music.apk",
-    "downloadCount": 1882,
-    "latestDownloadCount": 929,
+    "downloadCount": 1883,
+    "latestDownloadCount": 930,
     "releaseCount": 2,
     "updatedAt": "2026-10-05T03:18:14Z",
     "stars": 8,
@@ -124,7 +124,7 @@
         "arch": "universal",
         "size": 33652226,
         "downloadUrl": "https://github.com/sumitkumartiwari19-sudo/SWAR-Music/releases/download/v1.1/SWAR.Music.apk",
-        "downloadCount": 929
+        "downloadCount": 930
       }
     ]
   },
@@ -133,18 +133,18 @@
     "releaseNotes": "\r\n<img width=\"1920\" height=\"1440\" alt=\"shot 1x\" src=\"https://github.com/user-attachments/assets/cc03fedf-6607-49e3-bd53-0eab210c7631\" />\r\n\r\nEvery update aims to make Echo Music a little better from every corner, and while not every change will be for everyone, there is something here for most people. This one brings song share cards, more Mix in the car and smoother hand-overs between songs. Here's what's new.\r\n\r\n## Highlights\r\n\r\n- **Share cards:** Share a song as a clean still image or an animated GIF.\r\n- **Android Auto:** New Mix controls, with smarter next-song picks.\r\n- **Cyberpunk theme:** A new neon look with scanlines and HUD styling.\r\n- **Better Mix:** Hand-overs between songs with vocals are placed more carefully.\r\n- **Troubleshoot screen:** A one-tap fix for music that is stuck or not playing.\r\n\r\n## New Features\r\n\r\n### Sharing\r\n- **Share cards:** A card with artwork, title and artist over a soft gradient, shared as a PNG or looping GIF. (#1152)\r\n- **Share dialog:** Choose between sharing a card or a link from one place.\r\n\r\n### Android Auto\r\n- **Mix controls:** A Mix switch is now available in the car, and the Mix button also picks the best next song.\r\n\r\n### Appearance\r\n- **Cyberpunk theme:** A new theme mode with its own design system. (#1211)\r\n- **Launch intro:** An optional logo animation with sound when you open the app. It is off by default. (#1189)\r\n\r\n### App\r\n- **Troubleshoot screen:** Found in Settings, it can reset a stale sign-in and restart the app while keeping your library and downloads.\r\n- **Christmas greeting:** A seasonal notification on 25 December.\r\n\r\n## Improvements\r\n\r\n### Interface\r\n- **What's New dialog:** Redesigned to match the rest of the app.\r\n- **Android Auto layout:** Lossless and Mix now appear after the artist, and radio sits next to like.\r\n- **Settings:** Account settings now come first. (#1120)\r\n- **Icons:** New icons for Best Part and Echo Connect.\r\n\r\n### Playback and Mix\r\n- **Sung hand-overs:** Mix now aims to switch at pauses or section endings, and can add stunts when special effects are on. (#1173)\r\n- **Faster playback start:** Removed redundant slow fallbacks when loading a stream. (#1176)\r\n- **Mix preparation:** Look-ahead analysis now pauses closer to the blend. (#1175)\r\n\r\n### Search\r\n- **Ranking:** Better exact matches for decorated titles and filtered tabs. (#1195)\r\n- **Top results:** Updates to top results in search. (#1111)\r\n\r\n### Defaults\r\n- **Screen-off volume keys:** This control is now off by default.\r\n\r\n### Languages\r\n- **French and Turkish:** New and updated translations. (#1109, #1114, #1180, #1181, #1201)\r\n\r\n## Bug Fixes\r\n\r\n- Fixed a crash and volume drop at the end of a mix. (#1110)\r\n- Fixed high memory use in Mix. (#1146)\r\n- Fixed songs with only absolute loudness data being raised and clipped instead of lowered.\r\n- Fixed playback failing without trying fallback options. (#1168)\r\n- Fixed sign-in authentication when the usual cookie is unavailable. (#1169)\r\n- Fixed system and slider volume not syncing to USB DACs. (#1170)\r\n- Fixed a possible freeze during playback token generation. (#1164)\r\n- Fixed network connections not being closed properly. (#1162)\r\n- Fixed a possible crash in the lyrics metadata cleaner. (#1147)\r\n- Fixed playlist order when syncing or merging. (#1148)\r\n- Fixed an issue with reopening the mini player. (#1118)\r\n- Fixed chart loading, retry and artist radio issues. (#1112)\r\n- Fixed Spotify matching songs by the wrong artist. (#1210)\r\n- Fixed the app staying in portrait after leaving a video. (#1215)\r\n- Fixed custom display density being lost after configuration changes. (#1196)\r\n- Fixed missing cover art in the car after a song change.\r\n- Fixed What's New loading problems and images showing as raw code.\r\n\r\n## Internal\r\n\r\n- Bumped version to 1.4.13 (build 174).\r\n- Replaced live-network tests and expanded CI test coverage. (#1163, #1165)\r\n- Updated coroutines, Hilt and Firebase. (#1182, #1184, #1185)\r\n- Improved issue templates, code review, contributor updates and Discord release announcements. (#1216, #1218, #1219)\r\n\r\n## Contributors\r\n\r\nThank you to everyone who contributed to this release.\r\n\r\n- @iad1tya: Maintainer; share redesign, troubleshooting, interface and project upkeep.\r\n- @gerry02: Mix, Android Auto, search, charts and mini player.\r\n- @Sabari-Vasan-SM: Cyberpunk theme, playback, audio, search and fixes.\r\n- @kqtff: Share cards, launch intro and settings.\r\n- @sivaprasanth2221: Stability fixes and testing.\r\n- @Mickael81: French translations.\r\n- @paarthjawalkar: Playlist order and metadata cleaner fixes.\r\n- @pranav6004: Mix memory fix.\r\n- @sayandeep0212: Video orientation fix.\r\n- @aktastarik: Turkish translations.",
     "size": 176027461,
     "downloadUrl": "https://github.com/EchoMusicApp/Echo-Music/releases/download/v1.4.13/Echo.Music.apk",
-    "downloadCount": 2607955,
-    "latestDownloadCount": 129367,
+    "downloadCount": 2612026,
+    "latestDownloadCount": 133167,
     "releaseCount": 24,
     "updatedAt": "2026-12-24T11:17:18Z",
-    "stars": 3567,
+    "stars": 3570,
     "variants": [
       {
         "filename": "Echo.Music.apk",
         "arch": "universal",
         "size": 176027461,
         "downloadUrl": "https://github.com/EchoMusicApp/Echo-Music/releases/download/v1.4.13/Echo.Music.apk",
-        "downloadCount": 129367
+        "downloadCount": 133167
       }
     ]
   },
@@ -165,25 +165,25 @@
     "releaseNotes": "- Added support for Shizuku.\r\n- Added Danish and Galician translation.\r\n- Changed encryption when creating ZIP archive from ZipCrypto to AES-256.\r\n- Material Design 2 theme may be removed in the upcoming version 1.8.0.\r\n- Other bug fixes and improvements.",
     "size": 10944578,
     "downloadUrl": "https://github.com/zhanghai/MaterialFiles/releases/download/v1.7.5/app-release-fdroid.apk",
-    "downloadCount": 429876,
-    "latestDownloadCount": 130942,
+    "downloadCount": 430611,
+    "latestDownloadCount": 131592,
     "releaseCount": 30,
     "updatedAt": "2026-09-20T06:28:21Z",
-    "stars": 9972,
+    "stars": 9977,
     "variants": [
       {
         "filename": "app-release-fdroid.apk",
         "arch": "universal",
         "size": 10944578,
         "downloadUrl": "https://github.com/zhanghai/MaterialFiles/releases/download/v1.7.5/app-release-fdroid.apk",
-        "downloadCount": 23786
+        "downloadCount": 23975
       },
       {
         "filename": "app-release-universal.apk",
         "arch": "universal",
         "size": 13747821,
         "downloadUrl": "https://github.com/zhanghai/MaterialFiles/releases/download/v1.7.5/app-release-universal.apk",
-        "downloadCount": 107156
+        "downloadCount": 107617
       }
     ]
   },
@@ -192,25 +192,25 @@
     "releaseNotes": "App Manager v4.1.1 improves permissions, installation, ADB connectivity, and several other parts of the application. Visit Settings > About > Version/Changelog for details.\r\n\r\n**Revoke Internet Permission**\r\nApp Manager can now block internet for individual applications utilizing the eBPF rules in root or ADB mode. To block internet for an application, go to the \"Uses permissions\" tab and click on the toggle button next to `android.permission.INTERNET` to revoke the permission.\r\n  \r\n_Known Limitation._ The eBPF rules are lost after a reboot. App Manager attempts to restore the rules right after a reboot. However, in ADB mode, it might take a while to connect to wireless debugging depending on the availability of a Wi-Fi connection. This might allow applications that start after a reboot to use internet.  \r\n\r\n**Others**\r\n- Added support for editing `.bat` files  \r\n- Improved installation reliability and performance  \r\n- Improved permission management  \r\n- Improved ADB pairing, connections, and mode handling  \r\n- Improved settings transitions and startup messages  \r\n- Fixed displaying profiles after creating a profile for the first time  \r\n- Fixed intercepting browser URLs  \r\n- Fixed listing applications on Android 17  \r\n- Fixed title ordering in What's New dialog.  \r\n\r\n**Full Changelog**: https://github.com/MuntashirAkon/AppManager/compare/v4.1.0...v4.1.1",
     "size": 28270163,
     "downloadUrl": "https://github.com/MuntashirAkon/AppManager/releases/download/v4.1.1/AppManager_v4.1.1.apk",
-    "downloadCount": 947201,
-    "latestDownloadCount": 155124,
+    "downloadCount": 947778,
+    "latestDownloadCount": 155666,
     "releaseCount": 30,
     "updatedAt": "2026-09-04T11:52:33Z",
-    "stars": 10143,
+    "stars": 10148,
     "variants": [
       {
         "filename": "AppManager_v4.1.1.apk",
         "arch": "universal",
         "size": 28270163,
         "downloadUrl": "https://github.com/MuntashirAkon/AppManager/releases/download/v4.1.1/AppManager_v4.1.1.apk",
-        "downloadCount": 145315
+        "downloadCount": 145838
       },
       {
         "filename": "AppManager_v4.1.1.apks",
         "arch": "universal",
         "size": 24500001,
         "downloadUrl": "https://github.com/MuntashirAkon/AppManager/releases/download/v4.1.1/AppManager_v4.1.1.apks",
-        "downloadCount": 9809
+        "downloadCount": 9828
       }
     ]
   },
@@ -219,18 +219,18 @@
     "releaseNotes": "- Renew web server TLS certificate\r\n- Update Android gradle plugin\r\n\r\nSpecial thanks to masudscloud for its bug report.",
     "size": 13955875,
     "downloadUrl": "https://github.com/AdAway/AdAway/releases/download/v6.1.4/AdAway-6.1.4-20241027.apk",
-    "downloadCount": 2675004,
-    "latestDownloadCount": 557959,
+    "downloadCount": 2675297,
+    "latestDownloadCount": 558242,
     "releaseCount": 30,
     "updatedAt": "2024-10-27T14:19:54Z",
-    "stars": 9809,
+    "stars": 9810,
     "variants": [
       {
         "filename": "AdAway-6.1.4-20241027.apk",
         "arch": "universal",
         "size": 13955875,
         "downloadUrl": "https://github.com/AdAway/AdAway/releases/download/v6.1.4/AdAway-6.1.4-20241027.apk",
-        "downloadCount": 557959
+        "downloadCount": 558242
       }
     ]
   },
@@ -239,46 +239,46 @@
     "releaseNotes": "### Fixes\r\n- Update python to 3.11\r\n\r\n\r\n**Full Changelog**: https://github.com/JunkFood02/Seal/compare/v1.13.0...v1.13.1",
     "size": 43069442,
     "downloadUrl": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-arm64-v8a-release.apk",
-    "downloadCount": 10287904,
-    "latestDownloadCount": 3324272,
+    "downloadCount": 10289836,
+    "latestDownloadCount": 3326004,
     "releaseCount": 30,
     "updatedAt": "2024-10-16T17:00:00Z",
-    "stars": 32223,
+    "stars": 32238,
     "variants": [
       {
         "filename": "Seal-1.13.1-arm64-v8a-release.apk",
         "arch": "arm64-v8a",
         "size": 43069442,
         "downloadUrl": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-arm64-v8a-release.apk",
-        "downloadCount": 2717337
+        "downloadCount": 2718711
       },
       {
         "filename": "Seal-1.13.1-armeabi-v7a-release.apk",
         "arch": "armeabi-v7a",
         "size": 40611853,
         "downloadUrl": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-armeabi-v7a-release.apk",
-        "downloadCount": 133758
+        "downloadCount": 133851
       },
       {
         "filename": "Seal-1.13.1-universal-release.apk",
         "arch": "universal",
         "size": 144991600,
         "downloadUrl": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-universal-release.apk",
-        "downloadCount": 379543
+        "downloadCount": 379759
       },
       {
         "filename": "Seal-1.13.1-x86-release.apk",
         "arch": "x86",
         "size": 44364789,
         "downloadUrl": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-x86-release.apk",
-        "downloadCount": 35438
+        "downloadCount": 35453
       },
       {
         "filename": "Seal-1.13.1-x86_64-release.apk",
         "arch": "x86_64",
         "size": 45218592,
         "downloadUrl": "https://github.com/JunkFood02/Seal/releases/download/v1.13.1/Seal-1.13.1-x86_64-release.apk",
-        "downloadCount": 58196
+        "downloadCount": 58230
       }
     ]
   },
@@ -307,60 +307,60 @@
     "releaseNotes": "## What's Changed\r\n* Added ability to enable floating navigation bar instead of default rectangle\r\n* Added text spacing to default values for Markup Layers by #3488\r\n* Fixed regressions after 4.3.0 by #3489\r\n\r\n**Full Changelog**: https://github.com/T8RIN/ImageToolbox/compare/4.3.0...4.3.1",
     "size": 126820058,
     "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-arm64-v8a.apk",
-    "downloadCount": 213536,
-    "latestDownloadCount": 22710,
+    "downloadCount": 214315,
+    "latestDownloadCount": 23224,
     "releaseCount": 30,
     "updatedAt": "2026-12-25T07:36:52Z",
-    "stars": 16420,
+    "stars": 16425,
     "variants": [
       {
         "filename": "image-toolbox-4.3.1-arm64-v8a.apk",
         "arch": "arm64-v8a",
         "size": 126820058,
         "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-arm64-v8a.apk",
-        "downloadCount": 11274
+        "downloadCount": 11583
       },
       {
         "filename": "image-toolbox-4.3.1-armeabi-v7a.apk",
         "arch": "armeabi-v7a",
         "size": 112713300,
         "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-armeabi-v7a.apk",
-        "downloadCount": 247
+        "downloadCount": 257
       },
       {
         "filename": "image-toolbox-4.3.1-foss-arm64-v8a.apk",
         "arch": "arm64-v8a",
         "size": 117071611,
         "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-foss-arm64-v8a.apk",
-        "downloadCount": 5710
+        "downloadCount": 5814
       },
       {
         "filename": "image-toolbox-4.3.1-foss-armeabi-v7a.apk",
         "arch": "armeabi-v7a",
         "size": 104021617,
         "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-foss-armeabi-v7a.apk",
-        "downloadCount": 133
+        "downloadCount": 134
       },
       {
         "filename": "image-toolbox-4.3.1-foss-universal.apk",
         "arch": "universal",
         "size": 242589035,
         "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-foss-universal.apk",
-        "downloadCount": 1866
+        "downloadCount": 1910
       },
       {
         "filename": "image-toolbox-4.3.1-foss-x86_64.apk",
         "arch": "x86_64",
         "size": 131788377,
         "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-foss-x86_64.apk",
-        "downloadCount": 147
+        "downloadCount": 148
       },
       {
         "filename": "image-toolbox-4.3.1-universal.apk",
         "arch": "universal",
         "size": 266366734,
         "downloadUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-universal.apk",
-        "downloadCount": 3233
+        "downloadCount": 3278
       },
       {
         "filename": "image-toolbox-4.3.1-x86_64.apk",
@@ -376,18 +376,18 @@
     "releaseNotes": "### Changelog\r\n\r\n- **Direct image submission:** Removed third-party image-hosting services. Images are now sent directly to search engines without passing through an intermediate image-hosting server, thanks to a new workaround.\r\n- **Privacy-friendly web search:** Added DuckDuckGo, Brave Search, Startpage and Mojeek for searching text selected from OCR results. These are web search options, separate from visual search.\r\n- **Search tab controls:** Added options to enable or disable search engine tab preloading and rearrange the order of search engine tabs.\r\n- **Offline-only mode:** Added an option to disable visual search when drawing a circle, allowing you to use offline features such as OCR and translation without triggering an online search.\r\n- **Search confirmation:** Added an option to ask for confirmation before sending a visual search request.\r\n- **AI assistants:** Added support for Duck.ai and Brave Leo, including custom prompts.\r\n- **Quick Settings tile:** Added a tile for quicker access to CircleToSearch.\r\n- **Improved text selection:** Added long-press and line-drawing gestures to select OCR text, along with Select All.\r\n- **Offline translation improvements:** Added mixed-language detection and expanded OCR language support.\r\n\r\nAnd many more changes... \r\n\r\nI'm too tired and sick 🤧 to list all the changelogs. \r\n\r\nEnjoy the update! ☺️   — now I can finally get some sleep. 😴💤\r\n\r\nYou can contribute by **reporting bugs**, **sharing feature ideas**, \r\nand **suggesting improvements** — or maybe **donate, if you can** ❤️  \r\n\r\n-  PayPal: https://paypal.me/AKSLabsOfficial  \r\n-  UPI: AKSLabs@upi  \r\n-  GitHub Sponsors: https://github.com/sponsors/AKS-Labs",
     "size": 72565587,
     "downloadUrl": "https://github.com/AKS-Labs/CircleToSearch/releases/download/v0.6/app-arm64-v8a-release.apk",
-    "downloadCount": 34301,
-    "latestDownloadCount": 4194,
+    "downloadCount": 34340,
+    "latestDownloadCount": 4231,
     "releaseCount": 6,
     "updatedAt": "2026-12-03T11:32:26Z",
-    "stars": 838,
+    "stars": 839,
     "variants": [
       {
         "filename": "app-arm64-v8a-release.apk",
         "arch": "arm64-v8a",
         "size": 72565587,
         "downloadUrl": "https://github.com/AKS-Labs/CircleToSearch/releases/download/v0.6/app-arm64-v8a-release.apk",
-        "downloadCount": 4194
+        "downloadCount": 4231
       }
     ]
   },
@@ -396,8 +396,8 @@
     "releaseNotes": "🎵 SKT Music Player v2.1.1 — A Fresh New Music Experience!\r\n\r\nA complete redesign with smoother playback, beautiful visuals, and powerful new features.\r\n\r\n- 🎨 New Design: Redesigned Home, Songs & Library, two player styles, dynamic colours and 6 new app icons.\r\n- 🎧 Player: Smooth animations, swipe gestures, Up Next queue, playlists, Sleep Timer and song deletion.\r\n- 🎤 Lyrics: Word-by-word and line-by-line synced lyrics with multiple sources and smooth highlighting.\r\n- 📱 Widgets: 4 home-screen widgets with album artwork, playback controls and live lyrics.\r\n- 🔒 Lock Screen: Full-screen player, improved media notification and easier permission setup.\r\n- ⚡ Smoothness & Size: Smoother scrolling, faster startup, instant library loading.\r\n- 🛠️ Fixes & Settings: Rebuilt settings, improved sorting, background library refresh and fixes for crashes, playlists and widget flickering.\r\n\r\nUpdate now and enjoy your music! 🚀",
     "size": 8491762,
     "downloadUrl": "https://github.com/sumitkumartiwari19-sudo/SKT-music-player/releases/download/v2.1.1/SKT.Music.Player.apk",
-    "downloadCount": 2831,
-    "latestDownloadCount": 94,
+    "downloadCount": 2837,
+    "latestDownloadCount": 98,
     "releaseCount": 9,
     "updatedAt": "2026-12-19T08:23:09Z",
     "stars": 17,
@@ -407,7 +407,7 @@
         "arch": "universal",
         "size": 8491762,
         "downloadUrl": "https://github.com/sumitkumartiwari19-sudo/SKT-music-player/releases/download/v2.1.1/SKT.Music.Player.apk",
-        "downloadCount": 94
+        "downloadCount": 98
       }
     ]
   },
@@ -416,32 +416,32 @@
     "releaseNotes": "### What's New in v1.1.0 (Android + Advanced Web Player & Showcase Site)\r\n- **Dedicated `PartyActivity` Studio + Instant Join Sync + Voice Chat**: Moved Party into a dedicated full-screen studio (`PartyActivity`) with reliable join playback resolution (`resolvingTrackSignature` fix), 1-tap `↻ Sync Song`, **Built-in Song Search & Suggest Picker** (clear song names & Suggest/Play buttons), **Mandatory Host Song Approval Filter**, and **Host-Gated Live Voice Chat** (ducks background song volume to 24% instead of pausing + Enhanced Rich Chat).\r\n- **Isolated Showcase Website & Installable Web Music App**: Brand-new open-source Showcase Site (`index.html` stays strictly in browser) linked seamlessly to the dedicated installable/pinnable **`player.html`** Music App (auto-loads feeds, continuous **Auto-Radio**, **Shuffle Mix**, **Repeat Off/All/One**, Library `Liked/History/Queue`, **Vibe Presets**, Synced Lyrics, HD Video, working Back navigation & Cross-Platform Voice Party).\r\n- **Home Top Bar & Track Header Shuffle Button + Fixed Back Press**: Restored prominent visible Shuffle Mix (`btnRandomMix` + `⇄ Shuffle` track header pill) and fixed Android 13–16+ predictive back navigation (`OnBackPressedDispatcher`) across Home, Library, Search, Player, and Party.\r\n- **Brand-New Floating Control Deck Player & Flagship Lyrics**: Redesigned player stage (`mpControlDeckCard`), fluid typographic lyrics glow, and live **`1.5x / 1.25x / 0.75x`** speed chip updates.\r\n- **Fullscreen Auto-Cam Video Reels + Faster Swiping**: Uniform full-screen Reels with **Auto-Cam horizontal subject tracking**, baked letterbox removal, and adjacent-track pre-warming.\r\n- **HD YouTube Artwork + Clean Home Header**: Upgraded thumbnails to crisp `maxresdefault.jpg` (`=w800-h800-l90-rj`) with automatic fallback, compact rotating Home Hero, and clean `Trending` / `For You` header.\r\n- **17 Indian + Global Languages & Hindi-Strict Sync**: Added Hindi, Punjabi, Bhojpuri, Haryanvi, Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Odia, Assamese, Rajasthani, Urdu/Sufi & English with automatic Hindi-to-Hindi radio queue sync.\r\n- **3 Theme Families (Dark & Light Each) + Updater**: **DotMatrix OS**, **Material UI** (Cookie Play/Pause buttons), and **Liquid Glass**, region/network-adaptive streaming, built-in GitHub Release update checker, and Multi-Platform Share (`Android`, `Laptop PWA / HTML`, `Web`).\r\n\r\n---\r\n\r\n### Download Assets (Upload All 7 Files Below)\r\n- **`DotMelo-v1.1.0-arm64-v8a.apk`** *(Recommended for modern Android phones)*\r\n- **`DotMelo-v1.1.0-universal.apk`** *(All Android devices)*\r\n- **`DotMelo-v1.1.0-armeabi-v7a.apk`** *(Older 32-bit Android phones)*\r\n- **`DotMelo-v1.1.0-x86_64.apk`** / **`DotMelo-v1.1.0-x86.apk`** *(Emulators & ChromeOS)*\r\n- **`DotMelo-Laptop-App.html`** *(Portable Laptop Launcher — double-click on Windows 11 / Mac / Linux to open & pin DotMelo Studio cleanly with zero Smart App Control blocks)*\r\n- **`DotMelo-v1.1.0-SHA256SUMS.txt`** *(Verify file integrity)*\r\n",
     "size": 5831432,
     "downloadUrl": "https://github.com/adityasaini404/DotMelo/releases/download/v1.1.0/DotMelo-v1.1.0-arm64-v8a-release.apk",
-    "downloadCount": 2250,
-    "latestDownloadCount": 462,
+    "downloadCount": 2267,
+    "latestDownloadCount": 478,
     "releaseCount": 2,
     "updatedAt": "2026-12-28T19:48:29Z",
-    "stars": 2,
+    "stars": 3,
     "variants": [
       {
         "filename": "DotMelo-v1.1.0-arm64-v8a-release.apk",
         "arch": "arm64-v8a",
         "size": 5831432,
         "downloadUrl": "https://github.com/adityasaini404/DotMelo/releases/download/v1.1.0/DotMelo-v1.1.0-arm64-v8a-release.apk",
-        "downloadCount": 399
+        "downloadCount": 413
       },
       {
         "filename": "DotMelo-v1.1.0-armeabi-v7a-release.apk",
         "arch": "armeabi-v7a",
         "size": 5831432,
         "downloadUrl": "https://github.com/adityasaini404/DotMelo/releases/download/v1.1.0/DotMelo-v1.1.0-armeabi-v7a-release.apk",
-        "downloadCount": 7
+        "downloadCount": 8
       },
       {
         "filename": "DotMelo-v1.1.0-universal-release.apk",
         "arch": "universal",
         "size": 5831432,
         "downloadUrl": "https://github.com/adityasaini404/DotMelo/releases/download/v1.1.0/DotMelo-v1.1.0-universal-release.apk",
-        "downloadCount": 51
+        "downloadCount": 52
       },
       {
         "filename": "DotMelo-v1.1.0-x86-release.apk",
@@ -464,18 +464,18 @@
     "releaseNotes": "\n**This repository is not like any other repository. It does not create new releases; it only releases new files.**\n**Forget about scrolling whole release page find files. Just read [Readme.md](../main/README.md#app-index) file and select apps you want download.**\n**Change log** :point_down:\n[Morphe](https://github.com/MorpheApp/morphe-patches/releases/)\n[Revanced](https://github.com/revanced/revanced-patches/releases)\n[Revanced Extended](https://github.com/inotia00/revanced-patches/releases)\n[Revanced Extended anddea](https://github.com/anddea/revanced-patches/releases)\n[Revanced Extended for Android 6 & 7](https://github.com/kitadai31/revanced-patches-android6-7/releases)\n[Revanced Extended For Android 5:](https://github.com/d4n3436/revanced-patches-android5/releases)\n\n",
     "size": 45523667,
     "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/android-auto-arm64-v8a-beta-gearhead.apk",
-    "downloadCount": 356414,
-    "latestDownloadCount": 356414,
+    "downloadCount": 356714,
+    "latestDownloadCount": 356714,
     "releaseCount": 1,
     "updatedAt": "2023-06-01T11:09:40Z",
-    "stars": 2940,
+    "stars": 2939,
     "variants": [
       {
         "filename": "17track-beta-rimixyz.apk",
         "arch": "universal",
         "size": 132146609,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/17track-beta-rimixyz.apk",
-        "downloadCount": 111
+        "downloadCount": 112
       },
       {
         "filename": "17track-rimixyz.apk",
@@ -489,14 +489,14 @@
         "arch": "universal",
         "size": 64145968,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/adguard-beta-rushiranpise.apk",
-        "downloadCount": 28
+        "downloadCount": 44
       },
       {
         "filename": "adguard-hoo-dles.apk",
         "arch": "universal",
         "size": 80139254,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/adguard-hoo-dles.apk",
-        "downloadCount": 513
+        "downloadCount": 515
       },
       {
         "filename": "adguard-rushiranpise.apk",
@@ -517,7 +517,7 @@
         "arch": "universal",
         "size": 243196612,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/adobe-acrobat-rushiranpise.apk",
-        "downloadCount": 26
+        "downloadCount": 32
       },
       {
         "filename": "aliexpress-beta-hxreborn.apk",
@@ -538,14 +538,14 @@
         "arch": "universal",
         "size": 180803534,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/amazon-shopping-beta-rushiranpise.apk",
-        "downloadCount": 34
+        "downloadCount": 35
       },
       {
         "filename": "amazon-shopping-rushiranpise.apk",
         "arch": "universal",
         "size": 180803534,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/amazon-shopping-rushiranpise.apk",
-        "downloadCount": 109
+        "downloadCount": 120
       },
       {
         "filename": "android-auto-arm64-v8a-beta-gearhead.apk",
@@ -559,35 +559,35 @@
         "arch": "arm64-v8a",
         "size": 45523667,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/android-auto-arm64-v8a-gearhead.apk",
-        "downloadCount": 256
+        "downloadCount": 258
       },
       {
         "filename": "battery-guru-arandomhooman.apk",
         "arch": "universal",
         "size": 11621288,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/battery-guru-arandomhooman.apk",
-        "downloadCount": 147
+        "downloadCount": 149
       },
       {
         "filename": "battery-guru-beta-arandomhooman.apk",
         "arch": "universal",
         "size": 11621288,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/battery-guru-beta-arandomhooman.apk",
-        "downloadCount": 8
+        "downloadCount": 9
       },
       {
         "filename": "bilibili-arm64-v8a-BiliRoamingM.apk",
         "arch": "arm64-v8a",
         "size": 180444337,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/bilibili-arm64-v8a-BiliRoamingM.apk",
-        "downloadCount": 8956
+        "downloadCount": 8987
       },
       {
         "filename": "bilibili-BiliRoamingM.apk",
         "arch": "universal",
         "size": 261285482,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/bilibili-BiliRoamingM.apk",
-        "downloadCount": 5706
+        "downloadCount": 5709
       },
       {
         "filename": "brave-browser-arm64-v8a-beta-bufferk.apk",
@@ -608,14 +608,14 @@
         "arch": "universal",
         "size": 191616760,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/camscanner-beta-heval99.apk",
-        "downloadCount": 10
+        "downloadCount": 11
       },
       {
         "filename": "camscanner-hoo-dles.apk",
         "arch": "universal",
         "size": 168141686,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/camscanner-hoo-dles.apk",
-        "downloadCount": 393
+        "downloadCount": 404
       },
       {
         "filename": "chess-prathxm.apk",
@@ -634,9 +634,9 @@
       {
         "filename": "discord-beta-reseam.apk",
         "arch": "universal",
-        "size": 622335532,
+        "size": 622437967,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/discord-beta-reseam.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "discord-beta-venus.apk",
@@ -655,23 +655,23 @@
       {
         "filename": "discord-reseam.apk",
         "arch": "universal",
-        "size": 622335532,
+        "size": 622437967,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/discord-reseam.apk",
-        "downloadCount": 15
+        "downloadCount": 5
       },
       {
         "filename": "discord-revenge.apk",
         "arch": "universal",
         "size": 402898321,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/discord-revenge.apk",
-        "downloadCount": 1579
+        "downloadCount": 1598
       },
       {
         "filename": "discord-venus.apk",
         "arch": "universal",
         "size": 405551592,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/discord-venus.apk",
-        "downloadCount": 186
+        "downloadCount": 205
       },
       {
         "filename": "duolingo-beta-revanced.apk",
@@ -685,14 +685,14 @@
         "arch": "universal",
         "size": 198181701,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/duolingo-hoo-dles.apk",
-        "downloadCount": 550
+        "downloadCount": 552
       },
       {
         "filename": "duolingo-revanced.apk",
         "arch": "universal",
         "size": 163021036,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/duolingo-revanced.apk",
-        "downloadCount": 12444
+        "downloadCount": 12451
       },
       {
         "filename": "eyecon-caller-arm64-v8a-paresh.apk",
@@ -706,7 +706,7 @@
         "arch": "arm64-v8a",
         "size": 228219025,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/facebook-arm64-v8a-beta-derevanced.apk",
-        "downloadCount": 2
+        "downloadCount": 6
       },
       {
         "filename": "facebook-arm64-v8a-beta-hushfacebook.apk",
@@ -714,13 +714,6 @@
         "size": 348697245,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/facebook-arm64-v8a-beta-hushfacebook.apk",
         "downloadCount": 16
-      },
-      {
-        "filename": "facebook-arm64-v8a-beta-reseam.apk",
-        "arch": "arm64-v8a",
-        "size": 231415798,
-        "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/facebook-arm64-v8a-beta-reseam.apk",
-        "downloadCount": 1
       },
       {
         "filename": "facebook-arm64-v8a-beta-revanced.apk",
@@ -734,7 +727,7 @@
         "arch": "arm64-v8a",
         "size": 228219025,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/facebook-arm64-v8a-derevanced.apk",
-        "downloadCount": 8
+        "downloadCount": 9
       },
       {
         "filename": "facebook-arm64-v8a-gnadgnaoh.apk",
@@ -748,21 +741,21 @@
         "arch": "arm64-v8a",
         "size": 348697245,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/facebook-arm64-v8a-hushfacebook.apk",
-        "downloadCount": 112
+        "downloadCount": 114
       },
       {
         "filename": "facebook-arm64-v8a-reseam.apk",
         "arch": "arm64-v8a",
-        "size": 231415798,
+        "size": 231416934,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/facebook-arm64-v8a-reseam.apk",
-        "downloadCount": 15
+        "downloadCount": 17
       },
       {
         "filename": "facebook-arm64-v8a-revanced.apk",
         "arch": "arm64-v8a",
         "size": 95646907,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/facebook-arm64-v8a-revanced.apk",
-        "downloadCount": 33869
+        "downloadCount": 33871
       },
       {
         "filename": "flightradar24-arm64-v8a-beta-jagjordi.apk",
@@ -804,14 +797,14 @@
         "arch": "universal",
         "size": 13901239,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/fx-file-explorer-indrastorms.apk",
-        "downloadCount": 2191
+        "downloadCount": 2192
       },
       {
         "filename": "gg-photos-arm64-v8a-beta-derevanced.apk",
         "arch": "arm64-v8a",
         "size": 227818974,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/gg-photos-arm64-v8a-beta-derevanced.apk",
-        "downloadCount": 4
+        "downloadCount": 6
       },
       {
         "filename": "gg-photos-arm64-v8a-beta-kazexor.apk",
@@ -832,14 +825,14 @@
         "arch": "arm64-v8a",
         "size": 227818974,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/gg-photos-arm64-v8a-derevanced.apk",
-        "downloadCount": 80
+        "downloadCount": 97
       },
       {
         "filename": "gg-photos-arm64-v8a-kasimeka.apk",
         "arch": "arm64-v8a",
         "size": 120446537,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/gg-photos-arm64-v8a-kasimeka.apk",
-        "downloadCount": 18
+        "downloadCount": 19
       },
       {
         "filename": "gg-photos-arm64-v8a-kazexor.apk",
@@ -851,30 +844,30 @@
       {
         "filename": "gg-photos-arm64-v8a-loki.apk",
         "arch": "arm64-v8a",
-        "size": 121728817,
+        "size": 121757489,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/gg-photos-arm64-v8a-loki.apk",
-        "downloadCount": 22
+        "downloadCount": 3
       },
       {
         "filename": "gg-photos-arm64-v8a-revanced.apk",
         "arch": "arm64-v8a",
         "size": 124390337,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/gg-photos-arm64-v8a-revanced.apk",
-        "downloadCount": 5599
+        "downloadCount": 5607
       },
       {
         "filename": "gg-photos-armeabi-v7a-beta-revanced.apk",
         "arch": "armeabi-v7a",
         "size": 117534876,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/gg-photos-armeabi-v7a-beta-revanced.apk",
-        "downloadCount": 551
+        "downloadCount": 552
       },
       {
         "filename": "gg-photos-armeabi-v7a-revanced.apk",
         "arch": "armeabi-v7a",
         "size": 106182204,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/gg-photos-armeabi-v7a-revanced.apk",
-        "downloadCount": 897
+        "downloadCount": 898
       },
       {
         "filename": "gg-photos-x86-beta-revanced.apk",
@@ -895,7 +888,7 @@
         "arch": "x86_64",
         "size": 125223486,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/gg-photos-x86_64-beta-revanced.apk",
-        "downloadCount": 507
+        "downloadCount": 508
       },
       {
         "filename": "gg-photos-x86_64-revanced.apk",
@@ -907,9 +900,9 @@
       {
         "filename": "gmail-bearinmindcat.apk",
         "arch": "universal",
-        "size": 264622504,
+        "size": 260311220,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/gmail-bearinmindcat.apk",
-        "downloadCount": 7
+        "downloadCount": 0
       },
       {
         "filename": "google-recorder-beta-derevanced.apk",
@@ -923,7 +916,7 @@
         "arch": "universal",
         "size": 53471463,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/google-recorder-derevanced.apk",
-        "downloadCount": 57
+        "downloadCount": 60
       },
       {
         "filename": "googlenews-arm64-v8a-derevanced.apk",
@@ -970,9 +963,9 @@
       {
         "filename": "instagram-arm64-v8a-beta-reseam.apk",
         "arch": "arm64-v8a",
-        "size": 192049020,
+        "size": 192050156,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/instagram-arm64-v8a-beta-reseam.apk",
-        "downloadCount": 2
+        "downloadCount": 1
       },
       {
         "filename": "instagram-arm64-v8a-beta-revanced.apk",
@@ -993,35 +986,35 @@
         "arch": "arm64-v8a",
         "size": 326666029,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/instagram-arm64-v8a-piko-ig-lite.apk",
-        "downloadCount": 148
+        "downloadCount": 152
       },
       {
         "filename": "instagram-arm64-v8a-piko.apk",
         "arch": "arm64-v8a",
         "size": 212590147,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/instagram-arm64-v8a-piko.apk",
-        "downloadCount": 754
+        "downloadCount": 787
       },
       {
         "filename": "instagram-arm64-v8a-reseam.apk",
         "arch": "arm64-v8a",
-        "size": 192049020,
+        "size": 192050156,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/instagram-arm64-v8a-reseam.apk",
-        "downloadCount": 65
+        "downloadCount": 19
       },
       {
         "filename": "instagram-arm64-v8a-revanced-experiments.apk",
         "arch": "arm64-v8a",
         "size": 91336097,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/instagram-arm64-v8a-revanced-experiments.apk",
-        "downloadCount": 5715
+        "downloadCount": 5716
       },
       {
         "filename": "instagram-arm64-v8a-revanced.apk",
         "arch": "arm64-v8a",
         "size": 125817276,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/instagram-arm64-v8a-revanced.apk",
-        "downloadCount": 9970
+        "downloadCount": 9974
       },
       {
         "filename": "instagram-armeabi-v7a-revanced.apk",
@@ -1035,7 +1028,7 @@
         "arch": "arm64-v8a",
         "size": 212586051,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/instagram-beta-arm64-v8a-piko.apk",
-        "downloadCount": 66
+        "downloadCount": 79
       },
       {
         "filename": "instagram-clone-instafel.apk",
@@ -1063,7 +1056,7 @@
         "arch": "universal",
         "size": 127123201,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/lightroom-revanced.apk",
-        "downloadCount": 7229
+        "downloadCount": 7230
       },
       {
         "filename": "medium-arm64-v8a-bufferk.apk",
@@ -1077,14 +1070,14 @@
         "arch": "arm64-v8a",
         "size": 109473037,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/messenger-arm64-v8a-beta-derevanced.apk",
-        "downloadCount": 2
+        "downloadCount": 3
       },
       {
         "filename": "messenger-arm64-v8a-beta-reseam.apk",
         "arch": "arm64-v8a",
-        "size": 183968676,
+        "size": 183971592,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/messenger-arm64-v8a-beta-reseam.apk",
-        "downloadCount": 2
+        "downloadCount": 1
       },
       {
         "filename": "messenger-arm64-v8a-beta-revanced.apk",
@@ -1098,7 +1091,7 @@
         "arch": "arm64-v8a",
         "size": 109473037,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/messenger-arm64-v8a-derevanced.apk",
-        "downloadCount": 22
+        "downloadCount": 29
       },
       {
         "filename": "messenger-arm64-v8a-gnadgnaoh.apk",
@@ -1112,21 +1105,21 @@
         "arch": "arm64-v8a",
         "size": 126853170,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/messenger-arm64-v8a-hushmessenger.apk",
-        "downloadCount": 81
+        "downloadCount": 86
       },
       {
         "filename": "messenger-arm64-v8a-reseam.apk",
         "arch": "arm64-v8a",
-        "size": 183968676,
+        "size": 183971592,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/messenger-arm64-v8a-reseam.apk",
-        "downloadCount": 16
+        "downloadCount": 6
       },
       {
         "filename": "messenger-arm64-v8a-revanced.apk",
         "arch": "arm64-v8a",
         "size": 87043122,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/messenger-arm64-v8a-revanced.apk",
-        "downloadCount": 15756
+        "downloadCount": 15758
       },
       {
         "filename": "messenger-armeabi-v7a-revanced.apk",
@@ -1138,9 +1131,9 @@
       {
         "filename": "moovit-kveld9.apk",
         "arch": "universal",
-        "size": 67695961,
+        "size": 68187367,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/moovit-kveld9.apk",
-        "downloadCount": 16
+        "downloadCount": 1
       },
       {
         "filename": "MyFitnessPal-beta-revanced.apk",
@@ -1154,21 +1147,21 @@
         "arch": "universal",
         "size": 11375761,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/MyFitnessPal-revanced.apk",
-        "downloadCount": 3396
+        "downloadCount": 3403
       },
       {
         "filename": "network-analyzer-beta-hxreborn.apk",
         "arch": "universal",
-        "size": 13891835,
+        "size": 13895931,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/network-analyzer-beta-hxreborn.apk",
-        "downloadCount": 6
+        "downloadCount": 5
       },
       {
         "filename": "network-analyzer-hxreborn.apk",
         "arch": "universal",
-        "size": 13875451,
+        "size": 13895931,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/network-analyzer-hxreborn.apk",
-        "downloadCount": 14
+        "downloadCount": 2
       },
       {
         "filename": "nova-launcher-beta-hyzor.apk",
@@ -1196,7 +1189,7 @@
         "arch": "universal",
         "size": 9284434,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/nova-launcher-revanced.apk",
-        "downloadCount": 3108
+        "downloadCount": 3110
       },
       {
         "filename": "photomath-beta-derevanced.apk",
@@ -1238,21 +1231,21 @@
         "arch": "universal",
         "size": 140353182,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/pinterest-beta-reseam.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "pinterest-browzomje.apk",
         "arch": "universal",
         "size": 141030996,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/pinterest-browzomje.apk",
-        "downloadCount": 30
+        "downloadCount": 32
       },
       {
         "filename": "pinterest-reseam.apk",
         "arch": "universal",
         "size": 140353182,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/pinterest-reseam.apk",
-        "downloadCount": 5
+        "downloadCount": 4
       },
       {
         "filename": "pixiv-beta-derevanced.apk",
@@ -1273,21 +1266,21 @@
         "arch": "universal",
         "size": 38941586,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/pixiv-derevanced.apk",
-        "downloadCount": 13
+        "downloadCount": 16
       },
       {
         "filename": "pixiv-revanced.apk",
         "arch": "universal",
         "size": 54553965,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/pixiv-revanced.apk",
-        "downloadCount": 4338
+        "downloadCount": 4340
       },
       {
         "filename": "prime-video-arm64-v8a-hoo-dles.apk",
         "arch": "arm64-v8a",
         "size": 91029479,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/prime-video-arm64-v8a-hoo-dles.apk",
-        "downloadCount": 378
+        "downloadCount": 379
       },
       {
         "filename": "protonmail-beta-derevanced.apk",
@@ -1343,14 +1336,14 @@
         "arch": "universal",
         "size": 57901882,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/protonvpn-revanced.apk",
-        "downloadCount": 6601
+        "downloadCount": 6610
       },
       {
         "filename": "protonvpn-rushiranpise.apk",
         "arch": "universal",
         "size": 67513910,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/protonvpn-rushiranpise.apk",
-        "downloadCount": 109
+        "downloadCount": 110
       },
       {
         "filename": "psiphon-beta-rushiranpise.apk",
@@ -1364,7 +1357,7 @@
         "arch": "universal",
         "size": 29541288,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/psiphon-rushiranpise.apk",
-        "downloadCount": 28
+        "downloadCount": 29
       },
       {
         "filename": "rar-beta-derevanced.apk",
@@ -1385,7 +1378,7 @@
         "arch": "universal",
         "size": 10859214,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/rar-derevanced.apk",
-        "downloadCount": 10
+        "downloadCount": 11
       },
       {
         "filename": "rar-revanced.apk",
@@ -1397,16 +1390,16 @@
       {
         "filename": "reddit-arm64-v8a-beta-morphe.apk",
         "arch": "arm64-v8a",
-        "size": 87180972,
+        "size": 87434924,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-arm64-v8a-beta-morphe.apk",
-        "downloadCount": 22
+        "downloadCount": 3
       },
       {
         "filename": "reddit-arm64-v8a-beta-reseam.apk",
         "arch": "arm64-v8a",
         "size": 77573034,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-arm64-v8a-beta-reseam.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "reddit-arm64-v8a-beta-revanced-extended.apk",
@@ -1420,14 +1413,14 @@
         "arch": "arm64-v8a",
         "size": 84909075,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-arm64-v8a-morphe.apk",
-        "downloadCount": 339
+        "downloadCount": 347
       },
       {
         "filename": "reddit-arm64-v8a-reseam.apk",
         "arch": "arm64-v8a",
         "size": 77573034,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-arm64-v8a-reseam.apk",
-        "downloadCount": 17
+        "downloadCount": 9
       },
       {
         "filename": "reddit-arm64-v8a-revanced-extended-arsclib.apk",
@@ -1460,16 +1453,16 @@
       {
         "filename": "reddit-beta-morphe.apk",
         "arch": "universal",
-        "size": 108998601,
+        "size": 109252553,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-beta-morphe.apk",
-        "downloadCount": 3
+        "downloadCount": 2
       },
       {
         "filename": "reddit-beta-reseam.apk",
         "arch": "universal",
         "size": 99430064,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-beta-reseam.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "reddit-beta-revanced-extended.apk",
@@ -1490,21 +1483,21 @@
         "arch": "universal",
         "size": 105325140,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-morphe.apk",
-        "downloadCount": 114
+        "downloadCount": 116
       },
       {
         "filename": "reddit-reseam.apk",
         "arch": "universal",
         "size": 99430064,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-reseam.apk",
-        "downloadCount": 5
+        "downloadCount": 0
       },
       {
         "filename": "reddit-revanced-extended-arsclib.apk",
         "arch": "universal",
         "size": 94183127,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-revanced-extended-arsclib.apk",
-        "downloadCount": 8054
+        "downloadCount": 8063
       },
       {
         "filename": "reddit-revanced-extended.apk",
@@ -1518,7 +1511,7 @@
         "arch": "universal",
         "size": 92911253,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-revanced.apk",
-        "downloadCount": 2912
+        "downloadCount": 2915
       },
       {
         "filename": "shazam-arm64-v8a-beta-heval99.apk",
@@ -1532,28 +1525,28 @@
         "arch": "arm64-v8a",
         "size": 53509986,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/shazam-arm64-v8a-heval99.apk",
-        "downloadCount": 63
+        "downloadCount": 64
       },
       {
         "filename": "showly-beta-hxreborn.apk",
         "arch": "universal",
-        "size": 8046548,
+        "size": 8034260,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/showly-beta-hxreborn.apk",
-        "downloadCount": 3
+        "downloadCount": 2
       },
       {
         "filename": "showly-hxreborn.apk",
         "arch": "universal",
-        "size": 8046548,
+        "size": 8034260,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/showly-hxreborn.apk",
-        "downloadCount": 6
+        "downloadCount": 1
       },
       {
         "filename": "smart-launcher-hoo-dles.apk",
         "arch": "universal",
         "size": 21347475,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/smart-launcher-hoo-dles.apk",
-        "downloadCount": 389
+        "downloadCount": 391
       },
       {
         "filename": "smart-life-amfakh.apk",
@@ -1581,7 +1574,7 @@
         "arch": "universal",
         "size": 27615752,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/solid-explorer-hoo-dles.apk",
-        "downloadCount": 418
+        "downloadCount": 420
       },
       {
         "filename": "soundcloud-arm64-v8a-beta-derevanced.apk",
@@ -1602,14 +1595,14 @@
         "arch": "arm64-v8a",
         "size": 53113976,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/soundcloud-arm64-v8a-derevanced.apk",
-        "downloadCount": 7
+        "downloadCount": 8
       },
       {
         "filename": "soundcloud-arm64-v8a-revanced.apk",
         "arch": "arm64-v8a",
         "size": 76313526,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/soundcloud-arm64-v8a-revanced.apk",
-        "downloadCount": 1618
+        "downloadCount": 1619
       },
       {
         "filename": "soundcloud-beta-derevanced.apk",
@@ -1644,7 +1637,7 @@
         "arch": "universal",
         "size": 106232120,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/soundcloud-revanced.apk",
-        "downloadCount": 1080
+        "downloadCount": 1084
       },
       {
         "filename": "strava-arm64-v8a-derevanced.apk",
@@ -1658,7 +1651,7 @@
         "arch": "arm64-v8a",
         "size": 120685506,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/strava-arm64-v8a-revanced.apk",
-        "downloadCount": 3543
+        "downloadCount": 3546
       },
       {
         "filename": "strava-beta-arm64-v8a-revanced.apk",
@@ -1679,21 +1672,21 @@
         "arch": "universal",
         "size": 66965005,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/telegram-beta-reseam.apk",
-        "downloadCount": 3
+        "downloadCount": 0
       },
       {
         "filename": "telegram-reseam.apk",
         "arch": "universal",
         "size": 66965005,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/telegram-reseam.apk",
-        "downloadCount": 28
+        "downloadCount": 9
       },
       {
         "filename": "telegram-revanced-experiments.apk",
         "arch": "universal",
         "size": 157650955,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/telegram-revanced-experiments.apk",
-        "downloadCount": 1677
+        "downloadCount": 1679
       },
       {
         "filename": "telegram-web-version-paresh.apk",
@@ -1707,7 +1700,7 @@
         "arch": "universal",
         "size": 87841063,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/telegram-web-version-revanced-experiments.apk",
-        "downloadCount": 1094
+        "downloadCount": 1095
       },
       {
         "filename": "terabox-rushiranpise.apk",
@@ -1728,7 +1721,7 @@
         "arch": "arm64-v8a",
         "size": 168327109,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/threads-arm64-v8a-beta-reseam.apk",
-        "downloadCount": 2
+        "downloadCount": 0
       },
       {
         "filename": "threads-arm64-v8a-derevanced.apk",
@@ -1742,21 +1735,21 @@
         "arch": "arm64-v8a",
         "size": 173433941,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/threads-arm64-v8a-gnadgnaoh.apk",
-        "downloadCount": 405
+        "downloadCount": 410
       },
       {
         "filename": "threads-arm64-v8a-hushthreads.apk",
         "arch": "arm64-v8a",
         "size": 177888237,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/threads-arm64-v8a-hushthreads.apk",
-        "downloadCount": 59
+        "downloadCount": 60
       },
       {
         "filename": "threads-arm64-v8a-reseam.apk",
         "arch": "arm64-v8a",
         "size": 168327109,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/threads-arm64-v8a-reseam.apk",
-        "downloadCount": 8
+        "downloadCount": 7
       },
       {
         "filename": "threads-arm64-v8a-revanced.apk",
@@ -1782,16 +1775,16 @@
       {
         "filename": "ticktick-arm64-v8a-beta-badfella.apk",
         "arch": "arm64-v8a",
-        "size": 41269727,
+        "size": 41273823,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/ticktick-arm64-v8a-beta-badfella.apk",
-        "downloadCount": 3
+        "downloadCount": 2
       },
       {
         "filename": "tiktok-arm64-v8a-revanced.apk",
         "arch": "arm64-v8a",
         "size": 204895954,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-arm64-v8a-revanced.apk",
-        "downloadCount": 5156
+        "downloadCount": 5157
       },
       {
         "filename": "tiktok-asia-beta-derevanced.apk",
@@ -1805,7 +1798,7 @@
         "arch": "universal",
         "size": 463380498,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-asia-derevanced.apk",
-        "downloadCount": 4
+        "downloadCount": 5
       },
       {
         "filename": "tiktok-asian-gnadgnaoh.apk",
@@ -1819,7 +1812,7 @@
         "arch": "arm64-v8a",
         "size": 206161618,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-beta-arm64-v8a-revanced.apk",
-        "downloadCount": 3533
+        "downloadCount": 3535
       },
       {
         "filename": "tiktok-beta-derevanced.apk",
@@ -1838,9 +1831,9 @@
       {
         "filename": "tiktok-beta-reseam.apk",
         "arch": "universal",
-        "size": 507127975,
+        "size": 507129039,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-beta-reseam.apk",
-        "downloadCount": 3
+        "downloadCount": 1
       },
       {
         "filename": "tiktok-beta-revanced.apk",
@@ -1854,35 +1847,35 @@
         "arch": "universal",
         "size": 496822871,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-derevanced.apk",
-        "downloadCount": 7
+        "downloadCount": 8
       },
       {
         "filename": "tiktok-gnadgnaoh.apk",
         "arch": "universal",
         "size": 481730531,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-gnadgnaoh.apk",
-        "downloadCount": 362
+        "downloadCount": 363
       },
       {
         "filename": "tiktok-icysymmetra.apk",
         "arch": "universal",
         "size": 525377213,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-icysymmetra.apk",
-        "downloadCount": 288
+        "downloadCount": 291
       },
       {
         "filename": "tiktok-reseam.apk",
         "arch": "universal",
-        "size": 507127975,
+        "size": 507129039,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-reseam.apk",
-        "downloadCount": 11
+        "downloadCount": 2
       },
       {
         "filename": "tiktok-revanced.apk",
         "arch": "universal",
         "size": 419619409,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-revanced.apk",
-        "downloadCount": 4517
+        "downloadCount": 4526
       },
       {
         "filename": "tradingview-beta-hxreborn.apk",
@@ -1917,14 +1910,14 @@
         "arch": "arm64-v8a",
         "size": 139196954,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/truecaller-arm64-v8a-beta-bufferk.apk",
-        "downloadCount": 68
+        "downloadCount": 70
       },
       {
         "filename": "truecaller-arm64-v8a-beta-heval99.apk",
         "arch": "arm64-v8a",
         "size": 122199905,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/truecaller-arm64-v8a-beta-heval99.apk",
-        "downloadCount": 6
+        "downloadCount": 7
       },
       {
         "filename": "truecaller-arm64-v8a-bufferk.apk",
@@ -1938,7 +1931,7 @@
         "arch": "arm64-v8a",
         "size": 122199905,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/truecaller-arm64-v8a-heval99.apk",
-        "downloadCount": 31
+        "downloadCount": 38
       },
       {
         "filename": "truecaller-arm64-v8a-paresh.apk",
@@ -1973,7 +1966,7 @@
         "arch": "arm64-v8a",
         "size": 45597579,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tumblr-arm64-v8a-derevanced.apk",
-        "downloadCount": 3
+        "downloadCount": 5
       },
       {
         "filename": "tumblr-arm64-v8a-revanced.apk",
@@ -2050,7 +2043,7 @@
         "arch": "arm64-v8a",
         "size": 174731578,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitch-arm64-v8a-beta-reseam.apk",
-        "downloadCount": 5
+        "downloadCount": 4
       },
       {
         "filename": "twitch-arm64-v8a-beta-revanced.apk",
@@ -2071,7 +2064,7 @@
         "arch": "arm64-v8a",
         "size": 174731578,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitch-arm64-v8a-reseam.apk",
-        "downloadCount": 6
+        "downloadCount": 4
       },
       {
         "filename": "twitch-arm64-v8a-revanced.apk",
@@ -2099,7 +2092,7 @@
         "arch": "universal",
         "size": 328524072,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitch-beta-reseam.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "twitch-beta-revanced.apk",
@@ -2120,14 +2113,14 @@
         "arch": "universal",
         "size": 328524072,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitch-reseam.apk",
-        "downloadCount": 2
+        "downloadCount": 0
       },
       {
         "filename": "twitch-revanced.apk",
         "arch": "universal",
         "size": 189714756,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitch-revanced.apk",
-        "downloadCount": 1025
+        "downloadCount": 1026
       },
       {
         "filename": "twitter-arm64-v8a-beta-piko.apk",
@@ -2155,21 +2148,21 @@
         "arch": "universal",
         "size": 198708929,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitter-beta-piko.apk",
-        "downloadCount": 47
+        "downloadCount": 51
       },
       {
         "filename": "twitter-beta-reseam.apk",
         "arch": "universal",
-        "size": 215084453,
+        "size": 215085593,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitter-beta-reseam.apk",
-        "downloadCount": 2
+        "downloadCount": 0
       },
       {
         "filename": "twitter-piko-newx.apk",
         "arch": "universal",
         "size": 195257496,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitter-piko-newx.apk",
-        "downloadCount": 571
+        "downloadCount": 579
       },
       {
         "filename": "twitter-piko-x-shim.apk",
@@ -2181,16 +2174,16 @@
       {
         "filename": "twitter-reseam.apk",
         "arch": "universal",
-        "size": 215084453,
+        "size": 215085593,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitter-reseam.apk",
-        "downloadCount": 17
+        "downloadCount": 9
       },
       {
         "filename": "twitter-stable-piko.apk",
         "arch": "universal",
         "size": 215732030,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitter-stable-piko.apk",
-        "downloadCount": 460
+        "downloadCount": 466
       },
       {
         "filename": "viber-beta-derevanced.apk",
@@ -2211,21 +2204,21 @@
         "arch": "universal",
         "size": 207697995,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/viber-derevanced.apk",
-        "downloadCount": 2
+        "downloadCount": 6
       },
       {
         "filename": "viber-revanced.apk",
         "arch": "universal",
         "size": 216881580,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/viber-revanced.apk",
-        "downloadCount": 610
+        "downloadCount": 611
       },
       {
         "filename": "waze-arm64-v8a-forsigh.apk",
         "arch": "arm64-v8a",
         "size": 147864966,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/waze-arm64-v8a-forsigh.apk",
-        "downloadCount": 26
+        "downloadCount": 28
       },
       {
         "filename": "waze-beta-rushiranpise.apk",
@@ -2274,49 +2267,49 @@
         "arch": "universal",
         "size": 278999595,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/wps-office-hoo-dles.apk",
-        "downloadCount": 442
+        "downloadCount": 444
       },
       {
         "filename": "youtube-arm64-v8a-beta-lavinhoque33.apk",
         "arch": "arm64-v8a",
-        "size": 137773266,
+        "size": 138171014,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-arm64-v8a-beta-lavinhoque33.apk",
-        "downloadCount": 13
+        "downloadCount": 2
       },
       {
         "filename": "youtube-arm64-v8a-beta-reseam.apk",
         "arch": "arm64-v8a",
-        "size": 107521644,
+        "size": 107523184,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-arm64-v8a-beta-reseam.apk",
-        "downloadCount": 4
+        "downloadCount": 1
       },
       {
         "filename": "youtube-arm64-v8a-lavinhoque33.apk",
         "arch": "arm64-v8a",
-        "size": 137773266,
+        "size": 138171014,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-arm64-v8a-lavinhoque33.apk",
-        "downloadCount": 83
+        "downloadCount": 4
       },
       {
         "filename": "youtube-arm64-v8a-morphe.apk",
         "arch": "arm64-v8a",
         "size": 119202905,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-arm64-v8a-morphe.apk",
-        "downloadCount": 3483
+        "downloadCount": 3640
       },
       {
         "filename": "youtube-arm64-v8a-reseam.apk",
         "arch": "arm64-v8a",
-        "size": 107521644,
+        "size": 107523184,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-arm64-v8a-reseam.apk",
-        "downloadCount": 30
+        "downloadCount": 13
       },
       {
         "filename": "youtube-arm64-v8a-revanced-extended-5.apk",
         "arch": "arm64-v8a",
         "size": 57814816,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-arm64-v8a-revanced-extended-5.apk",
-        "downloadCount": 1585
+        "downloadCount": 1587
       },
       {
         "filename": "youtube-arm64-v8a-revanced-extended-android-5.apk",
@@ -2330,56 +2323,56 @@
         "arch": "arm64-v8a",
         "size": 64589643,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-arm64-v8a-revanced-extended-android-6-7.apk",
-        "downloadCount": 658
+        "downloadCount": 659
       },
       {
         "filename": "youtube-arm64-v8a-revanced-extended.apk",
         "arch": "arm64-v8a",
         "size": 90029292,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-arm64-v8a-revanced-extended.apk",
-        "downloadCount": 5942
+        "downloadCount": 5945
       },
       {
         "filename": "youtube-arm64-v8a-revanced.apk",
         "arch": "arm64-v8a",
         "size": 124466445,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-arm64-v8a-revanced.apk",
-        "downloadCount": 26691
+        "downloadCount": 26705
       },
       {
         "filename": "youtube-armeabi-v7a-beta-lavinhoque33.apk",
         "arch": "armeabi-v7a",
-        "size": 132923674,
+        "size": 133317326,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-armeabi-v7a-beta-lavinhoque33.apk",
-        "downloadCount": 5
+        "downloadCount": 0
       },
       {
         "filename": "youtube-armeabi-v7a-beta-reseam.apk",
         "arch": "armeabi-v7a",
-        "size": 102758872,
+        "size": 102760412,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-armeabi-v7a-beta-reseam.apk",
         "downloadCount": 1
       },
       {
         "filename": "youtube-armeabi-v7a-lavinhoque33.apk",
         "arch": "armeabi-v7a",
-        "size": 132923674,
+        "size": 133317326,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-armeabi-v7a-lavinhoque33.apk",
-        "downloadCount": 10
+        "downloadCount": 1
       },
       {
         "filename": "youtube-armeabi-v7a-morphe.apk",
         "arch": "armeabi-v7a",
         "size": 113575079,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-armeabi-v7a-morphe.apk",
-        "downloadCount": 93
+        "downloadCount": 104
       },
       {
         "filename": "youtube-armeabi-v7a-reseam.apk",
         "arch": "armeabi-v7a",
-        "size": 102758872,
+        "size": 102760412,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-armeabi-v7a-reseam.apk",
-        "downloadCount": 2
+        "downloadCount": 0
       },
       {
         "filename": "youtube-armeabi-v7a-revanced-extended-5.apk",
@@ -2400,7 +2393,7 @@
         "arch": "armeabi-v7a",
         "size": 59060008,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-armeabi-v7a-revanced-extended-android-6-7.apk",
-        "downloadCount": 616
+        "downloadCount": 617
       },
       {
         "filename": "youtube-armeabi-v7a-revanced-extended.apk",
@@ -2428,14 +2421,14 @@
         "arch": "arm64-v8a",
         "size": 125747967,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-beta-arm64-v8a-anddea.apk",
-        "downloadCount": 65
+        "downloadCount": 66
       },
       {
         "filename": "youtube-beta-arm64-v8a-morphe.apk",
         "arch": "arm64-v8a",
-        "size": 155758849,
+        "size": 155549953,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-beta-arm64-v8a-morphe.apk",
-        "downloadCount": 40
+        "downloadCount": 29
       },
       {
         "filename": "youtube-beta-arm64-v8a-revanced-extended.apk",
@@ -2461,30 +2454,30 @@
       {
         "filename": "youtube-beta-armeabi-v7a-morphe.apk",
         "arch": "armeabi-v7a",
-        "size": 133460303,
+        "size": 133243215,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-beta-armeabi-v7a-morphe.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "youtube-beta-armeabi-v7a-revanced-extended.apk",
         "arch": "armeabi-v7a",
         "size": 84462811,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-beta-armeabi-v7a-revanced-extended.apk",
-        "downloadCount": 409
+        "downloadCount": 410
       },
       {
         "filename": "youtube-beta-armeabi-v7a-revanced.apk",
         "arch": "armeabi-v7a",
         "size": 97292457,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-beta-armeabi-v7a-revanced.apk",
-        "downloadCount": 423
+        "downloadCount": 424
       },
       {
         "filename": "youtube-beta-lavinhoque33.apk",
         "arch": "universal",
-        "size": 251060798,
+        "size": 251454450,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-beta-lavinhoque33.apk",
-        "downloadCount": 3
+        "downloadCount": 0
       },
       {
         "filename": "youtube-beta-lite-arm64-v8a-morphe.apk",
@@ -2503,9 +2496,9 @@
       {
         "filename": "youtube-beta-morphe.apk",
         "arch": "universal",
-        "size": 407360640,
+        "size": 407135360,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-beta-morphe.apk",
-        "downloadCount": 3
+        "downloadCount": 1
       },
       {
         "filename": "youtube-beta-music-arm64-v8a-revanced-extended.apk",
@@ -2524,9 +2517,9 @@
       {
         "filename": "youtube-beta-reseam.apk",
         "arch": "universal",
-        "size": 218819352,
+        "size": 218820892,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-beta-reseam.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "youtube-beta-revanced-extended.apk",
@@ -2552,9 +2545,9 @@
       {
         "filename": "youtube-beta-x86-morphe.apk",
         "arch": "x86",
-        "size": 176304010,
+        "size": 176091018,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-beta-x86-morphe.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "youtube-beta-x86-revanced-extended.apk",
@@ -2580,9 +2573,9 @@
       {
         "filename": "youtube-beta-x86_64-morphe.apk",
         "arch": "x86_64",
-        "size": 168898700,
+        "size": 168673420,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-beta-x86_64-morphe.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "youtube-beta-x86_64-revanced-extended.apk",
@@ -2601,9 +2594,9 @@
       {
         "filename": "youtube-lavinhoque33.apk",
         "arch": "universal",
-        "size": 251060798,
+        "size": 251454450,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-lavinhoque33.apk",
-        "downloadCount": 8
+        "downloadCount": 0
       },
       {
         "filename": "youtube-lite-arm64-v8a-anddea.apk",
@@ -2701,49 +2694,49 @@
         "arch": "armeabi-v7a",
         "size": 82821357,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-lite-beta-armeabi-v7a-revanced.apk",
-        "downloadCount": 403
+        "downloadCount": 404
       },
       {
         "filename": "youtube-morphe.apk",
         "arch": "universal",
         "size": 227751905,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-morphe.apk",
-        "downloadCount": 308
+        "downloadCount": 320
       },
       {
         "filename": "youtube-music-arm64-v8a-beta-lavinhoque33.apk",
         "arch": "arm64-v8a",
-        "size": 92346381,
+        "size": 93251835,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-arm64-v8a-beta-lavinhoque33.apk",
-        "downloadCount": 4
+        "downloadCount": 0
       },
       {
         "filename": "youtube-music-arm64-v8a-beta-reseam.apk",
         "arch": "arm64-v8a",
-        "size": 78218613,
+        "size": 78219753,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-arm64-v8a-beta-reseam.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "youtube-music-arm64-v8a-lavinhoque33.apk",
         "arch": "arm64-v8a",
-        "size": 92346381,
+        "size": 93251835,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-arm64-v8a-lavinhoque33.apk",
-        "downloadCount": 15
+        "downloadCount": 2
       },
       {
         "filename": "youtube-music-arm64-v8a-morphe.apk",
         "arch": "arm64-v8a",
         "size": 85596330,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-arm64-v8a-morphe.apk",
-        "downloadCount": 944
+        "downloadCount": 972
       },
       {
         "filename": "youtube-music-arm64-v8a-reseam.apk",
         "arch": "arm64-v8a",
-        "size": 78218613,
+        "size": 78219753,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-arm64-v8a-reseam.apk",
-        "downloadCount": 9
+        "downloadCount": 2
       },
       {
         "filename": "youtube-music-arm64-v8a-revanced-extended.apk",
@@ -2757,7 +2750,7 @@
         "arch": "arm64-v8a",
         "size": 70737007,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-arm64-v8a-revanced.apk",
-        "downloadCount": 3031
+        "downloadCount": 3038
       },
       {
         "filename": "youtube-music-armeabi-v7a-morphe.apk",
@@ -2790,9 +2783,9 @@
       {
         "filename": "youtube-music-beta-arm64-v8a-morphe.apk",
         "arch": "arm64-v8a",
-        "size": 90918640,
+        "size": 90926832,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-beta-arm64-v8a-morphe.apk",
-        "downloadCount": 13
+        "downloadCount": 5
       },
       {
         "filename": "youtube-music-beta-arm64-v8a-revanced-extended.apk",
@@ -2897,7 +2890,7 @@
         "arch": "arm64-v8a",
         "size": 89192627,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-stable-arm64-v8a-anddea.apk",
-        "downloadCount": 600
+        "downloadCount": 626
       },
       {
         "filename": "youtube-music-stable-armeabi-v7a-anddea.apk",
@@ -2965,9 +2958,9 @@
       {
         "filename": "youtube-reseam.apk",
         "arch": "universal",
-        "size": 218819352,
+        "size": 218820892,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-reseam.apk",
-        "downloadCount": 7
+        "downloadCount": 2
       },
       {
         "filename": "youtube-revanced-extended-5.apk",
@@ -2995,7 +2988,7 @@
         "arch": "universal",
         "size": 191015711,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-revanced-extended.apk",
-        "downloadCount": 1150
+        "downloadCount": 1151
       },
       {
         "filename": "youtube-revanced.apk",
@@ -3009,21 +3002,21 @@
         "arch": "universal",
         "size": 242563998,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-stable-anddea.apk",
-        "downloadCount": 88
+        "downloadCount": 98
       },
       {
         "filename": "youtube-stable-arm64-v8a-anddea.apk",
         "arch": "arm64-v8a",
         "size": 125747967,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-stable-arm64-v8a-anddea.apk",
-        "downloadCount": 1024
+        "downloadCount": 1076
       },
       {
         "filename": "youtube-stable-armeabi-v7a-anddea.apk",
         "arch": "armeabi-v7a",
         "size": 119682601,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-stable-armeabi-v7a-anddea.apk",
-        "downloadCount": 28
+        "downloadCount": 29
       },
       {
         "filename": "youtube-stable-x86-anddea.apk",
@@ -3042,37 +3035,37 @@
       {
         "filename": "youtube-x86-beta-lavinhoque33.apk",
         "arch": "x86",
-        "size": 144318458,
+        "size": 144716206,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86-beta-lavinhoque33.apk",
-        "downloadCount": 2
+        "downloadCount": 0
       },
       {
         "filename": "youtube-x86-beta-reseam.apk",
         "arch": "x86",
-        "size": 113791752,
+        "size": 113793292,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86-beta-reseam.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "youtube-x86-lavinhoque33.apk",
         "arch": "x86",
-        "size": 144318458,
+        "size": 144716206,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86-lavinhoque33.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "youtube-x86-morphe.apk",
         "arch": "x86",
         "size": 122893026,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86-morphe.apk",
-        "downloadCount": 12
+        "downloadCount": 13
       },
       {
         "filename": "youtube-x86-reseam.apk",
         "arch": "x86",
-        "size": 113791752,
+        "size": 113793292,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86-reseam.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "youtube-x86-revanced-extended-5.apk",
@@ -3112,23 +3105,23 @@
       {
         "filename": "youtube-x86_64-beta-lavinhoque33.apk",
         "arch": "x86_64",
-        "size": 141365350,
+        "size": 141763098,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86_64-beta-lavinhoque33.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "youtube-x86_64-beta-reseam.apk",
         "arch": "x86_64",
-        "size": 111134586,
+        "size": 111136126,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86_64-beta-reseam.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "youtube-x86_64-lavinhoque33.apk",
         "arch": "x86_64",
-        "size": 141365350,
+        "size": 141763098,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86_64-lavinhoque33.apk",
-        "downloadCount": 2
+        "downloadCount": 0
       },
       {
         "filename": "youtube-x86_64-morphe.apk",
@@ -3140,9 +3133,9 @@
       {
         "filename": "youtube-x86_64-reseam.apk",
         "arch": "x86_64",
-        "size": 111134586,
+        "size": 111136126,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86_64-reseam.apk",
-        "downloadCount": 1
+        "downloadCount": 0
       },
       {
         "filename": "youtube-x86_64-revanced-extended-5.apk",
@@ -3184,7 +3177,7 @@
         "arch": "universal",
         "size": 132778406,
         "downloadUrl": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/zalo-gnadgnaoh.apk",
-        "downloadCount": 393
+        "downloadCount": 400
       }
     ]
   },
@@ -3430,8 +3423,8 @@
     "releaseNotes": "## Nobook - v0.1.1\r\n\r\n<ins>**Changelog:**</ins>\r\n\r\n* Breaking change: dropped **Messenger** support on default (mobile) layout. 0fc31379bf01174c41e13f2ddaa8476a02c19420\r\n\t* Use ```Desktop layout``` mode instead.\r\n* Fixed page reset on orientation change. 6afbf7035d5eec283c3d83e25707b140b15dc042\r\n* More polished interfaces. 6dc2200811bc8bfd0ac9514eeb4e6a93d6a76168\r\n* Broader translation support. 864c9882a75defeb9ee70f3a59807b96f621ca65\r\n* New contributions:\r\n\t- Chinese (Taiwan) translation by @kevin970712\r\n\t- German translation by @peat80\r\n\r\n**Full changelog:** [v0.1.0...v0.1.1](https://github.com/ycngmn/Nobook/compare/v0.1.0...v0.1.1)",
     "size": 1650102,
     "downloadUrl": "https://github.com/ycngmn/Nobook/releases/download/v0.1.1/Nobook_v0.1.1.apk",
-    "downloadCount": 85736,
-    "latestDownloadCount": 44697,
+    "downloadCount": 85749,
+    "latestDownloadCount": 44710,
     "releaseCount": 13,
     "updatedAt": "2025-11-12T21:23:50Z",
     "stars": 1161,
@@ -3441,7 +3434,7 @@
         "arch": "universal",
         "size": 1650102,
         "downloadUrl": "https://github.com/ycngmn/Nobook/releases/download/v0.1.1/Nobook_v0.1.1.apk",
-        "downloadCount": 44697
+        "downloadCount": 44710
       }
     ]
   },
@@ -3608,57 +3601,57 @@
     ]
   },
   "MorpheApp/MicroG-RE": {
-    "version": "8.0.2",
-    "releaseNotes": "## What's Changed\n* fix(gcm): Keep McsService in foreground on Xiaomi devices by @anuraggr in https://github.com/MorpheApp/morphe-microg/pull/500\n* fix(phenotype): Align PhenotypeDeviceConfig proto tags and delta check by @Akash-Sriram in https://github.com/MorpheApp/morphe-microg/pull/492\n* fix(phenotype): Support cloned Morphe packages and non-system shared storage by @Akash-Sriram in https://github.com/MorpheApp/morphe-microg/pull/493\n* fix(gcm): Stop logging LoginRequest tokens in McsOutputStream by @anuraggr in https://github.com/MorpheApp/morphe-microg/pull/504\n* fix(moduleinstall): Read ApiFeatureRequest.features and map vision.ica by @Akash-Sriram in https://github.com/MorpheApp/morphe-microg/pull/494\n* feat(fonts): Support variable font resolution via Google Fonts API by @Akash-Sriram in https://github.com/MorpheApp/morphe-microg/pull/495\n* feat(inappreach): Implement InAppReachService via AsyncDataService gRPC by @Akash-Sriram in https://github.com/MorpheApp/morphe-microg/pull/496\n* feat(mobstore): Implement MobStoreFileService by @Akash-Sriram in https://github.com/MorpheApp/morphe-microg/pull/497\n* feat(auth): Implement GoogleAuthAangService and safe AccountManager visibility by @Akash-Sriram in https://github.com/MorpheApp/morphe-microg/pull/498\n* feat(mdisync): Implement MdiSyncService and owner profile sync by @Akash-Sriram in https://github.com/MorpheApp/morphe-microg/pull/499\n* fix(fido): Prevent crash when opening a passkey QR code by @zappybiby in https://github.com/MorpheApp/morphe-microg/pull/509\n* fix(gcm): Check for MIUI/HyperOS in ForegroundServiceOemUtils.isXiaomi() by @anuraggr in https://github.com/MorpheApp/morphe-microg/pull/511\n\n\n**Full Changelog**: https://github.com/MorpheApp/morphe-microg/compare/8.0.1...8.0.2\n",
-    "size": 47485681,
-    "downloadUrl": "https://github.com/MorpheApp/morphe-microg/releases/download/8.0.2/microg-8.0.2-icon-arm64-v8a.apk",
-    "downloadCount": 2728496,
-    "latestDownloadCount": 433545,
+    "version": "8.1.0",
+    "releaseNotes": "## What's Changed\n* fix(gcm): Do not crash push messaging when the settings provider is unavailable by @LisoUseInAIKyrios in https://github.com/MorpheApp/morphe-microg/pull/521\n* fix(mdisync): Publish owner photo URIs in MobStore by @Adiker in https://github.com/MorpheApp/morphe-microg/pull/526\n\n## New Contributors\n* @Adiker made their first contribution in https://github.com/MorpheApp/morphe-microg/pull/526\n\n**Full Changelog**: https://github.com/MorpheApp/morphe-microg/compare/8.0.2...8.1.0\n",
+    "size": 47604465,
+    "downloadUrl": "https://github.com/MorpheApp/morphe-microg/releases/download/8.1.0/microg-8.1.0-icon-arm64-v8a.apk",
+    "downloadCount": 2782348,
+    "latestDownloadCount": 21498,
     "releaseCount": 30,
-    "updatedAt": "2026-12-30T08:25:23Z",
-    "stars": 7827,
+    "updatedAt": "2027-01-02T12:06:42Z",
+    "stars": 7843,
     "variants": [
       {
-        "filename": "microg-8.0.2-icon-arm64-v8a.apk",
+        "filename": "microg-8.1.0-icon-arm64-v8a.apk",
         "arch": "arm64-v8a",
-        "size": 47485681,
-        "downloadUrl": "https://github.com/MorpheApp/morphe-microg/releases/download/8.0.2/microg-8.0.2-icon-arm64-v8a.apk",
-        "downloadCount": 182139
+        "size": 47604465,
+        "downloadUrl": "https://github.com/MorpheApp/morphe-microg/releases/download/8.1.0/microg-8.1.0-icon-arm64-v8a.apk",
+        "downloadCount": 8143
       },
       {
-        "filename": "microg-8.0.2-icon-armeabi-v7a.apk",
+        "filename": "microg-8.1.0-icon-armeabi-v7a.apk",
         "arch": "armeabi-v7a",
-        "size": 45253377,
-        "downloadUrl": "https://github.com/MorpheApp/morphe-microg/releases/download/8.0.2/microg-8.0.2-icon-armeabi-v7a.apk",
-        "downloadCount": 5926
+        "size": 45372161,
+        "downloadUrl": "https://github.com/MorpheApp/morphe-microg/releases/download/8.1.0/microg-8.1.0-icon-armeabi-v7a.apk",
+        "downloadCount": 469
       },
       {
-        "filename": "microg-8.0.2-noicon-arm64-v8a.apk",
+        "filename": "microg-8.1.0-noicon-arm64-v8a.apk",
         "arch": "arm64-v8a",
-        "size": 47485681,
-        "downloadUrl": "https://github.com/MorpheApp/morphe-microg/releases/download/8.0.2/microg-8.0.2-noicon-arm64-v8a.apk",
-        "downloadCount": 52876
+        "size": 47604465,
+        "downloadUrl": "https://github.com/MorpheApp/morphe-microg/releases/download/8.1.0/microg-8.1.0-noicon-arm64-v8a.apk",
+        "downloadCount": 3022
       },
       {
-        "filename": "microg-8.0.2-noicon-armeabi-v7a.apk",
+        "filename": "microg-8.1.0-noicon-armeabi-v7a.apk",
         "arch": "armeabi-v7a",
-        "size": 45253377,
-        "downloadUrl": "https://github.com/MorpheApp/morphe-microg/releases/download/8.0.2/microg-8.0.2-noicon-armeabi-v7a.apk",
-        "downloadCount": 1880
+        "size": 45372161,
+        "downloadUrl": "https://github.com/MorpheApp/morphe-microg/releases/download/8.1.0/microg-8.1.0-noicon-armeabi-v7a.apk",
+        "downloadCount": 97
       },
       {
-        "filename": "microg-8.0.2-noicon.apk",
+        "filename": "microg-8.1.0-noicon.apk",
         "arch": "universal",
-        "size": 118008365,
-        "downloadUrl": "https://github.com/MorpheApp/morphe-microg/releases/download/8.0.2/microg-8.0.2-noicon.apk",
-        "downloadCount": 2832
+        "size": 118127149,
+        "downloadUrl": "https://github.com/MorpheApp/morphe-microg/releases/download/8.1.0/microg-8.1.0-noicon.apk",
+        "downloadCount": 174
       },
       {
-        "filename": "microg-8.0.2.apk",
+        "filename": "microg-8.1.0.apk",
         "arch": "universal",
-        "size": 118008365,
-        "downloadUrl": "https://github.com/MorpheApp/morphe-microg/releases/download/8.0.2/microg-8.0.2.apk",
-        "downloadCount": 187892
+        "size": 118127149,
+        "downloadUrl": "https://github.com/MorpheApp/morphe-microg/releases/download/8.1.0/microg-8.1.0.apk",
+        "downloadCount": 9593
       }
     ]
   },
@@ -3715,8 +3708,8 @@
     "releaseNotes": "## Changelog\r\n**⚠️ Do not update if you are using LSPosed module features and your LSPosed Framework doesn't support Xposed API 101**\r\n\r\n* Add \"Trigger by long press home button\" support for Meizu devices (https://github.com/parallelcc/MiCTS/pull/117) @AyraHikari\r\n* Add Farsi (Persian) language support (https://github.com/parallelcc/MiCTS/pull/120) @MahDN\r\n* Add Spanish translation by Klei (kleydj3999) and Odia translation by Sandeep Biswal G (imsbg) from Crowdin (https://github.com/parallelcc/MiCTS/pull/126)\r\n* Fix \"Trigger by long press gesture handle\" doesn't work on Mi Pad (https://github.com/parallelcc/MiCTS/pull/134)\r\n* Add \"Translation contributing\" section to README_ru.md (https://github.com/parallelcc/MiCTS/pull/142) @AlexeiCrystal\r\n* Upgrade to Xposed API 101 (https://github.com/parallelcc/MiCTS/pull/157)\r\n* Update dependencies to the latest versions (https://github.com/parallelcc/MiCTS/pull/156)\r\n* Bump targetSdk to 36 (https://github.com/parallelcc/MiCTS/commit/2ead158104bdb8605cbb5eae39a30d44db71bab6)\r\n\r\n## 更新日志\r\n**⚠️ 如果你正在使用LSPosed模块功能，但你的LSPosed框架不支持Xposed API 101，请勿更新**\r\n\r\n* 新增魅族设备的“长按 Home 键触发”支持 (https://github.com/parallelcc/MiCTS/pull/117) @AyraHikari\r\n* 新增波斯语 (Farsi) 支持 (https://github.com/parallelcc/MiCTS/pull/120) @MahDN\r\n* 新增西班牙语和奥里亚语翻译，分别由 Crowdin 用户 Klei (kleydj3999)  和 Sandeep Biswal G (imsbg) 提供(https://github.com/parallelcc/MiCTS/pull/126)\r\n* 修复 Mi Pad 上“长按小白条触发”无法使用的问题 (https://github.com/parallelcc/MiCTS/pull/134)\r\n* 在 README_ru.md 中新增“翻译贡献”章节 (https://github.com/parallelcc/MiCTS/pull/142) @AlexeiCrystal\r\n* 升级到 Xposed API 101 (https://github.com/parallelcc/MiCTS/pull/157)\r\n* 更新依赖到最新版本 (https://github.com/parallelcc/MiCTS/pull/156)\r\n* 升级 targetSdk 到 36 (https://github.com/parallelcc/MiCTS/commit/2ead158104bdb8605cbb5eae39a30d44db71bab6)\r\n\r\n**Full Changelog**: https://github.com/parallelcc/MiCTS/compare/v2.5...v2.6",
     "size": 4733750,
     "downloadUrl": "https://github.com/parallelcc/MiCTS/releases/download/v2.6/MiCTS_2.6.apk",
-    "downloadCount": 491824,
-    "latestDownloadCount": 143308,
+    "downloadCount": 492061,
+    "latestDownloadCount": 143533,
     "releaseCount": 12,
     "updatedAt": "2026-04-05T07:38:47Z",
     "stars": 1762,
@@ -3726,14 +3719,14 @@
         "arch": "universal",
         "size": 4733750,
         "downloadUrl": "https://github.com/parallelcc/MiCTS/releases/download/v2.6/MiCTS_2.6.apk",
-        "downloadCount": 111401
+        "downloadCount": 111575
       },
       {
         "filename": "VISTrigger_2.6.apk",
         "arch": "universal",
         "size": 4734342,
         "downloadUrl": "https://github.com/parallelcc/MiCTS/releases/download/v2.6/VISTrigger_2.6.apk",
-        "downloadCount": 31907
+        "downloadCount": 31958
       }
     ]
   },
@@ -3776,7 +3769,7 @@
   "deskpins": {
     "version": "Latest",
     "releaseNotes": "",
-    "size": 307295,
+    "size": 311222,
     "downloadUrl": "https://deskpins.sourceforge.net/",
     "downloadCount": 0,
     "latestDownloadCount": 0,
@@ -3922,8 +3915,8 @@
     "releaseNotes": "- Add top alignment options",
     "size": 5687556,
     "downloadUrl": "https://github.com/azuo/another-widget/releases/download/v2.3.3.8/another-widget_2.3.3-patch8.apk",
-    "downloadCount": 14965,
-    "latestDownloadCount": 5543,
+    "downloadCount": 14974,
+    "latestDownloadCount": 5552,
     "releaseCount": 8,
     "updatedAt": "2026-03-05T14:23:55Z",
     "stars": 120,
@@ -3933,7 +3926,7 @@
         "arch": "universal",
         "size": 5687556,
         "downloadUrl": "https://github.com/azuo/another-widget/releases/download/v2.3.3.8/another-widget_2.3.3-patch8.apk",
-        "downloadCount": 5543
+        "downloadCount": 5552
       }
     ]
   },
@@ -3942,8 +3935,8 @@
     "releaseNotes": "Fixed issues with comment submission.\r\nFixed multireddit issues in anonymous mode.\r\nMinor bugs fixed.",
     "size": 20601356,
     "downloadUrl": "https://github.com/Docile-Alligator/Infinity-For-Reddit/releases/download/v8.4.1/Infinity%2B-v8.4.1.apk",
-    "downloadCount": 179718,
-    "latestDownloadCount": 5441,
+    "downloadCount": 179790,
+    "latestDownloadCount": 5503,
     "releaseCount": 30,
     "updatedAt": "2026-12-26T02:17:14Z",
     "stars": 5558,
@@ -3953,14 +3946,14 @@
         "arch": "universal",
         "size": 20601356,
         "downloadUrl": "https://github.com/Docile-Alligator/Infinity-For-Reddit/releases/download/v8.4.1/Infinity%2B-v8.4.1.apk",
-        "downloadCount": 4474
+        "downloadCount": 4519
       },
       {
         "filename": "Infinity-Patreon-v8.4.1.apk",
         "arch": "universal",
         "size": 20173095,
         "downloadUrl": "https://github.com/Docile-Alligator/Infinity-For-Reddit/releases/download/v8.4.1/Infinity-Patreon-v8.4.1.apk",
-        "downloadCount": 967
+        "downloadCount": 984
       }
     ]
   },
@@ -3969,18 +3962,18 @@
     "releaseNotes": "This is the final release for Lawnchair v1.",
     "size": 4252894,
     "downloadUrl": "https://github.com/LawnchairLauncher/lawnchair/releases/download/1.2.0.1884/Lawnchair-1.2.0.1884.apk",
-    "downloadCount": 2788915,
-    "latestDownloadCount": 294251,
+    "downloadCount": 2790944,
+    "latestDownloadCount": 294525,
     "releaseCount": 30,
     "updatedAt": "2018-07-23T19:02:30Z",
-    "stars": 14420,
+    "stars": 14430,
     "variants": [
       {
         "filename": "Lawnchair-1.2.0.1884.apk",
         "arch": "universal",
         "size": 4252894,
         "downloadUrl": "https://github.com/LawnchairLauncher/lawnchair/releases/download/1.2.0.1884/Lawnchair-1.2.0.1884.apk",
-        "downloadCount": 294251
+        "downloadCount": 294525
       }
     ]
   },
@@ -3989,80 +3982,80 @@
     "releaseNotes": "Consider supporting the development on [Patreon](https://www.patreon.com/mihon/membership) or [OpenCollective](https://opencollective.com/mihon/contribute) to keep Mihon improving!\r\n\r\nCheck out the [past release notes](https://github.com/mihonapp/mihon/releases) if you're upgrading from an earlier version.\r\n\r\n<!-->\r\n\r\n> [!NOTE]\r\n>\r\n> ### This is the last major version to support Tachiyomi's backup format (.tachibk) and extensions made for it.\r\n>\r\n> After this version, Mihon won't be able to restore backups in Tachiyomi's backup format (.tachibk). The next version will also drop compatibility with extensions made for Tachiyomi (1.4 extensions). This is being done to reduce maintenance burden and simplify things for upcoming features.\r\n>\r\n> From the next update, the only way to restore a .tachibk backup will be to restore it on this version and then update to the latest version.\r\n\r\n### ✨ New Features\r\n- Added a Time Format setting to show times in 12 or 24 hour format, or to follow your language or system (Settings → Appearance) (@MajorTanya)\r\n- Added a \"Redact sensitive headers\" setting (on by default) that hides login tokens from logs, so they are safe to share (Settings → Advanced) (@MajorTanya)\r\n\r\n### ⚙️ Changes\r\n- Library updates now start with the sources that have the most entries in your library (@AntsyLich)\r\n\r\n### 🚀 Improvements\r\n- Creating and restoring backups is faster and uses much less memory, so big libraries no longer run out of memory (@NGB-Was-Taken, @AntsyLich)\r\n\r\n### 🧩 Fixes\r\n- Fixed WebView crashing for sources that set an Origin header (@AntsyLich)\r\n- Fixed WebView sending a source's headers to other sites (@AntsyLich)\r\n- Fixed downloads not showing for entries of a source that shares its name with another source (@AntsyLich)\r\n- Fixed covers reloading when removing an entry from your library (@AntsyLich)\r\n- Fixed the More tab icon pausing and then bouncing back when leaving the tab (@AntsyLich)\r\n- Fixed the Shizuku extension installer not being available with Sui (@AntsyLich)\r\n- Fixed the extension update count being hidden when tab names are long, like in German (@Sahil-669, @AntsyLich)\r\n\r\n### 🧹 Removals\r\n- Removed the \"Split tall images\" download setting with it being handled in the reader directly (@AntsyLich)\r\n\r\n### 🔧 Under the hood\r\n- The download queue screen was rebuilt (@AntsyLich)\r\n- Updated OkHttp, which now blocks the compromised eMudhra certificates on devices without Google Play Services (@renovate)\r\n\r\n<!-->\r\n\r\n## And in [v0.21.2](https://github.com/mihonapp/mihon/releases/tag/v0.21.2)\r\n\r\n### 🧩 Fixes\r\n- Fixed Comick showing reading progress with long decimal numbers (@MajorTanya)\r\n- Fixed updating from v0.20.x failing on some older databases, which left the app on the updating screen or crashing on launch (@AntsyLich)\r\n- Fixed a crash when using the back gesture while the reader or a dialog was closing (@AntsyLich)\r\n- Fixed Kitsu login failing with \"Failed to bypass Cloudflare\" (@AntsyLich)\r\n- Fixed the tracker start date being a day off when adding tracking to an entry you already read, in some timezones (@hazptr)\r\n- Fixed the paged reader crashing when moving to another chapter with \"Split wide pages\" on (@AntsyLich)\r\n- Fixed a crash when opening the filters of some sources (@AntsyLich)\r\n- Fixed a crash when installing an extension on devices where the system installer can't ask for confirmation (@AntsyLich)\r\n- Fixed a crash when tapping in the long strip reader as it closed (@AntsyLich)\r\n- Fixed some chapters downloaded before v0.21.0 no longer showing as downloaded (@AntsyLich)\r\n- Fixed the app slowing down or running out of memory when many requests to a site hit a Cloudflare challenge at once (@tigeryu8900, @AntsyLich)\r\n\r\n<!-->\r\n\r\n## And in [v0.21.1](https://github.com/mihonapp/mihon/releases/tag/v0.21.1)\r\n\r\n### 🧩 Fixes\r\n- Fixed refreshing chapters failing with the app language set to Arabic or another language with its own digits (@AntsyLich)\r\n- Fixed a crash on launch on some Samsung devices running Android 9 to 11 (@AntsyLich)\r\n- Fixed the start and resume button going under the taskbar on tablets (@AntsyLich)\r\n- Fixed a crash when updating an extension while others were installing (@AntsyLich)\r\n- Fixed entries without a date added jumping to the top when sorting by date added after updating from v0.20.x (@AntsyLich)\r\n- Fixed the app closing when a WebView page crashed (@AntsyLich)\r\n- Fixed installing or updating an extension sometimes cancelling the install of another one (@AntsyLich)\r\n- Fixed updating from v0.20.x taking up to hours on libraries with many duplicate entries (@AntsyLich)\r\n- Fixed the app staying on the updating screen for good when updating its data failed, and updating failing on leftover data of deleted entries (@AntsyLich)\r\n- Fixed library updates ignoring the smart update restrictions for some entries (@AntsyLich)\r\n- Fixed resuming a chapter sometimes opening the next chapter partway through in the right to left reader (@AntsyLich)\r\n\r\n<!-->\r\n\r\n## And in [v0.21.0](https://github.com/mihonapp/mihon/releases/tag/v0.21.0)\r\n\r\n### ✨ New Features\r\n- Added [Comick](https://comick.dev) tracker support (@MajorTanya)\r\n- Added a \"Load ahead only on Wi-Fi\" reader option to save mobile data (@AntsyLich)\r\n- Added an option to skip an app update (@AntsyLich)\r\n- Added a progress screen while Mihon updates its data after an app update (@AntsyLich)\r\n- Added `id:` search to more trackers: AniList, Bangumi, Kitsu, MangaUpdates, Shikimori and Hikka (@MajorTanya, @BrutuZ)\r\n- Added refresh buttons in tracker settings to update your username and rating system (@MajorTanya)\r\n- Kitsu now uses the rating system you picked on Kitsu (@MajorTanya, @Secozzi)\r\n- Added an option to keep using installed extensions that don't match your content preferences (@AntsyLich)\r\n- Added an option to turn off the extra suffix in downloaded chapter folder names (Settings → Advanced) (@choppeh, @AntsyLich)\r\n- Local source now reads chapter dates from `ComicInfo.xml`, and downloads save them too (@MajorTanya)\r\n\r\n### ⚙️ Changes\r\n- Duplicate entries and chapters left over from older versions are now merged when you update. **This can't be undone, so make a backup before updating** (@AntsyLich)\r\n- Extensions now only install and update from the repo they come from, to keep you safe from tampered extensions (@AntsyLich)\r\n- Replaced the NSFW toggle for extensions with content preferences: Safe, Mixed and 18+ (@AntsyLich)\r\n- Restoring a backup into your existing library now keeps your furthest read progress and the earliest date added (@AntsyLich)\r\n- Refreshed the app's icons, and downloading chapters now show a wavy progress ring (@AntsyLich)\r\n- App updates now download right from the update screen (@AntsyLich)\r\n- Removing an entry from your library on its details screen now asks for confirmation (@WizaHX)\r\n- Extension details now show which repo an extension comes from, with a link to its website (@AntsyLich)\r\n- MangaBaka is now listed first among trackers (@AntsyLich)\r\n\r\n### 🚀 Improvements\r\n- Mihon is a lot faster, especially with big libraries: the library, history, updates, browse, statistics and entry details screens all open quicker, startup is faster, and the app stutters and freezes less (@AntsyLich)\r\n- The reader loads pages faster and gets the next pages and chapter ready ahead of time (@AntsyLich)\r\n- Downloads start faster, and queueing lots of chapters at once is much quicker (@AntsyLich)\r\n- Smarter \"next update\" times for your library that follow each series' release schedule (@AntsyLich)\r\n- Better chapter number detection (@AntsyLich)\r\n- Extension setting changes now apply without restarting the app, and extension updates show up right after launch (@AntsyLich)\r\n- Extensions that fail to load now tell you why, and can still be updated (@AntsyLich)\r\n- Sources behind Cloudflare now fail sooner when you need to solve a challenge (@tigeryu8900)\r\n- The extensions list now shows which repo each extension comes from (@AntsyLich)\r\n- Tracker search improvements: MangaUpdates shows scores, searching again cancels the last search, and a clearer message when your AniList login has expired (@MajorTanya, @AntsyLich)\r\n- Restoring a backup now uses the system file picker (@MajorTanya)\r\n- Settings search can now find settings by their section name (@kaosjammo, @AntsyLich)\r\n- The filter icon in Updates and Upcoming now shows when a filter is on (@Secozzi)\r\n\r\n### 🧩 Fixes\r\n- Fixed \"database is locked\" crashes (@AntsyLich)\r\n- Fixed crashes in some extensions (@AntsyLich)\r\n- Fixed long strip stuttering between pages and using a lot of memory with very tall pages (@AntsyLich, @matheuswr89)\r\n- Fixed several download issues, including duplicate files after pausing, chapters downloading twice, stuck downloads of removed chapters and downloaded chapters showing as not downloaded (@AntsyLich, @JoJoKorok, @choppeh)\r\n- Fixed the next update time getting stuck on \"Soon\" (@AntsyLich)\r\n- Fixed several backup restore issues with categories, trackers and sources whose extension isn't installed (@Secozzi, @AntsyLich)\r\n- Fixed \"Delete after reading\" removing downloads in excluded categories, and not removing downloads of duplicate chapters (@mliem2k, @leodyversemilla07, @AntsyLich)\r\n- Fixed chapter list issues when a refresh fails or a source lists a chapter twice, and the chapter selection clearing after new chapters download (@AntsyLich)\r\n- Fixed reader tap navigation sometimes not responding (@mujina3)\r\n- Fixed tracker issues including AniList rate limit errors, Shikimori \"Unknown status: 0\", wrong MangaBaka scores and dates, lost offline tracker updates and logins refreshing twice (@MajorTanya, @AntsyLich)\r\n- Fixed reading time sometimes being counted twice, and tracker start dates resetting to 1970 after removing history (@AntsyLich)\r\n- Fixed entries wrongly being flagged as duplicates (@Secozzi, @NarwhalHorns, @AntsyLich)\r\n- Fixed global and migration search slowing the app down or getting stuck, and local source missing from global search (@choppeh, @mugetau)\r\n- Fixed long strip zoom with side padding, and a gap after zooming in split screen (@WizaHX, @AntsyLich)\r\n- Fixed local source not listing any chapters when one archive couldn't be read (@a-biad, @AntsyLich)\r\n- Fixed chapters from excluded scanlators failing to open from notifications or links (@AntsyLich)\r\n- Fixed download notifications missing or showing old info, and the app slowing down while many chapters are queued (@AntsyLich)\r\n- Fixed default chapter settings not applying to entries added by long pressing them in a source (@AntsyLich)\r\n- Fixed the Updates screen and updates widget not showing useful information when empty, filtered or locked (@AMendoza180890, @AntsyLich)\r\n- Fixed extension repo issues: removed repos coming back, repos without HTTPS failing to add, and cancelled installs still downloading (@AntsyLich)\r\n- Fixed a crash when selecting a range of entries across categories, and being able to give a category an empty name (@AntsyLich)\r\n- Fixed some actions not running when started from a dialog, and update checks running again when rotating the screen (@AntsyLich)\r\n- Fixed editing the cover of an entry that isn't in your library (@quickdesh, @AntsyLich)\r\n- Fixed library search when tapping the source name on an entry's details screen (@choppeh)\r\n- Fixed \"Hide missing chapter indicators\" not hiding them in chapter headers (@kaosjammo)\r\n- Fixed text between dollar signs disappearing from descriptions and notes (@renovate)\r\n\r\n### 🧹 Removals\r\n- Removed the \"Use legacy decoder for long strip reader\" setting, since long strip no longer needs it (@AntsyLich)\r\n\r\n### 🔧 Under the hood\r\n- Limited what extensions can access from the app (@AntsyLich)\r\n- Updated how Mihon talks to Kitsu, AniList, Shikimori and Suwayomi (@MajorTanya, @Syer10)\r\n\r\n<!-->\r\n\r\n> [!TIP]\r\n>\r\n> ### If you are unsure which version to download then go with `mihon-v0.21.3.apk`\r\n",
     "size": 27755052,
     "downloadUrl": "https://github.com/mihonapp/mihon/releases/download/v0.21.3/mihon-arm64-v8a-v0.21.3.apk",
-    "downloadCount": 24875322,
-    "latestDownloadCount": 1920311,
+    "downloadCount": 24882243,
+    "latestDownloadCount": 1927093,
     "releaseCount": 27,
     "updatedAt": "2026-10-25T21:53:00Z",
-    "stars": 26729,
+    "stars": 26750,
     "variants": [
       {
         "filename": "mihon-arm64-v8a-v0.21.3.apk",
         "arch": "arm64-v8a",
         "size": 27755052,
         "downloadUrl": "https://github.com/mihonapp/mihon/releases/download/v0.21.3/mihon-arm64-v8a-v0.21.3.apk",
-        "downloadCount": 1121036
+        "downloadCount": 1124188
       },
       {
         "filename": "mihon-armeabi-v7a-v0.21.3.apk",
         "arch": "armeabi-v7a",
         "size": 24591920,
         "downloadUrl": "https://github.com/mihonapp/mihon/releases/download/v0.21.3/mihon-armeabi-v7a-v0.21.3.apk",
-        "downloadCount": 38932
+        "downloadCount": 39014
       },
       {
         "filename": "mihon-v0.21.3-foss.apk",
         "arch": "universal",
         "size": 67296902,
         "downloadUrl": "https://github.com/mihonapp/mihon/releases/download/v0.21.3/mihon-v0.21.3-foss.apk",
-        "downloadCount": 16994
+        "downloadCount": 17032
       },
       {
         "filename": "mihon-v0.21.3.apk",
         "arch": "universal",
         "size": 68195386,
         "downloadUrl": "https://github.com/mihonapp/mihon/releases/download/v0.21.3/mihon-v0.21.3.apk",
-        "downloadCount": 737264
+        "downloadCount": 740755
       },
       {
         "filename": "mihon-x86-v0.21.3.apk",
         "arch": "x86",
         "size": 29224400,
         "downloadUrl": "https://github.com/mihonapp/mihon/releases/download/v0.21.3/mihon-x86-v0.21.3.apk",
-        "downloadCount": 1441
+        "downloadCount": 1447
       },
       {
         "filename": "mihon-x86_64-v0.21.3.apk",
         "arch": "x86_64",
         "size": 30264556,
         "downloadUrl": "https://github.com/mihonapp/mihon/releases/download/v0.21.3/mihon-x86_64-v0.21.3.apk",
-        "downloadCount": 4644
+        "downloadCount": 4657
       }
     ]
   },
   "vivizzz007/vivi-music": {
-    "version": "v7.0.5",
-    "releaseNotes": "## Improvements & Fixes\n\n### Improvements\n- Redesigned Floating Navigation Bar with stacked tabs, Search in the main pill, and a sliding M3 Expressive capsule\n- Added a progressive frosted blur and theme-adaptive vertical gradient backdrop behind the Floating Navigation Bar (rendered behind the MiniPlayer in portrait mode)\n- Added `apple_library` icon for Floating Navigation\n- Updated Apple MiniPlayer to pill shape (`CircleShape`) with `16dp` horizontal padding\n- Hid Home recognition FAB when Floating Navigation is enabled (long-press Search for Music Recognition)\n- Disabled \"Listen Together in Top Bar\" while Floating Navigation is active\n- Added a new streaming engine (TubeX) for faster, more reliable playback\n- Added automatic IPv4/IPv6 DNS tuning (`SmartDns`) for **Auto** network mode, probing the fastest reachable IP family per host and resetting on network changes\n- Added **Keep image intact** option for Old Player's Apple Music background, plus transport button animations and balanced control spacing\n- Redesigned the Search screen suggestions section with a paged Expressive card list, marquee titles, explicit badges, New Releases, and YouTube Music chart playlists\n- Added **Suggestions country** option in Content settings to customize Search chart suggestions by region\n- Added custom app icon selector in Theme Settings (Default, iOS, Christmas, and Christmas Color) with instant restart to apply\n- Redesigned the Settings popup menu with a connected button group for top actions and a split Sync row with an inline loading indicator\n- Redesigned **Update preferences** into a dedicated screen (`UpdatePreferenceSetting`) with an expressive auto-update capsule toggle and Stable/Beta channel selector, plus a quick-toggle switch with divider in Update Settings\n- Replaced the Update info dialog (`UpdateInfoDialog`) and AI Settings info dialogs with theme-adaptive Material 3 `ModalBottomSheet` sheets using `ExpressiveSettingGroup`\n- Adapted Album, Artist, and Playlist (Online, Local, Auto, Cache & Top) screens for landscape/tablet mode with two-pane layouts, blurred connected top bar actions, and hidden side navigation rail\n- Updated the History screen search bar placeholder to indicate **Search history online** or **Search history offline** based on the active history source\n- Updated AI Lyrics Translation model presets and added dynamic model list fetching for supported providers (OpenRouter, AI/ML API, Claude, Gemini, OpenAI, xAI, Mistral)\n- Added **Auto-translate lyrics** setting in AI Settings to automatically translate lyrics when switching songs\n- Added **ListenBrainz** integration support with token/custom server login, Now Playing, scrobbling, offline scrobble caching, and like/dislike syncing\n- Updated **Last.fm** and **ListenBrainz** scrobbling to automatically love previously liked songs when they scrobble (with **Send Likes/Dislikes** enabled)\n- Added **Lyricsify** as a new lyrics provider with **Enhanced LRC** (word-level) and standard **line-synced LRC** support, duration matching (`[length: MM:SS]`), `[offset: ±ms]` adjustment, variant penalties, and Hindi/Unicode normalization. To activate: go to **Settings → Content → Lyrics**, tap the **info icon** (pulsing dot when unverified or expired) next to **Lyricsify**, tap **Verify**, complete both **Cloudflare** and **hCaptcha** checks if prompted until Lyricsify search results appear, tap **OK** to save your session cookies, and enable the **Lyricsify** toggle (you can also adjust its position in **Lyrics provider priority**)\n- Changed **SponsorBlock** to be disabled by default (can be enabled anytime in Player settings)\n- Stopped hidden player background animations and rendering when minimized to the MiniPlayer to reduce battery usage\n- Updated player horizontal padding from `32dp` to `24dp` (`28dp` for timer row) for wider slider spacing matching Metrolist\n- Added **Hide volume slider** toggle (default off) under **Appearance → Player** when the Apple Music player is selected, with balanced portrait spacing when hidden\n- Replaced circular artist thumbnails with the Material 3 Expressive 9-sided cookie shape across Library, Home, Speed Dial, and Search (preserving the person fallback icon)\n- Added [WorldRouter](https://router.worldclaw.ai) as a lyrics translation provider, with `claude-sonnet-4-6:value-lite` and `claude-haiku-5-5:value-lite` models\n- Added `X-Pplx-Integration: vivi-music` attribution header to OpenRouter translation requests sent to `api.perplexity.ai`\n\n### Bug Fixes\n- Fixed **Hide player thumbnail** not applying to the Old Player (portrait and landscape)\n- Fixed tapping blank space below the MiniPlayer accidentally expanding the full player\n- Fixed disabling shuffle marking unlistened songs as played, along with queue scroll and crossfade shuffle sync\n- Removed the Expressive slider style (and ExpressiveLab dependency) due to song progress getting stuck\n- Fixed Listening Summary and Detailed Listening History timezone mismatch so daily stats align with the device's local date\n- Fixed Android 12+ `ForegroundServiceStartNotAllowedException` crash in `MusicService` when updating the media notification in the background (#1123)\n- Fixed `SQLiteException: too many SQL variables` crash on Android 11 and older devices with large caches or playlists by chunking `DatabaseDao` `IN` queries (`getSongsByIds` and `playlistDuplicates`) (#1110, #1133)\n- Fixed bottom navigation bar unexpectedly showing on Search Results in landscape mode\n- Fixed Discord Rich Presence not updating when crossfade transitions to the next track\n- Fixed Old Player landscape layout by moving action buttons to a bottom bar for proper thumbnail sizing, adding the top drag pill with proper clearance, and fixing inline queue song title colors\n- Fixed the \"Lyrics translated\" status pill getting stuck after translation or showing again for already-cached translations\n- Fixed **Network IP version** defaulting to IPv4 instead of **Auto** on app startup, which prevented loading on IPv6-only or IPv4-broken Wi-Fi networks\n- Fixed the player closing and reopening on auto-rotate by keeping the bottom sheet anchored to its previous state\n\n### Credits\n- **@Archimetrix**: Apple Music intact artwork framing for Old Player\n- **@sundramsaysss**: Fixed `MusicService` `ForegroundServiceStartNotAllowedException` crash (#1123)\n- **@notarealpie**: Audio normalization, playback, search, Home UI, and stability fixes\n- **@Opgeek-1**: Added WorldRouter as a lyrics translation provider\n- **@qirh**: Added `X-Pplx-Integration` attribution header for Perplexity endpoints\n\n\n☕ Support development on Ko-fi: https://ko-fi.com/vividhpashokan\n💸 Support via UPI: vividhpashokan@axl\n💳 Support via PayPal: https://www.paypal.me/vividhpashokan\n",
-    "size": 12791071,
-    "downloadUrl": "https://github.com/vivizzz007/vivi-music/releases/download/v7.0.5/izzydroid-universal-foss-release.apk",
-    "downloadCount": 808275,
-    "latestDownloadCount": 27525,
+    "version": "v7.0.6",
+    "releaseNotes": "## Improvements & Fixes\n\n### Improvements\n- Added [MartLLM](https://martllm.com) as a lyrics translation provider, with `deepseek/deepseek-v3.1` and `google/gemma-4-31b-it` models (any other model id from MartLLM's model list can be typed in the custom model field)\n- Added dynamic model list fetching for MartLLM in AI Settings (the list loads without an API key)\n\n### Fixes\n- Fixed Wrapped appearing at the start of a new year instead of only during December\n- Fixed online search results and suggestions failing or hanging on network changes and unauthenticated sessions, and prevented artist/album/playlist search results from being dropped during parsing\n- Fixed low-resolution artwork in the player and across album/playlist screens, with automatic network-adaptive image sizing\n- Fixed Discord login not connecting properly and Rich Presence failing to show playing songs\n- Fixed Discord account connection errors wiping saved login details instead of showing a warning in Discord settings\n- Fixed Discord online, idle, and do-not-disturb status selection not updating your profile status\n- Fixed like and download status icons not appearing on songs listed in the OldPlayer queue ([#1167](https://github.com/vivizzz007/vivi-music/issues/1167))\n- Fixed `ForegroundServiceStartNotAllowedException` crash in `MusicService` during background notification updates ([#1155](https://github.com/vivizzz007/vivi-music/issues/1155))\n- Fixed `ExpressiveSongRow` spacing between song duration and the more options button, improved active playing/paused indicators, and added favorite icon display for liked songs\n- Fixed the `\"Songs\"` section header animation when expanding/collapsing **About** on the Album screen and tightened spacing above the song list\n\n### Credits\n- **@al-global-tech**: Added MartLLM as a lyrics translation provider (#1153)\n\n\n☕ Support development on Ko-fi: https://ko-fi.com/vividhpashokan\n💸 Support via UPI: vividhpashokan@axl\n💳 Support via PayPal: https://www.paypal.me/vividhpashokan\n",
+    "size": 12807455,
+    "downloadUrl": "https://github.com/vivizzz007/vivi-music/releases/download/v7.0.6/izzydroid-universal-foss-release.apk",
+    "downloadCount": 792135,
+    "latestDownloadCount": 1161,
     "releaseCount": 30,
-    "updatedAt": "2026-12-23T16:08:18Z",
-    "stars": 4543,
+    "updatedAt": "2027-01-02T10:14:49Z",
+    "stars": 4544,
     "variants": [
       {
         "filename": "izzydroid-universal-foss-release.apk",
         "arch": "universal",
-        "size": 12791071,
-        "downloadUrl": "https://github.com/vivizzz007/vivi-music/releases/download/v7.0.5/izzydroid-universal-foss-release.apk",
-        "downloadCount": 2351
+        "size": 12807455,
+        "downloadUrl": "https://github.com/vivizzz007/vivi-music/releases/download/v7.0.6/izzydroid-universal-foss-release.apk",
+        "downloadCount": 125
       },
       {
         "filename": "vivi.apk",
         "arch": "universal",
-        "size": 14382380,
-        "downloadUrl": "https://github.com/vivizzz007/vivi-music/releases/download/v7.0.5/vivi.apk",
-        "downloadCount": 25174
+        "size": 14398764,
+        "downloadUrl": "https://github.com/vivizzz007/vivi-music/releases/download/v7.0.6/vivi.apk",
+        "downloadCount": 1036
       }
     ]
   },
@@ -4071,25 +4064,25 @@
     "releaseNotes": "## What's Changed\r\n* Fix AI provider errors and media service startup by @lostf1sh in https://github.com/theovilardo/PixelPlayer/pull/2102\r\n* feat: improve playback queue reordering and timeline synchronization by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2104\r\n* Fix/navbar dismiss corner behavior by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2105\r\n* chore: implement cleanup logic for state holders in PlayerViewModel by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2112\r\n* feat: add Google Drive support and improve player lifecycle management by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2113\r\n* Feature/ai translation by @mirkiv in https://github.com/theovilardo/PixelPlayer/pull/2108\r\n* Delete old gemini IDs and add Gemma 4 by @YtMechnij in https://github.com/theovilardo/PixelPlayer/pull/2106\r\n* feat: improve MediaStore URI resolution for file deletions by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2123\r\n* Optim/battery consumption by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2127\r\n* Song Metadata Batch Edit by @juinc in https://github.com/theovilardo/PixelPlayer/pull/2109\r\n* perf: optimize battery usage via audio offload and adaptive UI polling by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2128\r\n* ui: adjust insets and padding for LyricsMoreBottomSheet by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2129\r\n* Fix/album art metadata consistency by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2136\r\n* Sort language options alphabetically in settings by @adlifarizi in https://github.com/theovilardo/PixelPlayer/pull/2135\r\n* logic: use explicit queue indices for playback selection and transitions by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2138\r\n* feat: enhance MediaStore delete requests and storage volume resolution by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2140\r\n* ui: add \"Save New\" action to Equalizer and improve layout by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2141\r\n* perf: improve audio offload stability and fallback logic by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2145\r\n* perf: optimize navigation bar and blur animations via caching and dra… by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2158\r\n* feat: optimize library sync with throttled scans and refactor Gemini … by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2165\r\n* Fix/sync media store by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2167\r\n* Opt: Add setArtworkData for MediaItem by @ZL114514 in https://github.com/theovilardo/PixelPlayer/pull/2159\r\n* Opt: Daily Mix Algorithm by @ZL114514 in https://github.com/theovilardo/PixelPlayer/pull/2189\r\n* refactor: move metadata and lyrics editing logic to MetadataEditState… by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2207\r\n* refactor: delegate shuffle and playback orchestration to QueueStateHo… by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2211\r\n* Update README.md by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2212\r\n* refactor: move AI lyrics translation logic to LyricsStateHolder by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2213\r\n* refactor: move device-deletion logic to SongRemovalStateHolder by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2214\r\n* refactor: decompose MusicService and modularize PlayerViewModel liste… by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2216\r\n* ui: handle FULL_WIDTH navigation bar style in SheetVisualState by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2217\r\n* fix: resolve specific volume names for MediaStore URIs on Android 11+ by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2218\r\n* feat: sanitize and de-duplicate playlist export filenames by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2220\r\n* build: bump version to 0.7.5-beta and dynamic versioning in BetaInfoB… by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2221\r\n* data: migrate database to version 42 and update Navidrome schema by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2222\r\n* Refactor UI Text Wrapping & Optimize Action Button Layouts by @adlifarizi in https://github.com/theovilardo/PixelPlayer/pull/2225\r\n* chore(deps): bump the gradle-dependencies group across 1 directory with 8 updates by @dependabot[bot] in https://github.com/theovilardo/PixelPlayer/pull/2206\r\n* added unrecognized languages by @rebornlokii in https://github.com/theovilardo/PixelPlayer/pull/2191\r\n* Fix for unnecesary recompositions while playing music by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2232\r\n* Debug/library decoder performance issues by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2233\r\n* Fixed fade glitch for MarqueeText.kt effect by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2234\r\n* Fix Chinese lyrics detection and remove tone suffix from pinyin by @adlifarizi in https://github.com/theovilardo/PixelPlayer/pull/2236\r\n* Feat: add outlined button style for aod screen by @ZL114514 in https://github.com/theovilardo/PixelPlayer/pull/2226\r\n* chore(deps): bump the gradle-dependencies group across 1 directory with 11 updates by @dependabot[bot] in https://github.com/theovilardo/PixelPlayer/pull/2235\r\n* chore: fix up the mismatch current page number index by @ZL114514 in https://github.com/theovilardo/PixelPlayer/pull/2239\r\n* Impl/m3e motion curves for player animations by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2241\r\n* Sync indicator triggered on library for no reason by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2242\r\n* Updated French Strings by @rebornlokii in https://github.com/theovilardo/PixelPlayer/pull/2244\r\n* Updated Italian Strings by @rebornlokii in https://github.com/theovilardo/PixelPlayer/pull/2245\r\n* Impl/m3e animations for queue sheet by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2247\r\n* feat: wear lyrics follow with translation/romanization prefs by @ZL114514 in https://github.com/theovilardo/PixelPlayer/pull/2253\r\n* feat: add wear album art background by @ZL114514 in https://github.com/theovilardo/PixelPlayer/pull/2252\r\n* New Baseline profile iteration by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2256\r\n* Optim/layout calculations and recompositions by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2265\r\n* Fix/queue bottom sheet haptic feedback by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2266\r\n* Buffering issues and song skip lag by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2267\r\n* Simplify image cropping layout and redesign generate report button by @adlifarizi in https://github.com/theovilardo/PixelPlayer/pull/2268\r\n* Turkish translation added by @aliabbasov99 in https://github.com/theovilardo/PixelPlayer/pull/2262\r\n* Fix blur issues by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2274\r\n* Fix wear state memory issues by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2275\r\n* Fix external song deletion and playback by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2276\r\n* Fix external song deletion and playback by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2277\r\n* Fix metadata editing by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2278\r\n* Fix and improve scrollbar by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2279\r\n* Fix library queue not loading by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2281\r\n* Fix helper line being captured while editing song cover by @adlifarizi in https://github.com/theovilardo/PixelPlayer/pull/2284\r\n* LibraryScreen.kt and Player animaitons optimization by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2292\r\n* Large queue insertions by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2298\r\n* Large queue insertions by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2299\r\n* Impl/better animations on song info sheet by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2302\r\n* Enhance library performance, genre separation, and better TTML support by @Amonoman in https://github.com/theovilardo/PixelPlayer/pull/2082\r\n* Optimize artwork loading and update URI authority checks by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2303\r\n* Fix string resource calling warning by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2304\r\n* WearOS background activity permission by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2305\r\n* Added lag diagnostic tool by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2310\r\n* Multiselection added to search screen by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2320\r\n* fix queue elements glitch by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2323\r\n* Fix backup playlist issue while updating by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2324\r\n* Bump gradle-dependencies: kotlinx-collections-immutable and okhttp by @daedaevibin in https://github.com/theovilardo/PixelPlayer/pull/2317\r\n* Refactor app localization, resource cleanup, and UI localizations by @adlifarizi in https://github.com/theovilardo/PixelPlayer/pull/2321\r\n* Navidrome http url link by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2329\r\n* Improve rate limiting, UI animations, and cleanup by @daedaevibin in https://github.com/theovilardo/PixelPlayer/pull/2328\r\n* Allow http URLs for all local-network Navidrome and Jellyfin hosts by @lostf1sh in https://github.com/theovilardo/PixelPlayer/pull/2331\r\n* Fix lyrics translation issues & more localization UI by @adlifarizi in https://github.com/theovilardo/PixelPlayer/pull/2332\r\n* Impl/new screen transition animations by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2333\r\n* Slim PlayerViewModel: extract selection actions and playback dispatch… by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2340\r\n* [i18n] Add Arabic language support by @Hisham-Alzamzami in https://github.com/theovilardo/PixelPlayer/pull/2335\r\n* Slim PlayerViewModel: extract controller sync and playPause by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2344\r\n* Changelog beta 0.7.5 by @theovilardo in https://github.com/theovilardo/PixelPlayer/pull/2345\r\n\r\n## New Contributors\r\n* @YtMechnij made their first contribution in https://github.com/theovilardo/PixelPlayer/pull/2106\r\n* @juinc made their first contribution in https://github.com/theovilardo/PixelPlayer/pull/2109\r\n* @ZL114514 made their first contribution in https://github.com/theovilardo/PixelPlayer/pull/2159\r\n* @aliabbasov99 made their first contribution in https://github.com/theovilardo/PixelPlayer/pull/2262\r\n* @Hisham-Alzamzami made their first contribution in https://github.com/theovilardo/PixelPlayer/pull/2335\r\n\r\n**Full Changelog**: https://github.com/theovilardo/PixelPlayer/compare/0.7.0-beta...0.7.5-beta",
     "size": 65653497,
     "downloadUrl": "https://github.com/PixelPlayerHQ/PixelPlayer/releases/download/0.7.5-beta/PixelPlayer-arm64-v8a.apk",
-    "downloadCount": 455869,
-    "latestDownloadCount": 172834,
+    "downloadCount": 456262,
+    "latestDownloadCount": 172949,
     "releaseCount": 12,
     "updatedAt": "2026-06-13T21:44:52Z",
-    "stars": 7217,
+    "stars": 7219,
     "variants": [
       {
         "filename": "PixelPlayer-arm64-v8a.apk",
         "arch": "arm64-v8a",
         "size": 65653497,
         "downloadUrl": "https://github.com/PixelPlayerHQ/PixelPlayer/releases/download/0.7.5-beta/PixelPlayer-arm64-v8a.apk",
-        "downloadCount": 158141
+        "downloadCount": 158250
       },
       {
         "filename": "PixelPlayer-armeabi-v7a.apk",
         "arch": "armeabi-v7a",
         "size": 58760825,
         "downloadUrl": "https://github.com/PixelPlayerHQ/PixelPlayer/releases/download/0.7.5-beta/PixelPlayer-armeabi-v7a.apk",
-        "downloadCount": 14693
+        "downloadCount": 14699
       }
     ]
   },
@@ -4098,18 +4091,18 @@
     "releaseNotes": "## What's Changed\r\n- Support Android16 QPR1\r\n- Support auto start without root on Android13+ when connected to a trusted WiFi\r\n- Update the start command\r\n```sh\r\npm_path=$(pm path moe.shizuku.privileged.api) && apk_path=${pm_path#package:} && $(dirname $apk_path)/lib/*/libshizuku.so\r\n```\r\nYou can copy `libshizuku.so` file to any executable location, such as /data/local/tmp/shizuku\r\n\r\n**Full Changelog**: https://github.com/RikkaApps/Shizuku/compare/v13.5.4...v13.6.0",
     "size": 2571773,
     "downloadUrl": "https://github.com/RikkaApps/Shizuku/releases/download/v13.6.0/shizuku-v13.6.0.r1086.2650830c-release.apk",
-    "downloadCount": 6402064,
-    "latestDownloadCount": 4752816,
+    "downloadCount": 6412619,
+    "latestDownloadCount": 4762793,
     "releaseCount": 30,
     "updatedAt": "2025-05-25T13:19:47Z",
-    "stars": 38627,
+    "stars": 38675,
     "variants": [
       {
         "filename": "shizuku-v13.6.0.r1086.2650830c-release.apk",
         "arch": "universal",
         "size": 2571773,
         "downloadUrl": "https://github.com/RikkaApps/Shizuku/releases/download/v13.6.0/shizuku-v13.6.0.r1086.2650830c-release.apk",
-        "downloadCount": 4752816
+        "downloadCount": 4762793
       }
     ]
   },
@@ -4118,18 +4111,18 @@
     "releaseNotes": "[English](#english) | [中文](#chinese)\r\n\r\n<a id=\"english\"></a>\r\n\r\n<!-- English changelog begin -->\r\n\r\n## Highlights\r\n\r\n* One APK for online and offline use, with configurable network access and download modes\r\n* More control over signature analysis, profile authorization, and installation sources\r\n* Operation history, backup and restore, and installed-module version comparison\r\n* Better installation compatibility, archived-app handling in system package manager mode, and stability fixes\r\n* 26.09 is the last release supporting Android 8.0 and 8.1\r\n\r\n---\r\n\r\n## What's Changed\r\n\r\n### New Features\r\n\r\n* Added: network source modes: Full download (default), Smart, and Low storage. A single APK can be streamed when supported; package archives are still downloaded in full. Streaming cannot perform full APK signature verification; Android performs the final check. Choose Full download when full pre-install signature analysis is needed. @Shikochin\r\n* Added: configurable app signature analysis, a separate split-package analysis toggle, and details such as certificate summaries, signature schemes, and verification issues. App signature analysis is on by default; split-package analysis is off. On supported system SDKs, InstallerX can detect Android 17 v3.2 and ML-DSA signatures.\r\n* Added: Oplus OS SDK compatibility checks on OPPO and OnePlus devices when **Show OEM extra info** is enabled. If the device version is too low, InstallerX shows both versions and disables installation.\r\n* Added: an Unknown scope to handle abnormal installation behavior on certain OPPO and vivo systems.\r\n* Added: Smart authorization, which tries enabled fallback authorizers in the order chosen by the user. None is available only when system session installation is supported.\r\n* Added: Auto-approve session installs. It is disabled by default and should only be enabled for trusted sources. Install requester settings can also use no override, the initiating app, or a selected installed app.\r\n* Added: install pre-approval support and improved existing permission-confirmation flows. Apps that request an installation result now receive success, failure, or cancellation results, improving compatibility with third-party callers.\r\n* Added: operation history. You can enable or disable it, keep or clear existing records when disabling it, and control history indicators separately. Up to 100 records are retained.\r\n* Added: backup and restore for profiles, scopes, app settings, and history. Backups are validated before a confirmed restore replaces the current settings.\r\n* Added: detection of installed Magisk, KernelSU, and APatch modules, with version comparison while installing a new module.\r\n* Added: archived-app restoration and removal of archived entries when running as the system package manager on Android 15 and later. Low storage, offline operation, and an unavailable original installer now have actionable messages.\r\n* Added: install-dialog display options to show only differences or always show old and new values, and to expand temporary settings by default.\r\n\r\n### Improvements\r\n\r\n* Improved: install-source identification and unknown-source permission prompts, including clearer messages when the requesting app is hidden. Fixed user-list loading with custom authorizers and restricted install options that Dhizuku does not support.\r\n* Improved: local APK, APKS, APKM, XAPK, and ZIP parsing to reduce unnecessary temporary files and repeated extraction, with better handling of unusual ZIP formats. Improved split selection and batch analysis, and added a separate writing-progress stage during installation.\r\n* Improved: queuing for consecutive install, uninstall, and session-confirmation requests, strengthened confirmation-source checks, and prevented repeated submissions. Fixed stale notifications during rapid stage changes and background actions triggered while a session is closing.\r\n* Improved: Material 3 and Miuix settings, back, and sheet interactions. Settings better adapt to font scaling, and the page no longer scrolls while reordering items. The floating bottom bar now supports keyboard navigation and accessibility.\r\n\r\n### Changes\r\n\r\n* Changed: online and offline packages are unified into one APK. Use **Allow Internet access** in Network settings to control update checks and network downloads. Release filenames still include `online` for compatibility with in-app updates.\r\n* Changed: existing signature policies are now named **Block Signature Mismatch** and **Block Unknown Signature**. Both blocks are disabled by default for new profiles.\r\n* Changed: 26.09 is the last version supporting Android 8.0 and 8.1. Future versions will require Android 9 or later.\r\n* Changed: automatic default installer locking was removed following a fix to the locking implementation.\r\n* Changed: **Hide launcher icon** moved to Basic settings. Home now shows improved device names and includes a **Learn More** entry.\r\n\r\n### Fixes\r\n\r\n* Fixed: missing scopes when undoing a profile deletion; restoring the profile also restores its source-app associations.\r\n* Fixed: split and dex metadata selections are restored when an app is deselected and reselected during batch installation. Reopening results from a notification also restores the selected app’s details.\r\n* Fixed: concurrent ZIP entry reads and stale system file index entries after deleting install packages.\r\n* Fixed: Android 17+ self-updates now recover their state after the process is killed, show the final result, and clean up source files.\r\n* Fixed: biometric authentication on Android 8.x @Ephemera42\r\n* Fixed: a possible crash when install or uninstall screens request portrait orientation on Android 8.0.\r\n* Fixed: the scale animation when navigating back and the status shown when reinstalling the same app version @AlexLiuDev233\r\n* Fixed: duplicated bottom padding on the Settings page @youfeng11\r\n* Fixed: default installer locking with Dhizuku.\r\n* Fixed: transparent Miuix bar backgrounds on Android 12 and earlier @AlexLiuDev233, and dynamic-color fallback on Android 11 and earlier @budingxiaocai.\r\n\r\n### Docs & Translations\r\n\r\n* Translations: updated text across multiple languages.\r\n\r\n<!-- English changelog end -->\r\n\r\n---\r\n\r\n<a id=\"chinese\"></a>\r\n\r\n<!-- 中文更新日志开始 -->\r\n\r\n## 亮点\r\n\r\n* 联网版与离线版合并为一个 APK，可自行控制联网和下载方式\r\n* 更灵活的签名分析、配置授权与安装来源设置\r\n* 新增操作记录、备份还原，以及已安装模块的版本比较\r\n* 改善安装兼容性、系统包管理模式下的归档应用处理和运行稳定性\r\n* 26.09 是最后一个支持 Android 8.0/8.1 的版本\r\n\r\n---\r\n\r\n## 更新内容\r\n\r\n### 新增功能\r\n\r\n* 新增：网络源处理模式，包括完整下载（默认）、智能和低存储占用。支持条件满足时，单个 APK 可以流式处理，应用包归档仍会完整下载。流式处理无法执行完整 APK 验签，最终由系统校验；需要完整的安装前签名分析时请选择“完整下载” @Shikochin\r\n* 新增：可配置的应用签名分析、独立的拆分包签名分析开关，以及证书摘要、签名方案和验证问题等详情。应用签名分析默认开启，拆分包分析默认关闭。在受支持的系统 SDK 上，可以检测 Android 17 v3.2 和 ML-DSA 签名。\r\n* 新增：在 OPPO 和 OnePlus 设备上，启用“展示 OEM 附加信息”后，会在安装前检查 APK 要求的 Oplus OS SDK 版本。设备版本较低时显示版本差异并禁止安装。\r\n* 新增：支持未知来源作用域，用于处理部分 OPPO/vivo 系统的异常安装行为。\r\n* 新增：智能授权，可按用户设定的顺序尝试后备授权器；“无特权”仅在支持系统会话安装时可用。\r\n* 新增：支持自动批准会话安装，默认关闭，仅应对可信来源启用。安装请求方也可以选择不设置、沿用发起方或指定设备上已安装的应用。\r\n* 新增：安装预批准支持，并完善已有的权限确认流程。向请求安装结果的应用返回成功、失败或取消结果，改善第三方应用调用安装器的兼容性。\r\n* 新增：操作记录，可自由开启或关闭；关闭时可以保留或清除已有记录，也可以单独控制记录指示器，最多保留 100 条记录。\r\n* 新增：支持导出和还原配置文件、作用域、应用设置及历史记录。还原前会校验备份，并在确认后替换当前设置。\r\n* 新增：安装新模块时，可以检测已安装的 Magisk、KernelSU 和 APatch 模块并比较版本。\r\n* 新增：在 Android 15 及以上，作为系统包管理运行时，补齐对归档应用的处理能力，支持恢复归档应用和删除归档条目；存储不足、离线、原安装器不可用等情况会显示对应的处理提示。\r\n* 新增：安装对话框显示选项：可以只显示差异或始终显示新旧值，也可以默认展开临时设置面板。\r\n\r\n### 优化与改进\r\n\r\n* 优化：安装来源识别和未知来源授权提示。发起安装的应用被隐藏时，会给出更明确的提示；修复自定义授权器下的用户列表读取，并限制 Dhizuku 不支持的安装选项。\r\n* 优化：本地 APK、APKS、APKM、XAPK 和 ZIP 解析，减少不必要的临时文件和重复解压，并改善部分特殊 ZIP 格式的兼容性。改进分包选择和批量分析，安装时单独展示写入进度。\r\n* 优化：连续安装、卸载及会话确认请求的排队处理，加强确认来源校验，避免重复提交；修复安装阶段快速切换时通知残留，以及会话关闭时仍触发后台操作的问题。\r\n* 优化：Material 3 和 Miuix 的设置展开、返回和弹层交互；改进设置项的字体缩放适配，并避免拖动排序时页面同时滚动。浮动底栏新增键盘操作和无障碍支持。\r\n\r\n### 变更\r\n\r\n* 变更：联网版和离线版合并为一个 APK。通过网络设置中的联网开关控制更新检查和网络下载安装；发布文件名仍保留 `online`，以兼容应用内更新。\r\n* 变更：配置中的签名策略开关改为“禁止安装签名不匹配的应用”和“禁止安装签名未知的应用”，新配置默认关闭这两项拦截。\r\n* 变更：26.09 是最后一个支持 Android 8.0/8.1 的版本，后续版本最低要求 Android 9。\r\n* 变更：修复安装器锁定实现后，移除自动锁定功能。\r\n* 变更：“隐藏桌面图标”移至基础设置；主页改进设备名称显示，并增加“了解更多”入口。\r\n\r\n### 修复\r\n\r\n* 修复：撤销删除配置后作用域丢失的问题，恢复配置时也会恢复原有的来源应用关联。\r\n* 修复：批量安装对话框中，取消后重新选中同一应用，可恢复此次分析中此前的分包和 dex 元数据选择；从通知重新打开安装结果时，也会恢复选中应用的详情。\r\n* 修复：ZIP 并发读取问题；删除安装包后同步清理系统文件索引，减少文件已删除却仍显示在列表中的情况。\r\n* 修复：Android 17+ 自更新时，即使进程被系统终止，也可以恢复更新状态、显示结果并清理源文件。\r\n* 修复：Android 8.x 生物识别认证问题 @Ephemera42\r\n* 修复：Android 8.0 安装/卸载界面切换竖屏时可能闪退的问题。\r\n* 修复：页面返回时的缩放动画，以及重新安装同版本应用时误显示为“升级”的问题 @AlexLiuDev233\r\n* 修复：设置页底部重复边距 @youfeng11\r\n* 修复：Dhizuku 下的默认安装器锁定问题。\r\n* 修复：Android 12 及以下的 Miuix 栏背景透明问题 @AlexLiuDev233，以及 Android 11 及以下动态取色回退异常 @budingxiaocai。\r\n\r\n### 文档与翻译\r\n\r\n* 翻译：更新多语言翻译。\r\n\r\n<!-- 中文更新日志结束 -->\r\n",
     "size": 6058248,
     "downloadUrl": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.09/InstallerX-Revived-online-26.09.apk",
-    "downloadCount": 378981,
-    "latestDownloadCount": 117166,
+    "downloadCount": 379808,
+    "latestDownloadCount": 117763,
     "releaseCount": 17,
     "updatedAt": "2026-09-30T05:04:25Z",
-    "stars": 8432,
+    "stars": 8439,
     "variants": [
       {
         "filename": "InstallerX-Revived-online-26.09.apk",
         "arch": "universal",
         "size": 6058248,
         "downloadUrl": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.09/InstallerX-Revived-online-26.09.apk",
-        "downloadCount": 117166
+        "downloadCount": 117763
       }
     ]
   },
@@ -4138,8 +4131,8 @@
     "releaseNotes": "# LSPatch v1.2\n\nLSPatch 1.2 adds an opt-in level 3 to the signature bypass, reaches a module's companion the moment its settings open, and fixes several crashes carried over from 1.1.\n\n- 🔏 **Signature bypass, level 3.** Levels 1 and 2 miss an app that reads its own apk through an inline `svc` or parses it with `getPackageArchiveInfo`. Level 3 redirects both to the original signer. It rewrites four bytes of the app's own code, which a self-checksumming packer can notice, so it stays opt-in and arm64 only; level 2 remains the default.\n- 🔌 **A companion is reached when its settings open.** A value changed in a module's settings app now reaches the running hook without force-stopping the target first — over Shizuku where it is granted, or through a service the companion binds at its own start where it is not.\n- ⬆️ **Version history and canaries on the update page.** Pick any past or prerelease build from the title-bar switcher and follow its notes, channel and install.\n- 🩹 **Crash fixes.** Choosing a language, running a local-mode app under a renamed manager, or re-patching a patched app in a release build no longer crashes.",
     "size": 100225169,
     "downloadUrl": "https://github.com/JingMatrix/LSPatch/releases/download/v1.2/manager-v1.2-487-debug.apk",
-    "downloadCount": 239699,
-    "latestDownloadCount": 73329,
+    "downloadCount": 240017,
+    "latestDownloadCount": 73575,
     "releaseCount": 12,
     "updatedAt": "2026-08-23T17:06:14Z",
     "stars": 4658,
@@ -4149,14 +4142,14 @@
         "arch": "universal",
         "size": 100225169,
         "downloadUrl": "https://github.com/JingMatrix/LSPatch/releases/download/v1.2/manager-v1.2-487-debug.apk",
-        "downloadCount": 13918
+        "downloadCount": 13959
       },
       {
         "filename": "manager-v1.2-487-release.apk",
         "arch": "universal",
         "size": 13196420,
         "downloadUrl": "https://github.com/JingMatrix/LSPatch/releases/download/v1.2/manager-v1.2-487-release.apk",
-        "downloadCount": 59411
+        "downloadCount": 59616
       }
     ]
   },
@@ -4165,8 +4158,8 @@
     "releaseNotes": "## What's Changed\r\n* DROID-4602 Editor | Fix | An inline query with a type source opens the type screen by @konstantiniiv in https://github.com/anyproto/anytype-kotlin/pull/3365\r\n* DROID-4603 Editor | Fix | Tab and Shift+Tab indent and outdent a block by @konstantiniiv in https://github.com/anyproto/anytype-kotlin/pull/3366\r\n* DROID-4601 Editor | Fix | The editor fills the window on a tablet by @konstantiniiv in https://github.com/anyproto/anytype-kotlin/pull/3363\r\n* DROID-4604 update mw to 0513 by @konstantiniiv in https://github.com/anyproto/anytype-kotlin/pull/3367\r\n* DROID-4069 Widgets | Fix | A widget shows the object limit that another client sets by @konstantiniiv in https://github.com/anyproto/anytype-kotlin/pull/3369\r\n* GO-7576 Tech | Fix | Track LAN peer loss and address updates by @requilence in https://github.com/anyproto/anytype-kotlin/pull/3371\r\n* Update P2P sync status messages in German localization by @rbeier in https://github.com/anyproto/anytype-kotlin/pull/3375\r\n* Add .mailmap to consolidate author identity by @uburoiubu in https://github.com/anyproto/anytype-kotlin/pull/3383\r\n* Update MW 0.51.15 by @requilence in https://github.com/anyproto/anytype-kotlin/pull/3388\r\n* Show the not-enough-space screen when AccountSelect can't fit the store migration by @requilence in https://github.com/anyproto/anytype-kotlin/pull/3389\r\n* Send the device model and kind to heart in InitialSetParameters by @requilence in https://github.com/anyproto/anytype-kotlin/pull/3390\r\n\r\n## New Contributors\r\n* @rbeier made their first contribution in https://github.com/anyproto/anytype-kotlin/pull/3375\r\n\r\n**Full Changelog**: https://github.com/anyproto/anytype-kotlin/compare/0.50.3...0.50.7",
     "size": 166841065,
     "downloadUrl": "https://github.com/anyproto/anytype-kotlin/releases/download/0.50.7/anytype-0.50.7-arm64-v8a.apk",
-    "downloadCount": 50812,
-    "latestDownloadCount": 2740,
+    "downloadCount": 50834,
+    "latestDownloadCount": 2762,
     "releaseCount": 29,
     "updatedAt": "2026-12-17T10:19:54Z",
     "stars": 1001,
@@ -4176,7 +4169,7 @@
         "arch": "arm64-v8a",
         "size": 166841065,
         "downloadUrl": "https://github.com/anyproto/anytype-kotlin/releases/download/0.50.7/anytype-0.50.7-arm64-v8a.apk",
-        "downloadCount": 2597
+        "downloadCount": 2615
       },
       {
         "filename": "anytype-0.50.7-armeabi-v7a.apk",
@@ -4190,7 +4183,7 @@
         "arch": "universal",
         "size": 594598647,
         "downloadUrl": "https://github.com/anyproto/anytype-kotlin/releases/download/0.50.7/anytype-0.50.7.apk",
-        "downloadCount": 109
+        "downloadCount": 113
       }
     ]
   },
@@ -4199,8 +4192,8 @@
     "releaseNotes": "## [1.3.2](https://github.com/revenge-mod/revenge-manager/compare/v1.3.1...v1.3.2) (2026-10-24)\n\n\n### Bug Fixes\n\n* replace Ktor CIO engine with OkHttp ([#71](https://github.com/revenge-mod/revenge-manager/issues/71)) ([bb4617c](https://github.com/revenge-mod/revenge-manager/commit/bb4617c285061f10a07c7d46d6196f38eda1c74b))\n\n\n\n",
     "size": 16781250,
     "downloadUrl": "https://github.com/revenge-mod/revenge-manager/releases/download/v1.3.2/revenge-manager-1.3.2.apk",
-    "downloadCount": 264524,
-    "latestDownloadCount": 48158,
+    "downloadCount": 264611,
+    "latestDownloadCount": 48241,
     "releaseCount": 25,
     "updatedAt": "2026-10-24T06:37:19Z",
     "stars": 768,
@@ -4210,7 +4203,7 @@
         "arch": "universal",
         "size": 16781250,
         "downloadUrl": "https://github.com/revenge-mod/revenge-manager/releases/download/v1.3.2/revenge-manager-1.3.2.apk",
-        "downloadCount": 48158
+        "downloadCount": 48241
       }
     ]
   },
@@ -4219,46 +4212,46 @@
     "releaseNotes": "Fixed a startup crash when upgrading from older versions with the Black theme enabled. The legacy theme is now migrated to Dark with a black background.",
     "size": 22826218,
     "downloadUrl": "https://github.com/proninyaroslav/libretorrent/releases/download/4.2.1/LibreTorrent-4.2.1-arm64-v8a.apk",
-    "downloadCount": 394499,
-    "latestDownloadCount": 19365,
+    "downloadCount": 395520,
+    "latestDownloadCount": 20363,
     "releaseCount": 19,
     "updatedAt": "2026-12-27T15:43:38Z",
-    "stars": 4278,
+    "stars": 4283,
     "variants": [
       {
         "filename": "LibreTorrent-4.2.1-arm64-v8a.apk",
         "arch": "arm64-v8a",
         "size": 22826218,
         "downloadUrl": "https://github.com/proninyaroslav/libretorrent/releases/download/4.2.1/LibreTorrent-4.2.1-arm64-v8a.apk",
-        "downloadCount": 9390
+        "downloadCount": 9811
       },
       {
         "filename": "LibreTorrent-4.2.1-armeabi-v7a.apk",
         "arch": "armeabi-v7a",
         "size": 20049344,
         "downloadUrl": "https://github.com/proninyaroslav/libretorrent/releases/download/4.2.1/LibreTorrent-4.2.1-armeabi-v7a.apk",
-        "downloadCount": 1867
+        "downloadCount": 1979
       },
       {
         "filename": "LibreTorrent-4.2.1-universal.apk",
         "arch": "universal",
         "size": 70403544,
         "downloadUrl": "https://github.com/proninyaroslav/libretorrent/releases/download/4.2.1/LibreTorrent-4.2.1-universal.apk",
-        "downloadCount": 4532
+        "downloadCount": 4773
       },
       {
         "filename": "LibreTorrent-4.2.1-x86.apk",
         "arch": "x86",
         "size": 22807308,
         "downloadUrl": "https://github.com/proninyaroslav/libretorrent/releases/download/4.2.1/LibreTorrent-4.2.1-x86.apk",
-        "downloadCount": 1716
+        "downloadCount": 1826
       },
       {
         "filename": "LibreTorrent-4.2.1-x86_64.apk",
         "arch": "x86_64",
         "size": 23364863,
         "downloadUrl": "https://github.com/proninyaroslav/libretorrent/releases/download/4.2.1/LibreTorrent-4.2.1-x86_64.apk",
-        "downloadCount": 1860
+        "downloadCount": 1974
       }
     ]
   },
@@ -4267,46 +4260,46 @@
     "releaseNotes": "- New file search feature with regex support\r\n- The built-in video player can now load external subtitles\r\n- Parent folder scroll position is restored when going back\r\n- Improved file wiping\r\n- File extension is now excluded from pre-selection in dialogs\r\n- New french translation\r\n- Bug fixes\r\n- Dependencies update\r\n\r\nRequires Android API level 21+ (Lollipop).\r\n\r\nThere is an APK for each ABI. If you know what your ABI is, prefer to download the corresponding APK (it's smaller). Otherwise, you can download the universal APK (all ABIs are supported).\r\n\r\nDon't trust GitHub, verify PGP signature !\r\n\r\n```\r\n-----BEGIN PGP SIGNED MESSAGE-----\r\nHash: SHA512\r\n\r\n0e0a6be23951b7acf12a19f3dc66ac5082672a0068464c2cb378d391ddb76772  DroidFS-v2.3.4-arm64-v8a.apk\r\nc7b59aa9556be26b5c5ddf86334936b65a3a591916d09eb8f354b6f9c9988207  DroidFS-v2.3.4-armeabi-v7a.apk\r\n797a4d3ecb3b655ecf19bc812781af628d8664dc367a92a10366deaf1708a101  DroidFS-v2.3.4-universal.apk\r\nb437601fa207c00ffae278a1416cde1d5426e34f32bf571755b07e4aaeec2185  DroidFS-v2.3.4-x86.apk\r\n43421ce8c5d88626933302005bb1e0d9d53d15ab3062495cd18cbe74a8c71ec8  DroidFS-v2.3.4-x86_64.apk\r\n3ea7fc300fc22e11930c64514428fa5f8853f4b1487e2fc4c75189eedb66cb4b  mapping.txt\r\n-----BEGIN PGP SIGNATURE-----\r\n\r\niHUEARYKAB0WIQS2Tv6GzuHQVPCCFxGv44Q0SkXhOgUCayfdMwAKCRCv44Q0SkXh\r\nOiQYAP4mXGLXcr0KwAcDxoKKna+Pp6qJki248RxGuqVHVZ3M3wEAnI2bNe6+N68u\r\nTUYSWg/dk8k3/uNTOmBXeSYDGyh/ngE=\r\n=PMIy\r\n-----END PGP SIGNATURE-----\r\n```",
     "size": 11159145,
     "downloadUrl": "https://github.com/hardcore-sushi/DroidFS/releases/download/v2.3.4/DroidFS-v2.3.4-arm64-v8a.apk",
-    "downloadCount": 35427,
-    "latestDownloadCount": 2398,
+    "downloadCount": 35471,
+    "latestDownloadCount": 2431,
     "releaseCount": 30,
     "updatedAt": "2026-12-20T14:13:39Z",
-    "stars": 1151,
+    "stars": 1153,
     "variants": [
       {
         "filename": "DroidFS-v2.3.4-arm64-v8a.apk",
         "arch": "arm64-v8a",
         "size": 11159145,
         "downloadUrl": "https://github.com/hardcore-sushi/DroidFS/releases/download/v2.3.4/DroidFS-v2.3.4-arm64-v8a.apk",
-        "downloadCount": 1785
+        "downloadCount": 1803
       },
       {
         "filename": "DroidFS-v2.3.4-armeabi-v7a.apk",
         "arch": "armeabi-v7a",
         "size": 10843773,
         "downloadUrl": "https://github.com/hardcore-sushi/DroidFS/releases/download/v2.3.4/DroidFS-v2.3.4-armeabi-v7a.apk",
-        "downloadCount": 83
+        "downloadCount": 87
       },
       {
         "filename": "DroidFS-v2.3.4-universal.apk",
         "arch": "universal",
         "size": 26525460,
         "downloadUrl": "https://github.com/hardcore-sushi/DroidFS/releases/download/v2.3.4/DroidFS-v2.3.4-universal.apk",
-        "downloadCount": 406
+        "downloadCount": 413
       },
       {
         "filename": "DroidFS-v2.3.4-x86.apk",
         "arch": "x86",
         "size": 11527725,
         "downloadUrl": "https://github.com/hardcore-sushi/DroidFS/releases/download/v2.3.4/DroidFS-v2.3.4-x86.apk",
-        "downloadCount": 57
+        "downloadCount": 59
       },
       {
         "filename": "DroidFS-v2.3.4-x86_64.apk",
         "arch": "x86_64",
         "size": 11564619,
         "downloadUrl": "https://github.com/hardcore-sushi/DroidFS/releases/download/v2.3.4/DroidFS-v2.3.4-x86_64.apk",
-        "downloadCount": 67
+        "downloadCount": 69
       }
     ]
   }
